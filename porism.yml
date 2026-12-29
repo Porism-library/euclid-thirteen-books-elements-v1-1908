@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: euclid-thirteen-books-elements-v1-1908
+scan: {provider: internet-archive, provider_id: "bub_gb_UhgPAAAAIAAJ", sha256: 3348797ffd970026230a1790de42749c8a50b92896d8757a80460a6ff9345517}
