@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Euclid, The Thirteen Books of Euclid's Elements, Volume I, Cambridge University Press, 1908. -->
+<!-- Catalog record: books/euclid-thirteen-books-elements-v1-1908.yml.  Scan: internet-archive bub_gb_UhgPAAAAIAAJ. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-euclid-thirteen-books-elements-v1-1908">
+        <title>The Thirteen Books of Euclid's Elements, Volume I</title>
+        <subtitle>Translated with introduction and commentary by T. L. Heath</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages v-viii -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Introduction -->
+        <part xml:id="introduction">
+            <title>Introduction</title>
+            <!-- Original: I. Euclid and the traditions about him, printed pages 1-6 -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: II. Euclid's other works, printed pages 7-18 -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: III. Greek commentators on the Elements other than Proclus, printed pages 19-28 -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: IV. Proclus and his sources, printed pages 29-45 -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: V. The text, printed pages 46-63 -->
+            <xi:include href="entries/ch5.ptx"/>
+            <!-- Original: VI. The scholia, printed pages 64-74 -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: VII. Euclid in Arabia, printed pages 75-90 -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: VIII. Principal translations and editions of the Elements, printed pages 91-113 -->
+            <xi:include href="entries/ch8.ptx"/>
+            <!-- Original: IX. Chapter IX, printed pages 114-151 -->
+            <xi:include href="entries/ch9.ptx"/>
+        </part>
+        <!-- Original: I. Book I -->
+        <part xml:id="book-1">
+            <title>Book I</title>
+            <!-- Original: Definitions, postulates, common notions, printed pages 153-155 -->
+            <xi:include href="entries/book-1-definitions.ptx"/>
+            <!-- Original: Notes on definitions etc., printed pages 155-240 -->
+            <xi:include href="entries/book-1-notes.ptx"/>
+            <!-- Original: Book I. Propositions, printed pages 241-369 -->
+            <xi:include href="entries/book-1-propositions.ptx"/>
+        </part>
+        <!-- Original: II. Book II -->
+        <part xml:id="book-2">
+            <title>Book II</title>
+            <!-- Original: Definitions, printed pages 370-372 -->
+            <xi:include href="entries/book-2-definitions.ptx"/>
+            <!-- Original: Geometrical algebra, printed pages 372-374 -->
+            <xi:include href="entries/book-2-geometrical-algebra.ptx"/>
+            <!-- Original: Book II. Propositions, printed pages 375-410 -->
+            <xi:include href="entries/book-2-propositions.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: Index of Greek words and forms, printed pages 411-412 -->
+            <xi:include href="entries/greek-index.ptx"/>
+            <!-- Original: English index, printed pages 413-424 -->
+            <xi:include href="entries/english-index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
