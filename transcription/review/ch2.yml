@@ -1,0 +1,51 @@
+entry: ch2
+decisions:
+  - pdf_page: 22
+    where: "§ 3, footnote 2 (\"H. Suter in Bibliotheca Mathematica, IV₃, 1905–6, pp. 321—2\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    about: reading
+    note: >-
+      The full-size photograph clearly shows "IV₃, 1905–6, pp. 321—2", and the transcription keeps
+      it that way. The book is consistent with itself everywhere else: IV₃ is 1903 (PDF 21,
+      footnote 5) and 1903–4 (a later chapter, "IV₃, 1903–4, pp. 296—7"), VI₃ is 1905–6 (PDF 30,
+      footnote 8, and again in a later chapter), and VII₃ is 1906. So either the volume or the year
+      in this footnote is a slip. The book cannot show which one. From memory, Suter's note is in
+      Bibliotheca Mathematica, 3rd series, vol. 6 (1905), pp. 321–322, which would make IV₃ a
+      misprint for VI₃, but that has to be checked against a catalogue. Anyone with access to one can
+      settle it in a minute. If it is VI₃, the fix becomes a misprint correction with a note.
+    card:
+      ask: "In this footnote the book cites Bibliotheca Mathematica, volume IV of the third series, for 1905–6. Elsewhere the book gives 1905–6 as volume VI. Is Suter's article on pp. 321–2 really in volume VI (1905–6), so that \"IV\" is a printer's slip?"
+      place: "§ 3, footnote 2"
+      after: "H. Suter in Bibliotheca Mathematica,"
+      box: [250, 1512, 700, 40]
+      marks: [[642, 1520, 34, 28]]
+      compare:
+        - pdf_page: 30
+          box: [215, 1498, 590, 30]
+          marks: [[508, 1504, 38, 28]]
+          shows: "the same journal for 1905–6, cited as VI₃"
+          place: "p. 17, footnote 8"
+      ours: "Bibliotheca Mathematica, $\\text{IV}_3$, 1905–6, pp. 321–2 (as printed)"
+      choices:
+        - "Volume VI (1905–6) is right: \"IV\" is a slip. The text is corrected to $\\text{VI}_3$, with a note giving what was printed."
+        - "Volume IV is right and the year is wrong. The text stays as printed (it is the author's citation)."
+        - "Neither: the citation is as the article has it. The text stays as printed."
+      suggest: A
+      why: "Everywhere else the book dates IV₃ as 1903–4 and VI₃ as 1905–6. As far as I recall, the article is in vol. 6 (1905), pp. 321–322, but I have not checked that against a catalogue."
+    number: 1
+    printed_page: '9'
+    asked: https://github.com/Porism-library/euclid-thirteen-books-elements-v1-1908/issues/18
+  - pdf_page: 31
+    where: "§ 9, last paragraph, \"the Heavy and Light\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: ocr
+    note: >-
+      At 300 dpi the mark over the n is a thin stroke, thinner than the d's ascender and with no h
+      stem or shoulder: a speck or damaged type over a normal "and" (the same title reads "Heavy and
+      Light" six lines above). The text now reads "and", and a comment records what the page shows.
+      The old "As printed" comment is gone.
+summary: "Two findings. The \"ahd\" on PDF 31 is a speck over a printed \"and\", so it now reads \"and\" with a comment. The IV₃ dated 1905–6 on PDF 22 is printed clearly and is probably a slip for VI₃, but which part is wrong has to be checked against the bibliography, so it stays a question with the text as printed."
