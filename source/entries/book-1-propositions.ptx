@@ -360,7 +360,7 @@
         <p>
             This proposition gives Proclus an opportunity, such as the Greek
             commentators revelled in, of distinguishing a multitude of <em>cases</em>. After
-            explaining that those theorems and problems are said to have <em>cases</em> which
+            explaining that those theorems and problems are said to have <term>cases</term> which
             have the same force, though admitting of a number of different figures, and
             preserve the same method of demonstration while admitting variations of
             position, and that cases reveal themselves in the <em>construction</em>, he proceeds to
@@ -630,7 +630,7 @@
         </p>
 
         <p>
-            1<ndash/>3. It is a fact that Euclid's enunciations not infrequently leave something to be
+            1<mdash/>3. It is a fact that Euclid's enunciations not infrequently leave something to be
             desired in point of clearness and precision. Here he speaks of the triangles having <q>the
             angle equal to the angle, namely the angle contained by the equal straight lines</q> (<foreign xml:lang="grc">τὴν γωνίαν
             τῇ γωνίᾳ ἴσην ἔχῃ τὴν ὑπὸ τῶν ἴσων εὐθειῶν περιεχομένην</foreign>), only one of the two angles being
@@ -649,7 +649,7 @@
             one is equal to one and the other to the other.
         </p>
         <p>
-            3. <alert>the base.</alert> Here we have the word <em>base</em> used for the first time in the <pubtitle>Elements</pubtitle>.
+            3. <alert>the base.</alert> Here we have the word <term>base</term> used for the first time in the <pubtitle>Elements</pubtitle>.
             Proclus explains it (p. 236, 12<mdash/>15) as meaning (1), when no side of a triangle has been
             mentioned before, the side <q>which is on a level with the sight</q> (<foreign xml:lang="grc">τὴν πρὸς τῇ ὄψει κειμένην</foreign>),
             and (2), when two sides have already been mentioned, the third side. Proclus thus avoids
@@ -682,8 +682,8 @@
             <q>to <em>coincide</em> (with)</q> has been noticed above (note on <xref ref="book-1-notes-common-notion-4" text="custom">Common Notion 4</xref>, <xref ref="book-1-notes-common-notion-4" text="custom">pp. 224<mdash/>5</xref>).
         </p>
         <p>
-            32. <alert>[For if, when <m>B</m> coincides...</alert>36. <alert>coincide with <m>EF</m>].</alert> Heiberg (<pubtitle>Paralipomena su
-            Euklid</pubtitle><!-- As printed: "su" (on the 150-dpi image the letter has no visible descender); "zu" is meant. The same reading occurs in book-1-notes (PDF 169, 176, 202). --> in <pubtitle>Hermes</pubtitle>, XXXVIII., 1903, p. 56) has pointed out, as a conclusive reason for regarding
+            32. <alert>[For if, when <m>B</m> coincides...</alert>36. <alert>coincide with <m>EF</m>].</alert> Heiberg (<pubtitle>Paralipomena zu
+            Euklid</pubtitle> in <pubtitle>Hermes</pubtitle>, XXXVIII., 1903, p. 56) has pointed out, as a conclusive reason for regarding
             these words as an early interpolation, that the text of an-Nairīzi (<pubtitle>Codex Leidensis</pubtitle> 399, 1, ed.
             Besthorn-Heiberg, p. 55) does not give the words in this place but after the conclusion Q.E.D.,
             which shows that they constitute a <em>scholium</em> only. They were doubtless added by some
@@ -1104,7 +1104,7 @@
                 the triangle <m>ABC</m> to the triangle <m>ABC</m> (i.e. <m>ACB</m>),
                 the angle <m>ABC</m> to the angle <m>ACB</m>,
                 and the angle <m>ACB</m> to the angle <m>ABC</m>,
-                (for these are the angles subtended by the equal sides <m>AB</m>, <m>AC</m>.<!-- As printed: the parenthesis opened before "for these" is not closed. -->
+                (for these are the angles subtended by the equal sides <m>AB</m>, <m>AC</m>).<fn xml:id="book-1-propositions-corrected-1">The original prints <q>AC.</q> with no closing parenthesis, an apparent typo. The parenthesis opened before <q>for these</q> is never closed; the parenthetical clause ends the sentence.</fn>
             </p>
             <p>
                 Therefore in isosceles triangles the angles at the base are equal.<rq/>
@@ -1287,7 +1287,7 @@
                 were distinguished.
             </p>
             <p>
-                (1) The leading form (<foreign xml:lang="grc">προηγουμένη</foreign>), the conversion <em>par excellence</em> (<foreign xml:lang="grc">ἡ κυρίως
+                (1) The <term>leading form</term> (<foreign xml:lang="grc">προηγουμένη</foreign>), the conversion <em>par excellence</em> (<foreign xml:lang="grc">ἡ κυρίως
                 <!-- page 257 (PDF 270) -->
                 ἀντιστροφή</foreign>), is the complete or simple conversion in which the hypothesis
                 and the conclusion of a theorem change places exactly, the conclusion of the
@@ -1494,7 +1494,7 @@
         </p>
 
         <p>
-            1<ndash/>6. In an English translation of the enunciation of this proposition it is absolutely
+            1<mdash/>6. In an English translation of the enunciation of this proposition it is absolutely
             necessary, in order to make it intelligible, to insert some words which are not in the Greek.
             The reason is partly that the Greek enunciation is itself very elliptical, and partly that some
             words used in it conveyed more meaning than the corresponding words in English do.
@@ -1777,7 +1777,7 @@
             they are upon the equal (base) <m>AEB</m>.</q>
         </p>
         <p>
-            Heiberg (<pubtitle>Mathematisches su Aristoteles</pubtitle><!-- As printed: "su" (no descender visible on the 150-dpi image); "zu" is meant. book-1-notes records the same title so, PDF 169. -->, p. 18) thinks that the form of the
+            Heiberg (<pubtitle>Mathematisches zu Aristoteles</pubtitle>, p. 18) thinks that the form of the
             conclusion quoted is an indication that in the corresponding proposition to
             Eucl. <xref ref="book-1-propositions-proposition-8" text="custom">I. 8</xref>, as it lay before Aristotle, it was maintained that the <em>triangles</em> were
             equal, and not only the angles, and <q>we see here therefore, in a clear example,
@@ -1895,7 +1895,7 @@
             <p>
                 Therefore, by addition,
                 the whole angle <m>EDF</m> is equal to the
-                whole angle <m>EGF</m>.
+                whole angle <m>EGF</m>,
             </p>
             <!-- page 264 (PDF 277) -->
             <p>
@@ -2637,7 +2637,7 @@
             however calls the perpendicular, in the archaic manner, (a line drawn)
             <!-- page 272 (PDF 285) -->
             <em>gnomon-wise</em> (<foreign xml:lang="grc">κατὰ γνώμονα</foreign>), because the gnomon is also at right angles to the
-            horizon.</q> In this earlier sense the <em>gnomon</em> was a staff placed in a vertical
+            horizon.</q> In this earlier sense the <term>gnomon</term> was a staff placed in a vertical
             position for the purpose of casting shadows and so serving as a means of
             measuring time (Cantor, <pubtitle>Geschichte der Mathematik</pubtitle>, <m>\text{I}_3</m>, p. 161). The later
             meanings of the word as used in Eucl. Book II. and elsewhere will be
@@ -2958,7 +2958,7 @@
         </p>
         <p>
             Proclus rightly adds (p. 289, 18 sqq.) that it is not <em>necessary</em> to take <m>D</m> on
-            the side of <m>AB</m> away from <m>A</m><!-- As printed: "away from A"; the point not on the line is C, so "away from C" is meant. --> if an objector <q>says that there is no space on
+            the side of <m>AB</m> away from <m>C</m><fn xml:id="book-1-propositions-corrected-2">The original prints <q>away from <m>A</m></q>, an apparent misprint. A lies on AB, so no side of AB is away from it; the given point off the line is C, and PDF 285 says <q>D be taken on the side of AB remote from C</q>.</fn> if an objector <q>says that there is no space on
             <!-- page 275 (PDF 288) -->
             that side.</q> If it is not desired to trespass on that side of <m>AB</m>, we can take <m>D</m>
             anywhere on <m>AB</m> and describe the <em>arc</em> of a circle between <m>D</m> and the point
@@ -3256,8 +3256,8 @@
         </corollary>
 
         <p>
-            1. <alert>the vertical angles.</alert> The difference between <em>adjacent</em> angles (<foreign xml:lang="grc">αἱ ἐφεξῆς γωνίαι</foreign>) and
-            <em>vertical</em> angles (<foreign xml:lang="grc">αἱ κατὰ κορυφὴν γωνίαι</foreign>) is thus explained by Proclus (p. 298, 14<mdash/>24). The
+            1. <alert>the vertical angles.</alert> The difference between <term>adjacent</term> angles (<foreign xml:lang="grc">αἱ ἐφεξῆς γωνίαι</foreign>) and
+            <term>vertical</term> angles (<foreign xml:lang="grc">αἱ κατὰ κορυφὴν γωνίαι</foreign>) is thus explained by Proclus (p. 298, 14<mdash/>24). The
             first term describes the angles made by two straight lines when one only is divided by the
             other, i.e. when one straight line meets another at a point which is not either of its extremities,
             but is not itself produced beyond the point of meeting. When the first straight line <em>is</em>
@@ -4682,7 +4682,7 @@
         </p>
 
         <p>
-            2<ndash/>4. This is the first case in the <pubtitle>Elements</pubtitle> of a <foreign xml:lang="grc">διορισμός</foreign> to a problem in the sense of a
+            2<mdash/>4. This is the first case in the <pubtitle>Elements</pubtitle> of a <foreign xml:lang="grc">διορισμός</foreign> to a problem in the sense of a
             statement of the conditions or limits of the possibility of a solution. The criterion is of
             course supplied by the preceding proposition.
         </p>
@@ -5485,7 +5485,7 @@
         </p>
 
         <p>
-            2<ndash/>3. <alert>the side adjoining the equal angles,</alert> <foreign xml:lang="grc">πλευρὰν τὴν πρὸς ταῖς ἴσαις γωνίαις</foreign>.
+            2<mdash/>3. <alert>the side adjoining the equal angles,</alert> <foreign xml:lang="grc">πλευρὰν τὴν πρὸς ταῖς ἴσαις γωνίαις</foreign>.
         </p>
         <p>
             29. <alert>is by hypothesis equal.</alert> <foreign xml:lang="grc">ὑπόκειται ἴση</foreign>, according to the elegant Greek idiom.
@@ -5527,7 +5527,7 @@
             <q>observed</q> the angle <m>BAC</m>. Cantor is more
             definite (<pubtitle>Gesch. d. Math.</pubtitle> <m>\text{I}_3</m>, p. 145), for he says that
             the problem was nearly related to that of finding the
-            <em>Seqt</em> from given sides. By the <em>Seqt</em> in the Papyrus Rhind is meant, according
+            <em>Seqt</em> from given sides. By the <term>Seqt</term> in the Papyrus Rhind is meant, according
             to the conjecture of Cantor and Eisenlohr, a <em>number</em> representing the ratio to
             one another of the lengths of certain lines in pyramids or obelisks; sometimes
             it is practically equivalent to the <em>cosine</em> of the angle made by the sloping edge
@@ -5560,8 +5560,8 @@
             </image>
         </figure>
         <p>
-            Max C. P. Schmidt also (<pubtitle>Kulturhistorische Beiträge sur Kenntnis des
-            griechischen und römischen Altertums</pubtitle><!-- As printed: "sur" (the letter is the same glyph as the s of "Kulturhistorische" at 500 dpi); "zur" is meant. Compare PDF 262, 275. -->, 1906, p. 32) similarly supposes Thales to
+            Max C. P. Schmidt also (<pubtitle>Kulturhistorische Beiträge zur Kenntnis des
+            griechischen und römischen Altertums</pubtitle>, 1906, p. 32) similarly supposes Thales to
             have had a right angle made of wood or bronze with the legs graduated, to
             have placed it in the position <m>ADE</m> (<m>A</m> being the position of his eye), and
             then to have read off the lengths <m>AD</m>, <m>DE</m> respectively, and worked out the
@@ -5922,7 +5922,7 @@
             </p>
             <p>
                 I do not quite concur in the interpretation which Heiberg places upon
-                these passages (<pubtitle>Mathematisches su Aristoteles</pubtitle><!-- As printed: "su"; "zu" is meant (see PDF 275). -->, pp. 18<mdash/>19). He says, first,
+                these passages (<pubtitle>Mathematisches zu Aristoteles</pubtitle>, pp. 18<mdash/>19). He says, first,
                 that the allusion to the <q>interior angle</q> being <q>greater than the exterior</q> in
                 the second passage shows that the reference in the first passage must be to
                 Eucl. <xref ref="book-1-propositions-proposition-28" text="custom">I. 28</xref> and not to <xref ref="book-1-propositions-proposition-27" text="custom">I. 27</xref>, and he therefore takes the words <foreign xml:lang="grc">ὅτι ὡδὶ ἴσαι</foreign> in
@@ -6203,10 +6203,8 @@
             <foreign xml:lang="grc">αἱ δὲ ἀπ᾽ ἐλασσόνων ἢ δύο ὀρθῶν ἐκβαλλόμεναι εἰς ἄπειρον συμπίπτουσιν</foreign>, a variation from the
             more explicit language of <xref ref="book-1-definitions-postulate-5" text="custom">Postulate 5</xref>. A good deal is left to be understood, namely that the
             straight lines begin from points at which they meet a transversal, and make with it internal
-            angles on the same side the sum of which is equal to two right angles.
+            angles on the same side the sum of which is less than two right angles.<fn xml:id="book-1-propositions-corrected-3">The original prints <q>is equal to two right angles</q>, an apparent typo. The note explains the phrase <q>from angles less than two right angles</q> (Post. 5); lines whose internal angles make two right angles do not meet.</fn>
         </p>
-        <!-- As printed: "is equal to two right angles" at the end of the note on line 23; "less than" is
-             evidently meant. Checked on the page image. -->
         <p>
             26. <alert>because they are by hypothesis parallel,</alert> literally <q>because they are supposed
             parallel,</q> <foreign xml:lang="grc">διὰ τὸ παραλλήλους αὐτὰς ὑποκεῖσθαι</foreign>.
@@ -7589,7 +7587,7 @@
                 the recent developments of the theory of equivalence on new lines represented
                 by the researches of W. Bolyai, Duhamel, De Zolt, Stolz, Schur, Veronese,
                 Hilbert and others, and must refer the reader to Ugo Amaldi's article <pubtitle>Sulla
-                teoria dell' equivalensa</pubtitle><!-- As printed: "equivalensa" (the italic letter looks like s at 150 dpi); "equivalenza" is meant. Compare "su" for "zu" on PDF 262, 275. --> in <pubtitle>Questioni riguardanti la geometria elementare</pubtitle>
+                teoria dell' equivalenza</pubtitle> in <pubtitle>Questioni riguardanti la geometria elementare</pubtitle>
                 (Bologna, 1900), pp. 103<mdash/>142, and to Max Simon, <pubtitle>Über die Entwicklung der
                 Elementar-geometrie im XIX. Jahrhundert</pubtitle> (Leipzig, 1906), pp. 115<mdash/>120, with
                 their full references to the literature of the subject. I may however refer to
@@ -7688,8 +7686,8 @@
                 p. 184) that <q><em>solid loci</em> have obtained their name from the fact that the lines
                 used in the solution of problems regarding them have their origin in the
                 section of solids, for example the sections of the cone and several others.</q>
-                Similarly we gather from Pappus that <em>plane loci</em> were straight lines and circles,
-                and <em>solid loci</em> were conics. Thus he tells us (VII. p. 672, 20) that Aristaeus
+                Similarly we gather from Pappus that <term>plane loci</term> were straight lines and circles,
+                and <term>solid loci</term> were conics. Thus he tells us (VII. p. 672, 20) that Aristaeus
                 wrote five books of <pubtitle>Solid Loci</pubtitle> <q>supplementary to (literally, continuous with)
                 the conics</q>; and, though Hultsch brackets the passage (VII. p. 662, 10<mdash/>15)
                 which says plainly that <em>plane loci</em> are straight lines and circles, while <em>solid loci</em>
@@ -7702,7 +7700,7 @@
                 and Eutocius speak of other <em>solid loci</em> besides conics, there is nothing in
                 Pappus to support the wider application of the term. According to Pappus
                 (III. p. 54, 16<mdash/>21) problems which could not be solved by means of straight
-                lines, circles, or conics were <em>linear</em> (<foreign xml:lang="grc">γραμμικά</foreign>) because they used for their
+                lines, circles, or conics were <term>linear</term> (<foreign xml:lang="grc">γραμμικά</foreign>) because they used for their
                 construction lines having a more complicated and unnatural origin than those
                 mentioned, namely such curves as <em>quadratrices</em>, conchoids and cissoids.
                 Similarly, in the passage supposed to be interpolated, <em>linear loci</em> are distinguished
@@ -7738,9 +7736,9 @@
                 seem to be thus brought to another and different classification of loci
                 corresponding to that quoted by Pappus (VII. p. 660, 18 sqq.) from the preliminary
                 exposition given by Apollonius in his <pubtitle>Plane Loci</pubtitle>. According to this,
-                loci in general are of three kinds: (1) <foreign xml:lang="grc">ἐφεκτικοί</foreign>, <em>holding-in</em>, in which sense
+                loci in general are of three kinds: (1) <foreign xml:lang="grc">ἐφεκτικοί</foreign>, <term>holding-in</term>, in which sense
                 the locus of a point is a point, of a line a line, of a surface a surface, and of a
-                solid a solid, (2) <foreign xml:lang="grc">διεξοδικοί</foreign>, <em>moving along</em>, a line being in this sense a locus of a
+                solid a solid, (2) <foreign xml:lang="grc">διεξοδικοί</foreign>, <term>moving along</term>, a line being in this sense a locus of a
                 point, a surface of a line and a solid of a surface, (3) <foreign xml:lang="grc">ἀναστροφικοί</foreign>, where a
                 surface is a locus of a point and a solid of a line. Thus the locus in this
                 proposition, whether it is the space between the two parallels regarded as the
@@ -10144,7 +10142,6 @@
                 (<articletitle>Haben die alten Inder den Pythagoreischen Lehrsatz und das Irrationale
                 gekannt?</articletitle> in the <pubtitle>Bibliotheca Mathematica</pubtitle>, <m>\text{VII}_3</m>, 1906, pp. 6<mdash/>23. See also
                 Cantor's <pubtitle>Geschichte der Mathematik</pubtitle>, <m>\text{I}_3</m>, pp. 635<mdash/>645.
-                <!-- As printed: the parenthesis opened before "Haben die alten Inder" is not closed. -->
             </p>
             <!-- page 361 (PDF 374) -->
             <p>
