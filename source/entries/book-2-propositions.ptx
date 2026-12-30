@@ -1,7 +1,3280 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="book-2-propositions" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Book II. Propositions</title>
-    <p>
-        Not yet transcribed (printed pages 375-410).
-    </p>
+    <!-- The heading is printed "BOOK II. PROPOSITIONS." at the head of p. 375 (PDF 388), a fresh page. -->
+    <!-- Euclid's text carries line numbers (5, 10, 15, ...) in its left margin, to which the textual notes
+         in small type refer ("10. the rectangle A, BC."). The margin numbers are not transcribed; each
+         note quotes the words it is about. -->
+    <!-- The bracketed citations that the page sets at the right margin of Euclid's text ("[I. 31]") are
+         written at the end of the sentence they stand against. -->
+    <!-- A reader's pencil marks in the margins are not transcribed. -->
+
+    <!-- page 375 (PDF 388) -->
+    <!-- Original: PROPOSITION 1. -->
+    <section xml:id="book-2-propositions-proposition-1">
+        <title>Proposition 1</title>
+        <proposition xml:id="book-2-propositions-enunciation-1">
+            <statement>
+                <p>
+                    If there be two straight lines, and one of them be cut into any number of segments
+                    whatever, the rectangle contained by the two straight lines is equal to the rectangles
+                    contained by the uncut straight line and each of the segments.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>A</m>, <m>BC</m> be two straight lines, and let <m>BC</m> be cut at random at the points <m>D</m>, <m>E</m>;
+        </p>
+        <p>
+            I say that the rectangle contained by <m>A</m>, <m>BC</m> is equal to the rectangle contained by
+            <m>A</m>, <m>BD</m>, that contained by <m>A</m>, <m>DE</m> and that contained by <m>A</m>, <m>EC</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 375 -->
+        <figure xml:id="book-2-propositions-figure-prop-1">
+            <caption></caption>
+            <image source="book-2-propositions-figure-1" width="40%">
+                <description>
+                    <p>
+                        A short horizontal line <m>A</m> above a long rectangle. The top side of the rectangle is
+                        <m>BC</m>, cut at <m>D</m> and <m>E</m>; its left side runs down from <m>B</m> through <m>G</m>
+                        and is produced a little below to <m>F</m>. The bottom side is <m>GH</m>, and the lines
+                        <m>DK</m>, <m>EL</m> are drawn down from <m>D</m>, <m>E</m> to <m>K</m>, <m>L</m> on <m>GH</m>,
+                        dividing the rectangle <m>BH</m> into the three rectangles <m>BK</m>, <m>DL</m>, <m>EH</m>.
+                        The line <m>A</m> is as long as <m>BG</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let <m>BF</m> be drawn from <m>B</m> at right angles to <m>BC</m>;
+            [<xref ref="book-1-propositions-proposition-11" text="custom">I. 11</xref>]
+            let <m>BG</m> be made equal to <m>A</m>, [<xref ref="book-1-propositions-proposition-3" text="custom">I. 3</xref>]
+            through <m>G</m> let <m>GH</m> be drawn parallel to <m>BC</m>,
+            [<xref ref="book-1-propositions-proposition-31" text="custom">I. 31</xref>]
+            and through <m>D</m>, <m>E</m>, <m>C</m> let <m>DK</m>, <m>EL</m>, <m>CH</m> be drawn parallel to <m>BG</m>.
+        </p>
+        <p>
+            Then <m>BH</m> is equal to <m>BK</m>, <m>DL</m>, <m>EH</m>.
+        </p>
+        <p>
+            Now <m>BH</m> is the rectangle <m>A</m>, <m>BC</m>, for it is contained by <m>GB</m>, <m>BC</m>, and
+            <m>BG</m> is equal to <m>A</m>;
+        </p>
+        <p>
+            <m>BK</m> is the rectangle <m>A</m>, <m>BD</m>, for it is contained by <m>GB</m>, <m>BD</m>, and
+            <m>BG</m> is equal to <m>A</m>;
+        </p>
+        <p>
+            and <m>DL</m> is the rectangle <m>A</m>, <m>DE</m>, for <m>DK</m>, that is <m>BG</m>
+            [<xref ref="book-1-propositions-proposition-34" text="custom">I. 34</xref>], is equal to <m>A</m>.
+        </p>
+        <p>
+            Similarly also <m>EH</m> is the rectangle <m>A</m>, <m>EC</m>.
+        </p>
+        <p>
+            Therefore the rectangle <m>A</m>, <m>BC</m> is equal to the rectangle <m>A</m>, <m>BD</m>, the
+            rectangle <m>A</m>, <m>DE</m> and the rectangle <m>A</m>, <m>EC</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <!-- page 376 (PDF 389) -->
+        <p>
+            10. <alert>the rectangle <m>A</m>, <m>BC</m>.</alert> From this point onward I shall translate thus in cases where
+            Euclid leaves out the word <em>contained</em> (<foreign xml:lang="grc">περιεχόμενον</foreign>). Though the word <q>rectangle</q> is also
+            omitted in the Greek (the neuter article being sufficient to show that the rectangle is
+            meant), it cannot be dispensed with in English. De Morgan advises the use of the expression
+            <q>the rectangle <em>under</em> two lines.</q> This does not seem to me a very good expression,
+            and, if used in a translation from the Greek, it might suggest that <foreign xml:lang="grc">ὑπό</foreign> in <foreign xml:lang="grc">τὸ ὑπό</foreign> meant
+            <em>under</em>, which it does not.
+        </p>
+
+        <p>
+            This proposition, the geometrical equivalent of the algebraical formula
+            <md>
+                <mrow>a(b + c + d + \dots) = ab + ac + ad + \dots,</mrow>
+            </md>
+            can, of course, easily be extended so as to correspond to the more general
+            algebraical proposition that the product of an expression consisting of any
+            number of terms added together and another expression also consisting of
+            any number of terms added together is equal to the sum of all the products
+            obtained by multiplying each term of one expression by all the terms of the
+            other expression, one after another. The geometrical proof of the more
+            general proposition would be effected by means of a figure showing all the
+            rectangles corresponding to the partial products, in the same way as they are
+            shown in the simpler case of <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>; the difference would be that a series of
+            parallels to <m>BC</m> would have to be drawn as well as the series of parallels
+            to <m>BF</m>.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 2. -->
+    <section xml:id="book-2-propositions-proposition-2">
+        <title>Proposition 2</title>
+        <proposition xml:id="book-2-propositions-enunciation-2">
+            <statement>
+                <p>
+                    If a straight line be cut at random, the rectangle contained by the whole and both of the
+                    segments is equal to the square on the whole.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let the straight line <m>AB</m> be cut at random at the point <m>C</m>;
+        </p>
+        <p>
+            I say that the rectangle contained by <m>AB</m>, <m>BC</m> together with the rectangle contained by
+            <m>BA</m>, <m>AC</m> is equal to the square on <m>AB</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 376 -->
+        <figure xml:id="book-2-propositions-figure-prop-2">
+            <caption></caption>
+            <image source="book-2-propositions-figure-2" width="24%">
+                <description>
+                    <p>
+                        The square <m>ADEB</m>, with <m>A</m>, <m>B</m> at the top corners and <m>D</m>, <m>E</m> at the
+                        bottom corners. The point <m>C</m> on <m>AB</m>, a little to the right of <m>A</m>, is joined by a
+                        vertical line to <m>F</m> on <m>DE</m>, dividing the square into the narrow rectangle <m>AF</m>
+                        and the wider rectangle <m>CE</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let the square <m>ADEB</m> be described on <m>AB</m>
+            [<xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>], and let <m>CF</m> be drawn through
+            <m>C</m> parallel to either <m>AD</m> or <m>BE</m>. [<xref ref="book-1-propositions-proposition-31" text="custom">I. 31</xref>]
+        </p>
+        <p>
+            Then <m>AE</m> is equal to <m>AF</m>, <m>CE</m>.
+        </p>
+        <p>
+            Now <m>AE</m> is the square on <m>AB</m>;
+        </p>
+        <p>
+            <m>AF</m> is the rectangle contained by <m>BA</m>, <m>AC</m>, for it is contained by <m>DA</m>, <m>AC</m>, and
+            <m>AD</m> is equal to <m>AB</m>;
+        </p>
+        <p>
+            and <m>CE</m> is the rectangle <m>AB</m>, <m>BC</m>, for <m>BE</m> is equal to <m>AB</m>.
+        </p>
+        <p>
+            Therefore the rectangle <m>BA</m>, <m>AC</m> together with the rectangle <m>AB</m>, <m>BC</m> is equal to
+            the square on <m>AB</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <!-- page 377 (PDF 390) -->
+        <p>
+            The <em>fact</em> asserted in the enunciation of this proposition has already been
+            used in the proof of <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>; but there was no occasion in that proof to observe
+            that the two rectangles <m>BL</m>, <m>CL</m> making up the square on <m>BC</m> are the
+            rectangles contained by <m>BC</m> and the two parts, respectively, into which it is
+            divided by the perpendicular from <m>A</m> on <m>BC</m>. It is this fact which it is
+            necessary to state in this proposition, in accordance with the plan of <xref ref="book-2" text="custom">Book II.</xref>
+        </p>
+        <p>
+            The second and third propositions are of course particular cases of the
+            first. They were no doubt separately enunciated by Euclid in order that they
+            might be immediately available for use hereafter, instead of having to be
+            deduced for the particular occasion from <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>. For, if they had not been thus
+            separately stated, it would scarcely have been practicable to quote them later
+            without explaining at the same time that they are included in <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref> as particular
+            cases. And, though the propositions are not used by Euclid in the later
+            propositions of <xref ref="book-2" text="custom">Book II.</xref>, they are used afterwards in XIII. 10<!-- XREF: Volume III, Book XIII, Proposition 10, not in this book --> and IX. 15<!-- XREF: Volume II, Book IX, Proposition 15, not in this book -->
+            respectively; and they are of extreme importance for geometry generally,
+            being constantly used by Pappus, for example, who frequently quotes the
+            third proposition by the Book and number.
+        </p>
+        <p>
+            Attention has been called to the fact that <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref> is never used by Euclid;
+            and this may seem no less remarkable than the fact that <xref ref="book-2-propositions-proposition-2" text="custom">II. 2</xref>, <xref ref="book-2-propositions-proposition-3" text="custom">3</xref> are not again
+            used in <xref ref="book-2" text="custom">Book II.</xref> But it is important, I think, to observe that the proofs of
+            all the first ten propositions of <xref ref="book-2" text="custom">Book II.</xref> are practically independent of each
+            other, though the results are really so interwoven that they can often be
+            deduced from each other in a variety of ways. What then was Euclid's
+            intention, first in inserting some propositions not immediately required, and
+            secondly in making the proofs of the first ten practically independent of
+            each other? Surely the object was to show the power of the <em>method</em> of
+            geometrical algebra as much as to arrive at results. From the point of view
+            of illustrating the <em>method</em>, there can be no doubt that Euclid's procedure is
+            far more instructive than the semi-algebraical substitutes which seem to find
+            a good deal of favour; practically it means that, instead of relying on our
+            memory of a few standard formulae, we can use the machinery given us by
+            Euclid's method to prove immediately <foreign xml:lang="la">ab initio</foreign> any of the propositions taken
+            at random.
+        </p>
+        <p>
+            Let us contrast with Euclid's plan the semi-algebraical alternative. One
+            editor, for example, thinks that, as <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref> is not used by Euclid afterwards, it
+            seems more logical to deduce from it those of the subsequent propositions
+            which can be readily so deduced. Putting this idea into practice, he proves
+            <xref ref="book-2-propositions-proposition-2" text="custom">II. 2</xref> and <xref ref="book-2-propositions-proposition-3" text="custom">3</xref> by quoting <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>, then proves <xref ref="book-2-propositions-proposition-4" text="custom">II. 4</xref> by means of <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref> and <xref ref="book-2-propositions-proposition-3" text="custom">3</xref>, <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref> and
+            <xref ref="book-2-propositions-proposition-6" text="custom">6</xref> by means of <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>, <xref ref="book-2-propositions-proposition-3" text="custom">3</xref> and <xref ref="book-2-propositions-proposition-4" text="custom">4</xref>, and so on. The result is ultimately to deduce
+            the whole of the first ten propositions from <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>, which Euclid does not use at
+            all; and this is to give an importance to <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref> which is altogether disproportionate
+            and, by starting with such a narrow foundation, to make the whole
+            structure of <xref ref="book-2" text="custom">Book II.</xref> top-heavy.
+        </p>
+        <p>
+            Editors have of course been much influenced by a desire to make the
+            proofs of the propositions of <xref ref="book-2" text="custom">Book II.</xref> easier, as they think, for schoolboys.
+            But, even from this point of view, is it an improvement to deduce <xref ref="book-2-propositions-proposition-2" text="custom">II. 2</xref> and <xref ref="book-2-propositions-proposition-3" text="custom">3</xref>
+            from <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref> as corollaries? I doubt it. For, in the first place, Euclid's figures
+            <em>visualise</em> the results and so make it easier to grasp their meaning; the truth
+            of the propositions is made clear even to the eye. Then, in the matter of
+            brevity, to which such an exaggerated importance is attached, Euclid's proof
+            positively has the advantage. Counting a capital letter or a collocation of such
+            as one word, I find, e.g., that Mr H. M. Taylor's proof of <xref ref="book-2-propositions-proposition-2" text="custom">II. 2</xref> contains
+            <!-- page 378 (PDF 391) -->
+            120 words, of which 8 represent the construction. Euclid's as above translated
+            has 126 words, of which 22 are descriptive of the construction; therefore
+            the actual <em>proof</em> by Euclid has 8 words fewer than Mr Taylor's, and the extra
+            words due to the construction in Euclid are much more than atoned for by
+            the advantage of picturing the result in the figure.
+        </p>
+        <p>
+            The advantages then which Euclid's method may claim are, I think, these:
+            in the case of <xref ref="book-2-propositions-proposition-2" text="custom">II. 2</xref>, <xref ref="book-2-propositions-proposition-3" text="custom">3</xref> it produces the result more easily and clearly than does
+            the alternative proof by means of <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>, and, in its general application, it is
+            more powerful in that it makes us independent of any recollection of results.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 3. -->
+    <section xml:id="book-2-propositions-proposition-3">
+        <title>Proposition 3</title>
+        <proposition xml:id="book-2-propositions-enunciation-3">
+            <statement>
+                <p>
+                    If a straight line be cut at random, the rectangle contained by the whole and one of the
+                    segments is equal to the rectangle contained by the segments and the square on the
+                    aforesaid segment.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let the straight line <m>AB</m> be cut at random at <m>C</m>;
+        </p>
+        <p>
+            I say that the rectangle contained by <m>AB</m>, <m>BC</m> is equal to the rectangle contained by
+            <m>AC</m>, <m>CB</m> together with the square on <m>BC</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 378 -->
+        <figure xml:id="book-2-propositions-figure-prop-3">
+            <caption></caption>
+            <image source="book-2-propositions-figure-3" width="29%">
+                <description>
+                    <p>
+                        A rectangle with <m>A</m>, <m>B</m> at the top corners and <m>F</m>, <m>E</m> at the bottom corners.
+                        The point <m>C</m> on <m>AB</m> is joined by a vertical line to <m>D</m> on <m>FE</m>, cutting off on
+                        the right the square <m>CDEB</m> and leaving on the left the narrower rectangle <m>AD</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let the square <m>CDEB</m> be described on <m>CB</m>;
+            [<xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>]
+            let <m>ED</m> be drawn through to <m>F</m>,
+            and through <m>A</m> let <m>AF</m> be drawn parallel to either <m>CD</m> or <m>BE</m>.
+            [<xref ref="book-1-propositions-proposition-31" text="custom">I. 31</xref>]
+        </p>
+        <p>
+            Then <m>AE</m> is equal to <m>AD</m>, <m>CE</m>.
+        </p>
+        <p>
+            Now <m>AE</m> is the rectangle contained by <m>AB</m>, <m>BC</m>, for it is contained by <m>AB</m>,
+            <m>BE</m>, and <m>BE</m> is equal to <m>BC</m>;
+        </p>
+        <p>
+            <m>AD</m> is the rectangle <m>AC</m>, <m>CB</m>, for <m>DC</m> is equal to <m>CB</m>;
+        </p>
+        <p>
+            and <m>DB</m> is the square on <m>CB</m>.
+        </p>
+        <p>
+            Therefore the rectangle contained by <m>AB</m>, <m>BC</m> is equal to the rectangle contained by
+            <m>AC</m>, <m>CB</m> together with the square on <m>BC</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            If we leave out of account the contents of <xref ref="book-2" text="custom">Book II.</xref> itself and merely look
+            to the applicability of propositions to general use, this proposition and the
+            preceding are, as already indicated, of great importance, and particularly so to
+            the semi-algebraical method just described, which seems to have found its first
+            exponents in Heron and Pappus. Thus the proposition that <em>the difference of
+            the squares on two straight lines is equal to the rectangle contained by the sum
+            <!-- page 379 (PDF 392) -->
+            and the difference of the straight lines</em>, which is generally given as equivalent to
+            <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>, <xref ref="book-2-propositions-proposition-6" text="custom">6</xref>, can be proved by means of <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>, <xref ref="book-2-propositions-proposition-2" text="custom">2</xref>, <xref ref="book-2-propositions-proposition-3" text="custom">3</xref>, as shown
+            by Lardner. For suppose the given straight lines are
+            <m>AB</m>, <m>BC</m>, the latter being measured along <m>BA</m>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the line "by Lardner. For suppose the given
+             straight lines are", p. 379 -->
+        <figure xml:id="book-2-propositions-figure-prop-3-lardner">
+            <caption></caption>
+            <image source="book-2-propositions-figure-4" width="23%">
+                <shortdescription>A straight line AB, with the point C on it nearer to A than to B.</shortdescription>
+            </image>
+        </figure>
+        <p>
+            Then, by <xref ref="book-2-propositions-proposition-2" text="custom">II. 2</xref>, the square on <m>AB</m> is equal to the sum of the rectangles
+            <m>AB</m>, <m>BC</m> and <m>AB</m>, <m>AC</m>.
+        </p>
+        <p>
+            By <xref ref="book-2-propositions-proposition-3" text="custom">II. 3</xref>, the rectangle <m>AB</m>, <m>BC</m> is equal to the sum of the square on <m>BC</m>
+            and the rectangle <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            Therefore the square on <m>AB</m> is equal to the square <m>BC</m> together with the
+            sum of the rectangles <m>AC</m>, <m>AB</m> and <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            But, by <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>, the sum of the latter rectangles is equal to the rectangle
+            contained by <m>AC</m> and the sum of <m>AB</m>, <m>BC</m>, i.e. the rectangle contained by the
+            sum and difference of <m>AB</m>, <m>BC</m>.
+        </p>
+        <p>
+            Hence the square on <m>AB</m> is equal to the square on <m>BC</m> and the rectangle
+            contained by the sum and difference of <m>AB</m>, <m>BC</m>;
+        </p>
+        <p>
+            that is, the difference of the squares on <m>AB</m>, <m>BC</m> is equal to the rectangle
+            contained by the sum and difference of <m>AB</m>, <m>BC</m>.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 4. -->
+    <section xml:id="book-2-propositions-proposition-4">
+        <title>Proposition 4</title>
+        <proposition xml:id="book-2-propositions-enunciation-4">
+            <statement>
+                <p>
+                    If a straight line be cut at random, the square on the whole is equal to the squares on the
+                    segments and twice the rectangle contained by the segments.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let the straight line <m>AB</m> be cut at random at <m>C</m>;
+        </p>
+        <p>
+            I say that the square on <m>AB</m> is equal to the squares on <m>AC</m>, <m>CB</m> and twice the
+            rectangle contained by <m>AC</m>, <m>CB</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 379 -->
+        <figure xml:id="book-2-propositions-figure-prop-4">
+            <caption></caption>
+            <image source="book-2-propositions-figure-5" width="29%">
+                <description>
+                    <p>
+                        The square <m>ADEB</m>, with <m>A</m>, <m>B</m> at the top corners and <m>D</m>, <m>E</m> at the
+                        bottom corners, and its diagonal <m>BD</m>. The point <m>C</m> on <m>AB</m>, near <m>B</m>, is joined
+                        by a vertical line to <m>F</m> on <m>DE</m>; it crosses the diagonal at <m>G</m>, through which the
+                        horizontal line <m>HK</m> runs from <m>H</m> on <m>AD</m> to <m>K</m> on <m>BE</m>. The square is so
+                        divided into the large square <m>HF</m> at the lower left, the small square <m>CK</m> at the upper
+                        right, and the two rectangles <m>AG</m>, <m>GE</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let the square <m>ADEB</m> be described on <m>AB</m>,
+            [<xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>]
+            let <m>BD</m> be joined;
+            through <m>C</m> let <m>CF</m> be drawn parallel to either <m>AD</m> or <m>EB</m>,
+            and through <m>G</m> let <m>HK</m> be drawn parallel to either <m>AB</m> or <m>DE</m>.
+            [<xref ref="book-1-propositions-proposition-31" text="custom">I. 31</xref>]
+        </p>
+        <p>
+            Then, since <m>CF</m> is parallel to <m>AD</m>,
+            and <m>BD</m> has fallen on them,
+            the exterior angle <m>CGB</m> is equal to the interior and opposite
+            angle <m>ADB</m>. [<xref ref="book-1-propositions-proposition-29" text="custom">I. 29</xref>]
+        </p>
+        <p>
+            But the angle <m>ADB</m> is equal to the angle <m>ABD</m>,
+        </p>
+        <p>
+            since the side <m>BA</m> is also equal to <m>AD</m>; [<xref ref="book-1-propositions-proposition-5" text="custom">I. 5</xref>]
+        </p>
+        <p>
+            therefore the angle <m>CGB</m> is also equal to the angle <m>GBC</m>,
+            so that the side <m>BC</m> is also equal to the side <m>CG</m>. [<xref ref="book-1-propositions-proposition-6" text="custom">I. 6</xref>]
+        </p>
+        <!-- page 380 (PDF 393) -->
+        <p>
+            But <m>CB</m> is equal to <m>GK</m>, and <m>CG</m> to <m>KB</m>; [<xref ref="book-1-propositions-proposition-34" text="custom">I. 34</xref>]
+        </p>
+        <p>
+            therefore <m>GK</m> is also equal to <m>KB</m>;
+        </p>
+        <p>
+            therefore <m>CGKB</m> is equilateral.
+        </p>
+        <p>
+            I say next that it is also right-angled.
+        </p>
+        <p>
+            For, since <m>CG</m> is parallel to <m>BK</m>,
+        </p>
+        <p>
+            the angles <m>KBC</m>, <m>GCB</m> are equal to two right angles.
+            [<xref ref="book-1-propositions-proposition-29" text="custom">I. 29</xref>]
+        </p>
+        <p>
+            But the angle <m>KBC</m> is right;
+        </p>
+        <p>
+            therefore the angle <m>BCG</m> is also right,
+        </p>
+        <p>
+            so that the opposite angles <m>CGK</m>, <m>GKB</m> are also right.
+            [<xref ref="book-1-propositions-proposition-34" text="custom">I. 34</xref>]
+        </p>
+        <p>
+            Therefore <m>CGKB</m> is right-angled;
+            and it was also proved equilateral;
+        </p>
+        <p>
+            therefore it is a square;
+        </p>
+        <p>
+            and it is described on <m>CB</m>.
+        </p>
+        <p>
+            For the same reason
+        </p>
+        <p>
+            <m>HF</m> is also a square;
+        </p>
+        <p>
+            and it is described on <m>HG</m>, that is <m>AC</m>. [<xref ref="book-1-propositions-proposition-34" text="custom">I. 34</xref>]
+        </p>
+        <p>
+            Therefore the squares <m>HF</m>, <m>KC</m> are the squares on <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            Now, since <m>AG</m> is equal to <m>GE</m>,
+            and <m>AG</m> is the rectangle <m>AC</m>, <m>CB</m>, for <m>GC</m> is equal to <m>CB</m>,
+        </p>
+        <p>
+            therefore <m>GE</m> is also equal to the rectangle <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            Therefore <m>AG</m>, <m>GE</m> are equal to twice the rectangle <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            But the squares <m>HF</m>, <m>CK</m> are also the squares on <m>AC</m>, <m>CB</m>;
+            therefore the four areas <m>HF</m>, <m>CK</m>, <m>AG</m>, <m>GE</m> are equal to
+            the squares on <m>AC</m>, <m>CB</m> and twice the rectangle contained by
+            <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            But <m>HF</m>, <m>CK</m>, <m>AG</m>, <m>GE</m> are the whole <m>ADEB</m>,
+            which is the square on <m>AB</m>.
+        </p>
+        <p>
+            Therefore the square on <m>AB</m> is equal to the squares on
+            <m>AC</m>, <m>CB</m> and twice the rectangle contained by <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            2. <alert>twice the rectangle contained by the segments.</alert> By a curious idiom this is in
+            Greek <q>the rectangle <em>twice contained</em> by the segments.</q> Similarly <q>twice the rectangle
+            contained by <m>AC</m>, <m>CB</m></q> is expressed as <q>the rectangle <em>twice contained</em> by <m>AC</m>, <m>CB</m></q>
+            (<foreign xml:lang="grc">τὸ δὶς ὑπὸ τῶν ΑΓ, ΓΒ περιεχόμενον ὀρθογώνιον</foreign>).
+        </p>
+        <p>
+            35, 38. <alert>described.</alert> 39, 45. <alert>the squares</alert> (before <q>on</q>). These words are not in the
+            Greek, which simply says that the squares <q>are on</q> (<foreign xml:lang="grc">εἰσὶν ἀπό</foreign>) their respective sides.
+        </p>
+        <p>
+            46. <alert>areas.</alert> It is necessary to supply some substantive (the Greek leaves it to be understood);
+            and I prefer <q>areas</q> to <q>figures.</q>
+        </p>
+
+        <!-- page 381 (PDF 394) -->
+        <p>
+            The editions of the Greek text which preceded that of E. F. August
+            (Berlin, 1826<mdash/>9) give a second proof of this proposition introduced by the
+            usual word <foreign xml:lang="grc">ἄλλως</foreign> or <q>otherwise thus.</q> Heiberg follows August in omitting
+            this proof, which is attributed to Theon, and which is indeed not worth
+            reproducing, since it only differs from the genuine proof in that portion of it
+            which proves that <m>CGKB</m> is a square. The proof that <m>CGKB</m> is equilateral
+            is rather longer than Euclid's, and the only interesting point to notice is that,
+            whereas Euclid still, as in <xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>, seems to regard it as necessary to prove that
+            <em>all</em> the angles of <m>CGKB</m> are right angles before he concludes that it is <em>right-angled</em>,
+            Theon says simply <q>And it also has the angle <m>CBK</m> right; therefore
+            <m>CK</m> is a square.</q> The shorter form indicates a legitimate abbreviation of the
+            genuine proof; because there can be no need to repeat exactly that part of the
+            proof of <xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref> which shows that <em>all</em> the angles of the figure there constructed
+            are right when one is.
+        </p>
+        <p>
+            There is also in the Greek text a Porism which is undoubtedly interpolated:
+            <q>From this it is manifest that in square areas the parallelograms about the
+            diameter are squares.</q> Heiberg doubted its genuineness when preparing his
+            edition, and conjectured that it too may have been added by Theon; but the
+            matter is placed beyond doubt by a papyrus-fragment referred to already (see
+            Heiberg, <pubtitle>Paralipomena zu Euklid</pubtitle>, in <pubtitle>Hermes</pubtitle> XXXVIII., 1903, p. 48) in which
+            the Porism was evidently wanting. It is the only Porism in <xref ref="book-2" text="custom">Book II.</xref>, but
+            does not correspond to Proclus' remark (p. 304, 2) that <q>the Porism found in
+            the second book belongs to a <em>problem</em>.</q> Heiberg regards these words as
+            referring to the Porism to IV. 15<!-- XREF: Volume II, Book IV, Proposition 15, not in this book -->, the correct reading having probably been not
+            <foreign xml:lang="grc">δευτέρῳ</foreign> but <foreign xml:lang="grc">δʹ</foreign>, i.e. <foreign xml:lang="grc">τετάρτῳ</foreign>.
+        </p>
+        <p>
+            The semi-algebraical proof of this proposition is very easy, and is of course
+            old enough, being found in Clavius and in most later editions. It proceeds
+            thus.
+        </p>
+        <p>
+            By <xref ref="book-2-propositions-proposition-2" text="custom">II. 2</xref>, the square on <m>AB</m> is equal to the sum of the rectangles <m>AB</m>, <m>AC</m>
+            and <m>AB</m>, <m>CB</m>.
+        </p>
+        <p>
+            But, by <xref ref="book-2-propositions-proposition-3" text="custom">II. 3</xref>, the rectangle <m>AB</m>, <m>AC</m> is equal to the sum of the square on
+            <m>AC</m> and the rectangle <m>AC</m>, <m>CB</m>;
+        </p>
+        <p>
+            while, by <xref ref="book-2-propositions-proposition-3" text="custom">II. 3</xref>, the rectangle <m>AB</m>, <m>CB</m> is equal to the sum of the square on
+            <m>BC</m> and the rectangle <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            Therefore the square on <m>AB</m> is equal to the sum of the squares on
+            <m>AC</m>, <m>CB</m> and twice the rectangle <m>AC</m>, <m>CB</m>.
+        </p>
+        <p>
+            The figure of the proposition also helps to visualise, in the orthodox
+            manner, the proof of the theorem deduced above from <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref><mdash/><xref ref="book-2-propositions-proposition-3" text="custom">3</xref>, viz. that <em>the
+            difference of the squares on two given straight lines is equal to the rectangle
+            contained by the sum and the difference of the lines.</em>
+        </p>
+        <p>
+            For, if the lines be <m>AB</m>, <m>BC</m> respectively, the shorter of the lines being
+            measured along <m>BA</m>, the figure shows that
+        </p>
+        <p>
+            the square <m>AE</m> is equal to the sum of the square <m>CK</m> and the rectangles
+            <m>AF</m>, <m>FK</m>;
+        </p>
+        <p>
+            that is, the square on <m>AB</m> is equal to the sum of the square on <m>BC</m> and
+            the rectangles <m>AB</m>, <m>AC</m> and <m>AC</m>, <m>BC</m>.
+        </p>
+        <p>
+            But the rectangles <m>AB</m>, <m>AC</m> and <m>BC</m>, <m>AC</m> are, by <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref>, together equal to
+            the rectangle contained by <m>AC</m> and the sum of <m>AB</m>, <m>BC</m>,
+        </p>
+        <p>
+            i.e. to the rectangle contained by the sum and difference of <m>AB</m>, <m>BC</m>.
+        </p>
+        <p>
+            Whence the result follows as before.
+        </p>
+        <!-- page 382 (PDF 395) -->
+        <p>
+            The proposition <xref ref="book-2-propositions-proposition-4" text="custom">II. 4</xref> can also be extended to the case where a straight
+            line is divided into any number of segments; for the figure will show in like
+            manner that the square on the whole line is equal to the sum of the squares
+            on all the parts together with twice the rectangles contained by every pair of
+            the parts.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 5. -->
+    <section xml:id="book-2-propositions-proposition-5">
+        <title>Proposition 5</title>
+        <proposition xml:id="book-2-propositions-enunciation-5">
+            <statement>
+                <p>
+                    If a straight line be cut into equal and unequal segments, the rectangle contained by the
+                    unequal segments of the whole together with the square on the straight line between the
+                    points of section is equal to the square on the half.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let a straight line <m>AB</m> be cut into equal segments
+            at <m>C</m> and into unequal segments at <m>D</m>;
+        </p>
+        <p>
+            I say that the rectangle contained by <m>AD</m>, <m>DB</m> together with
+            the square on <m>CD</m> is equal to the square on <m>CB</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 382 -->
+        <figure xml:id="book-2-propositions-figure-prop-5">
+            <caption></caption>
+            <image source="book-2-propositions-figure-6" width="50%">
+                <description>
+                    <p>
+                        A long rectangle with <m>A</m>, <m>B</m> at its top corners, <m>AB</m> cut at its middle point
+                        <m>C</m> and, further right, at <m>D</m>. On <m>CB</m> the square <m>CEFB</m> hangs below, its bottom
+                        side <m>EF</m> lower than the rectangle; the diagonal <m>BE</m> is drawn. The line <m>DG</m> runs
+                        down from <m>D</m> to <m>G</m> on <m>EF</m>, crossing <m>BE</m> at <m>H</m>, and the horizontal
+                        line <m>KM</m> through <m>H</m> runs from <m>K</m>, below <m>A</m>, to <m>M</m> on <m>BF</m>, meeting
+                        <m>CE</m> at <m>L</m>. A small dotted arc about <m>H</m>, labelled <m>N</m>, <m>O</m>, <m>P</m>, marks the
+                        gnomon <m>NOP</m>, made up of <m>CH</m>, <m>HF</m> and <m>DM</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let the square <m>CEFB</m> be described on <m>CB</m>, [<xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>]
+            and let <m>BE</m> be joined;
+            through <m>D</m> let <m>DG</m> be drawn parallel to either <m>CE</m> or <m>BF</m>,
+            through <m>H</m> again let <m>KM</m> be drawn parallel to either <m>AB</m> or
+            <m>EF</m>,
+            and again through <m>A</m> let <m>AK</m> be drawn parallel to either <m>CL</m>
+            or <m>BM</m>. [<xref ref="book-1-propositions-proposition-31" text="custom">I. 31</xref>]
+        </p>
+        <p>
+            Then, since the complement <m>CH</m> is equal to the complement
+            <m>HF</m>, [<xref ref="book-1-propositions-proposition-43" text="custom">I. 43</xref>]
+            let <m>DM</m> be added to each;
+        </p>
+        <p>
+            therefore the whole <m>CM</m> is equal to the whole <m>DF</m>.
+        </p>
+        <p>
+            But <m>CM</m> is equal to <m>AL</m>,
+        </p>
+        <p>
+            since <m>AC</m> is also equal to <m>CB</m>; [<xref ref="book-1-propositions-proposition-36" text="custom">I. 36</xref>]
+        </p>
+        <p>
+            therefore <m>AL</m> is also equal to <m>DF</m>.
+        </p>
+        <p>
+            Let <m>CH</m> be added to each;
+        </p>
+        <p>
+            therefore the whole <m>AH</m> is equal to the gnomon <m>NOP</m>.
+        </p>
+        <!-- page 383 (PDF 396) -->
+        <p>
+            But <m>AH</m> is the rectangle <m>AD</m>, <m>DB</m>, for <m>DH</m> is equal to
+            <m>DB</m>,
+        </p>
+        <p>
+            therefore the gnomon <m>NOP</m> is also equal to the rectangle
+            <m>AD</m>, <m>DB</m>.
+        </p>
+        <p>
+            Let <m>LG</m>, which is equal to the square on <m>CD</m>, be added to
+            each;
+        </p>
+        <p>
+            therefore the gnomon <m>NOP</m> and <m>LG</m> are equal to the
+            rectangle contained by <m>AD</m>, <m>DB</m> and the square on <m>CD</m>.
+        </p>
+        <p>
+            But the gnomon <m>NOP</m> and <m>LG</m> are the whole square
+            <m>CEFB</m>, which is described on <m>CB</m>;
+        </p>
+        <p>
+            therefore the rectangle contained by <m>AD</m>, <m>DB</m> together
+            with the square on <m>CD</m> is equal to the square on <m>CB</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            3. <alert>between the points of section</alert>, literally <q>between the <em>sections</em>,</q> the word being
+            the same (<foreign xml:lang="grc">τομή</foreign>) as that used of a conic <em>section</em>.
+        </p>
+        <p>
+            It will be observed that the gnomon is indicated in the figure by three separate letters
+            and a dotted curve. This is no doubt a clearer way of showing what exactly the gnomon is
+            than the method usual in our text-books. In this particular case the figure of the MSS. has
+            <em>two</em> M's in it, the gnomon being <foreign xml:lang="grc">ΜΝΞ</foreign>. I have corrected the lettering to avoid confusion.
+        </p>
+
+        <p>
+            It is easily seen that this proposition and the next give exactly the
+            theorem already alluded to under the last propositions, namely that <em>the
+            difference of the squares on two straight lines is equal to the rectangle contained
+            by their sum and difference.</em> The two given lines are, in <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>, the lines <m>CB</m>
+            and <m>CD</m>, and their sum and difference are respectively equal to <m>AD</m> and <m>DB</m>.
+            To show that <xref ref="book-2-propositions-proposition-6" text="custom">II. 6</xref> gives the same theorem we have only to make <m>CD</m> the
+            greater line and <m>CB</m> the less, i.e. to
+            draw <m>C'D'</m> equal to <m>CB</m>, measure
+            <m>C'B'</m> along it equal to <m>CD</m>, and then
+            produce <m>B'C'</m> to <m>A'</m>, making <m>A'C'</m> equal
+            to <m>B'C'</m>, whence it is immediately clear
+            that <m>A'D'</m> on the second line is equal
+            to <m>AD</m> on the first, while <m>D'B'</m> is also equal to <m>DB</m>, so that the rectangles
+            <m>AD</m>, <m>DB</m> and <m>A'D'</m>, <m>D'B'</m> are equal, while the difference of the squares on
+            <m>CB</m>, <m>CD</m> is equal to the difference of the squares on <m>C'D'</m>, <m>C'B'</m>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "draw C'D' equal to CB" to
+             "to B'C', whence it is immediately clear", p. 383 -->
+        <figure xml:id="book-2-propositions-figure-prop-5-primed">
+            <caption></caption>
+            <image source="book-2-propositions-figure-7" width="44%">
+                <description>
+                    <p>
+                        Two parallel horizontal lines, one above the other. The upper is <m>AB</m>, with the points
+                        <m>C</m> and <m>D</m> marked on it, <m>C</m> at its middle and <m>D</m> between <m>C</m> and <m>B</m>. The lower,
+                        set a little to the right, is <m>A'D'</m>, with the points <m>C'</m> and <m>B'</m> marked on it,
+                        <m>C'</m> under <m>C</m> and <m>B'</m> under <m>D</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Perhaps the most important fact about <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>, <xref ref="book-2-propositions-proposition-6" text="custom">6</xref> is however their bearing on
+            the
+        </p>
+        <!-- The heading below is set in bold, on a line of its own, and completes the sentence above. -->
+        <paragraphs xml:id="book-2-propositions-quadratic-equation">
+            <title>Geometrical solution of a quadratic equation</title>
+            <p>
+                Suppose, in the figure of <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>, that <m>AB = a</m>, <m>DB = x</m>;
+                then
+                <md>
+                    <mrow>ax - x^2 \amp = \text{the rectangle } AH</mrow>
+                    <mrow>\amp = \text{the gnomon } NOP.</mrow>
+                </md>
+            </p>
+            <p>
+                Thus, if the area of the gnomon is given (<m>= b^2</m>, say), and if <m>a</m> is given
+                (<m>= AB</m>), the problem of solving the equation
+                <md>
+                    <mrow>ax - x^2 = b^2</mrow>
+                </md>
+                is, in the language of geometry, <em>To a given straight line</em> (<m>a</m>) <em>to apply a rectangle
+                which shall be equal to a given square</em> (<m>b^2</m>) <em>and shall fall short by a square figure</em>,
+                i.e. to construct the rectangle <m>AH</m> or the gnomon <m>NOP</m>.
+            </p>
+            <p>
+                Now we are told by Proclus (on <xref ref="book-1-propositions-proposition-44" text="custom">I. 44</xref>) that <q>these propositions are ancient
+                <!-- page 384 (PDF 397) -->
+                and the discoveries of the Muse of the Pythagoreans, the application of
+                areas, their exceeding and their falling-short.</q> We can therefore hardly
+                avoid crediting the Pythagoreans with the geometrical solution, based upon
+                <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>, <xref ref="book-2-propositions-proposition-6" text="custom">6</xref>, of the problems corresponding to the quadratic equations which
+                are directly obtainable from them. It is certain that the Pythagoreans solved
+                the problem in <xref ref="book-2-propositions-proposition-11" text="custom">II. 11</xref>, which corresponds to the quadratic equation
+                <md>
+                    <mrow>a(a - x) = x^2,</mrow>
+                </md>
+                and Simson has suggested the following easy solution of the equation now in
+                question,
+                <md>
+                    <mrow>ax - x^2 = b^2,</mrow>
+                </md>
+                on exactly similar lines.
+            </p>
+            <p>
+                Draw <m>CO</m> perpendicular to <m>AB</m> and equal to <m>b</m>; produce <m>OC</m> to <m>N</m> so
+                that <m>ON = CB</m> (or <m>\frac{1}{2}a</m>); and with <m>O</m> as centre
+                and radius <m>ON</m> describe a circle cutting <m>CB</m>
+                in <m>D</m>.
+            </p>
+            <!-- Original: unnumbered figure, set to the right of the lines "and radius ON describe" to
+                 "CB, [II. 5]", p. 384 -->
+            <figure xml:id="book-2-propositions-figure-prop-5-simson">
+                <caption></caption>
+                <image source="book-2-propositions-figure-8" width="36%">
+                    <description>
+                        <p>
+                            The figure of <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref> lettered for Simson's solution. A long rectangle hangs
+                            from the line <m>AB</m>; <m>C</m> is the middle point of <m>AB</m>, with <m>D</m> between <m>C</m> and
+                            <m>B</m>, and the square on <m>CB</m> hangs below the right half, with its diagonal from <m>B</m> to its
+                            lower left corner. The vertical through <m>D</m> crosses the diagonal at <m>H</m>, and the horizontal
+                            through <m>H</m> bounds the rectangle. The point <m>O</m> is on the left side of the square, a little
+                            above its lower corner, and <m>OD</m> is joined. An arc of the circle with centre <m>O</m> rises above
+                            <m>AB</m> to <m>N</m>, over <m>C</m>, and comes down to <m>D</m>; its other end, on <m>AC</m>, is marked
+                            <m>(E)</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Then <m>DB</m> (or <m>x</m>) is found, and therefore
+                the required rectangle <m>AH</m>.
+            </p>
+            <p>
+                For the rectangle <m>AD</m>, <m>DB</m> together with
+                the square on <m>CD</m> is equal to the square on
+                <m>CB</m>, [<xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>]
+            </p>
+            <p>
+                i.e. to the square on <m>OD</m>,
+            </p>
+            <p>
+                i.e. to the squares on <m>OC</m>, <m>CD</m>; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            </p>
+            <p>
+                whence the rectangle <m>AD</m>, <m>DB</m> is equal to the square on <m>OC</m>,
+                or
+                <md>
+                    <mrow>ax - x^2 = b^2.</mrow>
+                </md>
+            </p>
+            <p>
+                It is of course a necessary condition of the possibility of a real solution
+                that <m>b^2</m> must not be greater than<fn xml:id="book-2-propositions-corrected-1">The original prints <q>that</q>, an apparent typo for <q>than</q>.</fn> <m>(\frac{1}{2}a)^2</m>. This condition itself can easily be
+                obtained from Euclid's proposition; for, since the sum of the rectangle <m>AD</m>,
+                <m>DB</m> and the square on <m>CD</m> is equal to the square on <m>CB</m>, which is constant,
+                it follows that, as <m>CD</m> diminishes, i.e. as <m>D</m> moves nearer to <m>C</m>, the rectangle
+                <m>AD</m>, <m>DB</m> increases and, when <m>D</m> actually coincides with <m>C</m>, so that <m>CD</m>
+                vanishes, the rectangle <m>AD</m>, <m>DB</m> becomes the rectangle <m>AC</m>, <m>CB</m>, i.e. the
+                square on <m>CB</m>, and is a maximum. It will be seen also that the geometrical
+                solution of the quadratic equation derived from Euclid does not differ from
+                our practice of solving a quadratic by completing the square on the side
+                containing the terms in <m>x^2</m> and <m>x</m>.
+            </p>
+            <p>
+                But, while in this case there are two geometrically real solutions (because
+                the circle described with <m>ON</m> as radius will not only cut <m>CB</m> in <m>D</m> but will
+                also cut <m>AC</m> in another point <m>E</m>), Euclid's figure corresponds to one only of
+                the two solutions. Not that there is any doubt that Euclid was aware that the
+                method of solving the quadratic gives two solutions; he could not fail to see
+                that <m>x = BE</m> satisfies the equation as well as <m>x = BD</m>. If however he had
+                actually given us the solution of the equation, he would probably have
+                omitted to specify the solution <m>x = BE</m> because the rectangle found by means
+                of it, which would be a rectangle on the base <m>AE</m> (equal to <m>BD</m>) and with
+                altitude <m>EB</m> (equal to <m>AD</m>), is really an equal rectangle to that corresponding
+                to the other solution <m>x = BD</m>; there is therefore no real object in distinguishing
+                two solutions. This is easily understood when we regard the equation as a
+                statement of the problem of finding two magnitudes when their sum (<m>a</m>) and
+                product (<m>b^2</m>) are given, i.e. as equivalent to the simultaneous equations
+                <md>
+                    <mrow>x + y \amp = a,</mrow>
+                    <mrow>xy \amp = b^2.</mrow>
+                </md>
+                <!-- page 385 (PDF 398) -->
+                These symmetrical equations have really only one solution, as the two apparent
+                solutions are simply the result of interchanging the values of <m>x</m> and <m>y</m>. This
+                form of the problem was known to Euclid, as appears from the <pubtitle>Data</pubtitle>, Prop.
+                85, which states that, <em>If two straight lines contain a parallelogram given in
+                magnitude in a given angle, and if the sum of them be given, then shall each
+                of them be given.</em>
+            </p>
+            <p>
+                This proposition then enables us to solve the problem of finding a
+                rectangle the area and perimeter of which are both given; and it also enables
+                us to infer that, of all rectangles of given perimeter, the square has the
+                greatest area, while, the more unequal the sides are, the less is the area.
+            </p>
+            <p>
+                If in the figure of <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref> we suppose that <m>AD = a</m>, <m>BD = b</m>, we find that
+                <m>CB = (a + b)/2</m> and <m>CD = (a - b)/2</m>, and we may state the result of the
+                proposition in the following algebraical form
+                <md>
+                    <mrow>\left(\frac{a + b}{2}\right)^2 - \left(\frac{a - b}{2}\right)^2 = ab.</mrow>
+                </md>
+                This way of stating it (which could hardly have escaped the Pythagoreans)
+                gives a ready means of obtaining the two rules, respectively attributed to the
+                Pythagoreans and Plato, for finding integral square numbers which are the
+                sum of two other integral square numbers. We have only to make <m>ab</m> a
+                perfect square in the above formula. The simplest way in which this can be
+                done is to put <m>a = n^2</m>, <m>b = 1</m>, whence we have
+                <md>
+                    <mrow>\left(\frac{n^2 + 1}{2}\right)^2 - \left(\frac{n^2 - 1}{2}\right)^2 = n^2,</mrow>
+                </md>
+                and in order that the first two squares may be integral <m>n^2</m>, and therefore <m>n</m>,
+                must be odd. Hence the Pythagorean rule.
+            </p>
+            <p>
+                Suppose next that <m>a = 2n^2</m>, <m>b = 2</m>, and we have
+                <md>
+                    <mrow>(n^2 + 1)^2 - (n^2 - 1)^2 = 4n^2,</mrow>
+                </md>
+                whence Plato's rule starting from an <em>even</em> number <m>2n</m>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: PROPOSITION 6. -->
+    <section xml:id="book-2-propositions-proposition-6">
+        <title>Proposition 6</title>
+        <proposition xml:id="book-2-propositions-enunciation-6">
+            <statement>
+                <p>
+                    If a straight line be bisected and a straight line be added to it in a straight line, the
+                    rectangle contained by the whole with the added straight line and the added straight line
+                    together with the square on the half is equal to the square on the straight line made up of
+                    the half and the added straight line.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let a straight line <m>AB</m> be bisected at the point <m>C</m>, and
+            let a straight line <m>BD</m> be added to it in a straight line;
+        </p>
+        <p>
+            I say that the rectangle contained by <m>AD</m>, <m>DB</m> together
+            with the square on <m>CB</m> is equal to the square on <m>CD</m>.
+        </p>
+        <p>
+            For let the square <m>CEFD</m> be described on <m>CD</m>, [<xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>]
+            and let <m>DE</m> be joined;
+            through the point <m>B</m> let <m>BG</m> be drawn parallel to either <m>EC</m> or
+            <m>DF</m>,
+            <!-- page 386 (PDF 399) -->
+            through the point <m>H</m> let <m>KM</m> be drawn parallel to either <m>AB</m>
+            or <m>EF</m>,
+            and further through <m>A</m> let <m>AK</m>
+            be drawn parallel to either <m>CL</m>
+            or <m>DM</m>. [<xref ref="book-1-propositions-proposition-31" text="custom">I. 31</xref>]
+        </p>
+        <!-- Original: unnumbered figure, p. 386 -->
+        <figure xml:id="book-2-propositions-figure-prop-6">
+            <caption></caption>
+            <image source="book-2-propositions-figure-9" width="42%">
+                <description>
+                    <p>
+                        The line <m>AD</m> along the top, with <m>C</m> the middle point of <m>AB</m> and <m>BD</m> added beyond
+                        <m>B</m>. On <m>CD</m> the square <m>CEFD</m> hangs below, with its diagonal <m>DE</m>. The line <m>BG</m>
+                        runs down from <m>B</m> to <m>G</m> on <m>EF</m>, crossing <m>DE</m> at <m>H</m>, and the horizontal line
+                        <m>KM</m> through <m>H</m> runs from <m>K</m>, below <m>A</m>, to <m>M</m> on <m>DF</m>, crossing <m>CE</m> at <m>L</m>,
+                        so that <m>AM</m> is a long rectangle. A small dotted circle about <m>H</m>, labelled <m>N</m>, <m>O</m>,
+                        <m>P</m>, marks the gnomon <m>NOP</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Then, since <m>AC</m> is equal
+            to <m>CB</m>,
+        </p>
+        <p>
+            <m>AL</m> is also equal to <m>CH</m>. [<xref ref="book-1-propositions-proposition-36" text="custom">I. 36</xref>]
+        </p>
+        <p>
+            But <m>CH</m> is equal to <m>HF</m>. [<xref ref="book-1-propositions-proposition-43" text="custom">I. 43</xref>]
+        </p>
+        <p>
+            Therefore <m>AL</m> is also equal
+            to <m>HF</m>.
+        </p>
+        <p>
+            Let <m>CM</m> be added to each;
+        </p>
+        <p>
+            therefore the whole <m>AM</m> is equal to the gnomon <m>NOP</m>.
+        </p>
+        <p>
+            But <m>AM</m> is the rectangle <m>AD</m>, <m>DB</m>,
+        </p>
+        <p>
+            for <m>DM</m> is equal to <m>DB</m>;
+        </p>
+        <p>
+            therefore the gnomon <m>NOP</m> is also equal to the rectangle
+            <m>AD</m>, <m>DB</m>.
+        </p>
+        <p>
+            Let <m>LG</m>, which is equal to the square on <m>BC</m>, be added
+            to each;
+        </p>
+        <p>
+            therefore the rectangle contained by <m>AD</m>, <m>DB</m> together
+            with the square on <m>CB</m> is equal to the gnomon <m>NOP</m> and <m>LG</m>.
+        </p>
+        <p>
+            But the gnomon <m>NOP</m> and <m>LG</m> are the whole square
+            <m>CEFD</m>, which is described on <m>CD</m>;
+        </p>
+        <p>
+            therefore the rectangle contained by <m>AD</m>, <m>DB</m> together
+            with the square on <m>CB</m> is equal to the square on <m>CD</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            In this case the rectangle <m>AD</m>, <m>DB</m> is <q>a rectangle applied to a given
+            straight line (<m>AB</m>) but <em>exceeding</em> by a square (the side of which is equal to
+            <m>BD</m>)</q>; and the problem suggested by <xref ref="book-2-propositions-proposition-6" text="custom">II. 6</xref> is to find a rectangle of this
+            description equal to a given area, which we will, for convenience, suppose to
+            be a square; i.e., in the language of geometry, <em>to apply to a given straight
+            line a rectangle which shall be equal to a given square and shall exceed by a
+            square figure.</em>
+        </p>
+        <p>
+            We suppose that in Euclid's figure <m>AB = a</m>, <m>BD = x</m>; then, if the given
+            square be <m>b^2</m>, the problem is to solve geometrically the equation
+            <md>
+                <mrow>ax + x^2 = b^2.</mrow>
+            </md>
+        </p>
+        <p>
+            The solution of a problem theoretically equivalent to the solution of a
+            quadratic equation of this kind is presupposed in the fragment of Hippocrates'
+            <pubtitle>Quadrature of lunes</pubtitle> preserved in a quotation by Simplicius (<pubtitle>Comment. in
+            <!-- page 387 (PDF 400) -->
+            Aristot. Phys.</pubtitle> pp. 61<mdash/>68, ed. Diels) from Eudemus' <pubtitle>History of Geometry</pubtitle>. In
+            this fragment Hippocrates (5th cent. B.C.) assumes the following construction.
+        </p>
+        <p>
+            <m>AB</m> being the diameter and <m>O</m> the centre of a semicircle, and <m>C</m> being the
+            middle point of <m>OB</m> and <m>CD</m> at right
+            angles to <m>AB</m>, a straight line of length
+            such that its square is <m>1\frac{1}{2}</m> times the square
+            on the radius (i.e. of length <m>a\sqrt{\frac{3}{2}}</m>, where
+            <m>a</m> is the radius) is to be so placed, as <m>EF</m>,
+            between <m>CD</m> and the circumference <m>AD</m>
+            that it <q>verges towards <m>B</m>,</q> that is, <m>EF</m>
+            when produced passes through <m>B</m>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "angles to AB, a straight line of
+             length" to "when produced passes through B.", p. 387 -->
+        <figure xml:id="book-2-propositions-figure-prop-6-hippocrates">
+            <caption></caption>
+            <image source="book-2-propositions-figure-10" width="41%">
+                <description>
+                    <p>
+                        A semicircle on the diameter <m>AB</m>, with centre <m>O</m>; <m>C</m> is the middle point of <m>OB</m>,
+                        and <m>CD</m> rises at right angles to <m>AB</m> to <m>D</m> on the circumference. From <m>E</m> on the
+                        arc <m>AD</m> a straight line runs down to <m>B</m>, crossing <m>CD</m> at <m>F</m>; <m>EA</m> is joined.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Now the right-angled triangles <m>BFC</m>,
+            <m>BAE</m> are similar, so that
+            <md>
+                <mrow>BF : BC = BA : BE,</mrow>
+            </md>
+            and therefore the rectangle
+            <md>
+                <mrow>BE, BF \amp = \text{rect. } BA, BC</mrow>
+                <mrow>\amp = \text{sq. on } BO.</mrow>
+            </md>
+        </p>
+        <p>
+            In other words, <m>EF</m> (<m>= a\sqrt{\frac{3}{2}}</m>) being given in length, <m>BF</m> (<m>= x</m>, say) has
+            to be found such that
+            <md>
+                <mrow>\left(\sqrt{\tfrac{3}{2}}\, a + x\right) x = a^2;</mrow>
+            </md>
+            or the quadratic equation
+            <md>
+                <mrow>\sqrt{\tfrac{3}{2}}\, ax + x^2 = a^2</mrow>
+            </md>
+            has to be solved.
+        </p>
+        <p>
+            A straight line of length <m>a\sqrt{\frac{3}{2}}</m> would easily be constructed, for, in the
+            figure, <m>CD^2 = AC \cdot CB = \frac{3}{4}a^2</m>, or <m>CD = \frac{1}{2}a\sqrt{3}</m>, and <m>a\sqrt{\frac{3}{2}}</m> is the diagonal of
+            a square of which <m>CD</m> is the side.
+        </p>
+        <p>
+            There is no doubt that Hippocrates could have solved the equation by
+            the geometrical construction given below, but he may have contemplated, on
+            this occasion, the merely <em>mechanical</em> process of <em>placing</em> the straight line of the
+            length required between <m>CD</m> and the circumference <m>AD</m> and <em>moving</em> it until
+            <m>E</m>, <m>F</m>, <m>B</m> were in a straight line. Zeuthen (<pubtitle>Die Lehre von den Kegelschnitten
+            im Altertum</pubtitle>, pp. 270, 271) thinks this probable because, curiously enough,
+            the fragment speaks immediately afterwards of <q>joining <m>B</m> to <m>F</m>.</q>
+        </p>
+        <p xml:id="book-2-propositions-simson-ax-plus-x2">
+            To solve the equation
+            <md>
+                <mrow>ax + x^2 = b^2</mrow>
+            </md>
+            we have to find the rectangle <m>AH</m>, or the
+            gnomon <m>NOP</m>, which is equal in area to <m>b^2</m> and
+            has one of the sides containing the inner right
+            angle equal to <m>CB</m> or <m>\frac{1}{2}a</m>. Thus we know
+            <m>(\frac{1}{2}a)^2</m> and <m>b^2</m>, and we have to find, by <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>,
+            a square equal to the sum of two given
+            squares.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "we have to find the rectangle AH"
+             to "BD, or x, is found.", p. 387 -->
+        <figure xml:id="book-2-propositions-figure-prop-6-simson">
+            <caption></caption>
+            <image source="book-2-propositions-figure-11" width="37%">
+                <description>
+                    <p>
+                        The figure of <xref ref="book-2-propositions-proposition-6" text="custom">II. 6</xref> lettered for Simson's solution. Along the top is the line
+                        <m>AD</m>, with <m>C</m> the middle point of <m>AB</m> and <m>B</m> near <m>D</m>; a long rectangle hangs from
+                        <m>AD</m> down to the level of <m>H</m>, and the square on <m>CD</m> hangs below the right part, with its
+                        diagonal from <m>D</m>. <m>BQ</m> rises at right angles to <m>AB</m> from <m>B</m> to <m>Q</m> high above, and
+                        <m>CQ</m> is joined; an arc of the circle with centre <m>C</m> through <m>Q</m> comes down to <m>D</m>. A
+                        small dotted circle below <m>B</m>, labelled <m>N</m>, <m>O</m>, <m>P</m>, marks the gnomon <m>NOP</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            To do this Simson draws <m>BQ</m> at right
+            angles to <m>AB</m> and equal to <m>b</m>, joins <m>CQ</m> and,
+            with centre <m>C</m> and radius <m>CQ</m>, describes a
+            circle cutting <m>AB</m> produced in <m>D</m>. Thus
+            <m>BD</m>, or <m>x</m>, is found.
+        </p>
+        <p>
+            Now the rectangle <m>AD</m>, <m>DB</m> together with the square on <m>CB</m>
+        </p>
+        <p>
+            is equal to the square on <m>CD</m>,
+        </p>
+        <p>
+            i.e. to the square on <m>CQ</m>,
+        </p>
+        <p>
+            i.e. to the squares on <m>CB</m>, <m>BQ</m>.
+        </p>
+        <!-- page 388 (PDF 401) -->
+        <p>
+            Therefore the rectangle <m>AD</m>, <m>DB</m> is equal to the square on <m>BQ</m>, that is,
+            <md>
+                <mrow>ax + x^2 = b^2.</mrow>
+            </md>
+            From Euclid's point of view there would only be one solution in this case.
+        </p>
+        <p>
+            This proposition enables us also to solve the equation
+            <md>
+                <mrow>x^2 - ax = b^2</mrow>
+            </md>
+            in a similar manner.
+        </p>
+        <p>
+            We have only to suppose that <m>AB = a</m>, and <m>AD</m> (instead of <m>BD</m>) <m>= x</m>; then
+            <md>
+                <mrow>x^2 - ax = \text{the gnomon.}</mrow>
+            </md>
+            To find the gnomon we have its area (<m>b^2</m>) and the area, <m>CB^2</m> or <m>(\frac{1}{2}a)^2</m>, by
+            which the gnomon differs from <m>CD^2</m>. Thus we can find <m>D</m> (and therefore
+            <m>AD</m> or <m>x</m>) by the same construction as that just given.
+        </p>
+        <p>
+            Converse propositions to <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>, <xref ref="book-2-propositions-proposition-6" text="custom">6</xref> are given by Pappus (VII. pp. 948<mdash/>950)
+            among his lemmas to the <pubtitle>Conics</pubtitle> of Apollonius to the effect that,
+            <ol marker="(1)">
+                <li>
+                    <p>
+                        if <m>D</m> be a point dividing <m>AB</m> unequally, and <m>C</m> another point on <m>AB</m>
+                        such that the rectangle <m>AD</m>, <m>DB</m> together with the square on <m>CD</m> is
+                        equal to the square on <m>AC</m>, then
+                    </p>
+                    <p>
+                        <m>AC</m> is equal to <m>CB</m>;
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        if <m>D</m> be a point on <m>AB</m> produced, and <m>C</m> a point on <m>AB</m> such that the
+                        rectangle <m>AD</m>, <m>DB</m> together with the square on <m>CB</m> is equal to the
+                        square on <m>CD</m>, then
+                    </p>
+                    <p>
+                        <m>AC</m> is equal to <m>CB</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 7. -->
+    <section xml:id="book-2-propositions-proposition-7">
+        <title>Proposition 7</title>
+        <proposition xml:id="book-2-propositions-enunciation-7">
+            <statement>
+                <p>
+                    If a straight line be cut at random, the square on the whole and that on one of the segments
+                    both together are equal to twice the rectangle contained by the whole and the said segment and
+                    the square on the remaining segment.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let a straight line <m>AB</m> be cut at random at the point <m>C</m>;
+        </p>
+        <p>
+            I say that the squares on <m>AB</m>, <m>BC</m> are equal to twice the
+            rectangle contained by <m>AB</m>, <m>BC</m> and the
+            square on <m>CA</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 388 -->
+        <figure xml:id="book-2-propositions-figure-prop-7">
+            <caption></caption>
+            <image source="book-2-propositions-figure-12" width="27%">
+                <description>
+                    <p>
+                        The square <m>ADEB</m>, with <m>A</m>, <m>B</m> at the top corners and <m>D</m>, <m>E</m> at the
+                        bottom corners, and its diagonal <m>BD</m>. The point <m>C</m> on <m>AB</m>, near <m>B</m>, is joined by
+                        a vertical line to <m>N</m> on <m>DE</m>, and the horizontal line <m>HF</m> runs from <m>H</m> on <m>AD</m>
+                        to <m>F</m> on <m>BE</m> through the point <m>G</m> where the vertical crosses the diagonal. A small
+                        dotted circle about <m>G</m>, labelled <m>K</m>, <m>L</m>, <m>M</m>, marks the gnomon <m>KLM</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let the square <m>ADEB</m> be
+            described on <m>AB</m>, [<xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>]
+            and let the figure be drawn.
+        </p>
+        <p>
+            Then, since <m>AG</m> is equal to <m>GE</m>, [<xref ref="book-1-propositions-proposition-43" text="custom">I. 43</xref>]
+            let <m>CF</m> be added to each;
+        </p>
+        <p>
+            therefore the whole <m>AF</m> is equal to
+            the whole <m>CE</m>.
+        </p>
+        <p>
+            Therefore <m>AF</m>, <m>CE</m> are double of
+            <m>AF</m>.
+        </p>
+        <p>
+            But <m>AF</m>, <m>CE</m> are the gnomon <m>KLM</m> and the square <m>CF</m>;
+            therefore the gnomon <m>KLM</m> and the square <m>CF</m> are double
+            of <m>AF</m>.
+        </p>
+        <!-- page 389 (PDF 402) -->
+        <p>
+            But twice the rectangle <m>AB</m>, <m>BC</m> is also double of <m>AF</m>;
+            for <m>BF</m> is equal to <m>BC</m>;
+            therefore the gnomon <m>KLM</m> and the square <m>CF</m> are equal to
+            twice the rectangle <m>AB</m>, <m>BC</m>.
+        </p>
+        <p>
+            Let <m>DG</m>, which is the square on <m>AC</m>, be added to each;
+            therefore the gnomon <m>KLM</m> and the squares <m>BG</m>, <m>GD</m> are
+            equal to twice the rectangle contained by <m>AB</m>, <m>BC</m> and the
+            square on <m>AC</m>.
+        </p>
+        <p>
+            But the gnomon <m>KLM</m> and the squares <m>BG</m>, <m>GD</m> are the
+            whole <m>ADEB</m> and <m>CF</m>,
+        </p>
+        <p>
+            which are squares described on <m>AB</m>, <m>BC</m>;
+        </p>
+        <p>
+            therefore the squares on <m>AB</m>, <m>BC</m> are equal to twice the
+            rectangle contained by <m>AB</m>, <m>BC</m> together with the square on
+            <m>AC</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            An interesting variation of the form of this proposition may be obtained by
+            regarding <m>AB</m>, <m>BC</m> as two given straight lines of which <m>AB</m> is the greater, and
+            <m>AC</m> as the <em>difference</em> between the two straight lines. Thus the proposition
+            shows that the squares on two straight lines are together equal to twice the
+            rectangle contained by them and the square on their difference. That is, <em>the
+            square on the difference of two straight lines is equal to the sum of the squares on
+            the straight lines diminished by twice the rectangle contained by them.</em> In other
+            words, just as <xref ref="book-2-propositions-proposition-4" text="custom">II. 4</xref> is the geometrical equivalent of the identity
+            <md>
+                <mrow>(a + b)^2 = a^2 + b^2 + 2ab,</mrow>
+            </md>
+            so <xref ref="book-2-propositions-proposition-7" text="custom">II. 7</xref> proves that
+            <md>
+                <mrow>(a - b)^2 = a^2 + b^2 - 2ab.</mrow>
+            </md>
+            The addition and subtraction of these formulae give the algebraical equivalent
+            of the propositions <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref> and <xref ref="book-2-propositions-proposition-8" text="custom">II. 8</xref> respectively; and we have accordingly
+            a suggestion of alternative methods of proving those propositions.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 8. -->
+    <section xml:id="book-2-propositions-proposition-8">
+        <title>Proposition 8</title>
+        <proposition xml:id="book-2-propositions-enunciation-8">
+            <statement>
+                <p>
+                    If a straight line be cut at random, four times the rectangle contained by the whole and one
+                    of the segments together with the square on the remaining segment is equal to the square
+                    described on the whole and the aforesaid segment as on one straight line.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let a straight line <m>AB</m> be cut at random at the point <m>C</m>;
+        </p>
+        <p>
+            I say that four times the rectangle contained by <m>AB</m>, <m>BC</m>
+            together with the square on <m>AC</m> is equal to the square
+            described on <m>AB</m>, <m>BC</m> as on one straight line.
+        </p>
+        <!-- page 390 (PDF 403) -->
+        <p>
+            For let [the straight line] <m>BD</m> be produced in a straight
+            line [with <m>AB</m>], and let <m>BD</m> be
+            made equal to <m>CB</m>;
+            let the square <m>AEFD</m> be described
+            on <m>AD</m>, and let the figure be
+            drawn double.
+        </p>
+        <!-- Original: unnumbered figure, p. 390 -->
+        <figure xml:id="book-2-propositions-figure-prop-8">
+            <caption></caption>
+            <image source="book-2-propositions-figure-13" width="40%">
+                <description>
+                    <p>
+                        The square <m>AEFD</m>, with <m>A</m>, <m>D</m> at the top corners and <m>E</m>, <m>F</m> at the
+                        bottom corners, and its diagonal <m>DE</m>. Along the top, <m>C</m> and <m>B</m> lie between <m>A</m>
+                        and <m>D</m>, with <m>CB</m> equal to <m>BD</m>. Vertical lines run down from <m>C</m> to <m>H</m> and
+                        from <m>B</m> to <m>L</m> on <m>EF</m>; horizontal lines run from <m>M</m> to <m>N</m> and, lower, from
+                        <m>O</m> to <m>P</m> across the square, through the points where the verticals cross the diagonal:
+                        <m>K</m> on the line from <m>B</m>, <m>Q</m> on the line from <m>C</m>. <m>G</m> is where the line from
+                        <m>C</m> meets <m>MN</m>, and <m>R</m> where the line from <m>B</m> meets <m>OP</m>. A dotted circle
+                        drawn round the part of the diagonal between <m>Q</m> and <m>K</m>, with <m>S</m> on <m>OP</m>,
+                        <m>T</m> on the diagonal and <m>U</m> on the line from <m>C</m>, marks the gnomon <m>STU</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Then, since <m>CB</m> is equal to <m>BD</m>,
+            while <m>CB</m> is equal to <m>GK</m>, and
+            <m>BD</m> to <m>KN</m>,
+            therefore <m>GK</m> is also equal to <m>KN</m>.
+        </p>
+        <p>
+            For the same reason
+        </p>
+        <p>
+            <m>QR</m> is also equal to <m>RP</m>.
+        </p>
+        <p>
+            And, since <m>BC</m> is equal to <m>BD</m>, and <m>GK</m> to <m>KN</m>,
+            therefore <m>CK</m> is also equal to <m>KD</m>, and <m>GR</m> to <m>RN</m>.
+            [<xref ref="book-1-propositions-proposition-36" text="custom">I. 36</xref>]
+        </p>
+        <p>
+            But <m>CK</m> is equal to <m>RN</m>, for they are complements of the
+            parallelogram <m>CP</m>; [<xref ref="book-1-propositions-proposition-43" text="custom">I. 43</xref>]
+            therefore <m>KD</m> is also equal to <m>GR</m>;
+            therefore the four areas <m>DK</m>, <m>CK</m>, <m>GR</m>, <m>RN</m> are equal to one
+            another.
+        </p>
+        <p>
+            Therefore the four are quadruple of <m>CK</m>.
+        </p>
+        <p>
+            Again, since <m>CB</m> is equal to <m>BD</m>,
+            while <m>BD</m> is equal to <m>BK</m>, that is <m>CG</m>,
+            and <m>CB</m> is equal to <m>GK</m>, that is <m>GQ</m>,
+        </p>
+        <p>
+            therefore <m>CG</m> is also equal to <m>GQ</m>.
+        </p>
+        <p>
+            And, since <m>CG</m> is equal to <m>GQ</m>, and <m>QR</m> to <m>RP</m>,
+        </p>
+        <p>
+            <m>AG</m> is also equal to <m>MQ</m>, and <m>QL</m> to <m>RF</m>. [<xref ref="book-1-propositions-proposition-36" text="custom">I. 36</xref>]
+        </p>
+        <p>
+            But <m>MQ</m> is equal to <m>QL</m>, for they are complements of the
+            parallelogram <m>ML</m>; [<xref ref="book-1-propositions-proposition-43" text="custom">I. 43</xref>]
+        </p>
+        <p>
+            therefore <m>AG</m> is also equal to <m>RF</m>;
+            therefore the four areas <m>AG</m>, <m>MQ</m>, <m>QL</m>, <m>RF</m> are equal to one
+            another.
+        </p>
+        <p>
+            Therefore the four are quadruple of <m>AG</m>.
+        </p>
+        <p>
+            But the four areas <m>CK</m>, <m>KD</m>, <m>GR</m>, <m>RN</m> were proved to be
+            quadruple of <m>CK</m>;
+        </p>
+        <p>
+            therefore the eight areas, which contain the gnomon
+            <m>STU</m>, are quadruple of <m>AK</m>.
+        </p>
+        <p>
+            Now, since <m>AK</m> is the rectangle <m>AB</m>, <m>BD</m>, for <m>BK</m> is equal
+            to <m>BD</m>,
+            <!-- page 391 (PDF 404) -->
+            therefore four times the rectangle <m>AB</m>, <m>BD</m> is quadruple of
+            <m>AK</m>.
+        </p>
+        <p>
+            But the gnomon <m>STU</m> was also proved to be quadruple
+            of <m>AK</m>;
+        </p>
+        <p>
+            therefore four times the rectangle <m>AB</m>, <m>BD</m> is equal to the
+            gnomon <m>STU</m>.
+        </p>
+        <p>
+            Let <m>OH</m>, which is equal to the square on <m>AC</m>, be added
+            to each;
+        </p>
+        <p>
+            therefore four times the rectangle <m>AB</m>, <m>BD</m> together with
+            the square on <m>AC</m> is equal to the gnomon <m>STU</m> and <m>OH</m>.
+        </p>
+        <p>
+            But the gnomon <m>STU</m> and <m>OH</m> are the whole square
+            <m>AEFD</m>,
+        </p>
+        <p>
+            which is described on <m>AD</m>;
+        </p>
+        <p>
+            therefore four times the rectangle <m>AB</m>, <m>BD</m> together with
+            the square on <m>AC</m> is equal to the square on <m>AD</m>.
+        </p>
+        <p>
+            But <m>BD</m> is equal to <m>BC</m>;
+        </p>
+        <p>
+            therefore four times the rectangle contained by <m>AB</m>, <m>BC</m>
+            together with the square on <m>AC</m> is equal to the square on
+            <m>AD</m>, that is to the square described on <m>AB</m> and <m>BC</m> as on
+            one straight line.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            This proposition is quoted by Pappus (p. 428, ed. Hultsch) and is used
+            also by Euclid himself in the <pubtitle>Data</pubtitle>, Prop. 86. Further, it is of decided use
+            in proving the fundamental property of a parabola.
+        </p>
+        <p>
+            Two alternative proofs are worth giving.
+        </p>
+        <p>
+            The first is that suggested by the consideration mentioned in the last
+            note, though the proof is old enough, being given by Clavius and others. It
+            is of the semi-algebraical type.
+        </p>
+        <p>
+            Produce <m>AB</m> to <m>D</m> (in the figure of the proposition),
+            so that <m>BD</m> is equal to <m>BC</m>.
+        </p>
+        <p>
+            By <xref ref="book-2-propositions-proposition-4" text="custom">II. 4</xref>, the square on <m>AD</m> is equal to the
+            squares on <m>AB</m>, <m>BD</m> and twice the rectangle <m>AB</m>,
+            <m>BD</m>, i.e. to the squares on <m>AB</m>, <m>BC</m> and twice
+            the rectangle <m>AB</m>, <m>BC</m>.
+        </p>
+        <p>
+            By <xref ref="book-2-propositions-proposition-7" text="custom">II. 7</xref>, the squares on <m>AB</m>, <m>BC</m> are equal to
+            twice the rectangle <m>AB</m>, <m>BC</m> together with the
+            square on <m>AC</m>.
+        </p>
+        <p>
+            Therefore the square on <m>AD</m> is equal to four
+            times the rectangle <m>AB</m>, <m>BC</m> together with the
+            square on <m>AC</m>.
+        </p>
+        <p>
+            The second proof is after the manner of Euclid but with a difference.
+            Produce <m>BA</m> to <m>D</m> so that <m>AD</m> is equal to <m>BC</m>. On <m>BD</m> construct the square
+            <m>BEFD</m>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "Produce AB to D (in the figure of
+             the proposition)" to "square on AC." of the first alternative proof, but lettered for the
+             second, p. 391 -->
+        <figure xml:id="book-2-propositions-figure-prop-8-alternative">
+            <caption></caption>
+            <image source="book-2-propositions-figure-14" width="29%">
+                <description>
+                    <p>
+                        The square <m>BEFD</m>, with <m>D</m>, <m>B</m> at the top corners and <m>F</m>, <m>E</m> at the bottom
+                        corners; along the top, <m>A</m> is near <m>D</m> and <m>C</m> near <m>B</m>. A vertical line runs down
+                        from <m>A</m> through <m>L</m> to <m>P</m>, and another from near <m>C</m> through <m>M</m> and <m>N</m> to
+                        <m>H</m> on <m>FE</m>. A horizontal line runs from <m>L</m> through <m>M</m> to <m>G</m> on <m>BE</m>, and a
+                        lower one from <m>K</m> on <m>DF</m> through <m>P</m> to <m>N</m>. The small square <m>PM</m> lies in the
+                        middle, surrounded by the four rectangles <m>BL</m>, <m>AK</m>, <m>FN</m>, <m>EM</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <!-- page 392 (PDF 405) -->
+        <p>
+            Take <m>BG</m>, <m>EH</m>, <m>FK</m> each equal to <m>BC</m> or <m>AD</m>, and draw <m>ALP</m>, <m>HNM</m>
+            parallel to <m>BE</m> and <m>GML</m>, <m>KPN</m> parallel to <m>BD</m>.
+        </p>
+        <p>
+            Then it can be shown that each of the rectangles <m>BL</m>, <m>AK</m>, <m>FN</m>, <m>EM</m> is
+            equal to the rectangle <m>AB</m>, <m>BC</m>, and that <m>PM</m> is equal to the square on <m>AC</m>.
+        </p>
+        <p>
+            Therefore the square on <m>BD</m> is equal to four times the rectangle <m>AB</m>,
+            <m>BC</m> together with the square on <m>AC</m>.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 9. -->
+    <section xml:id="book-2-propositions-proposition-9">
+        <title>Proposition 9</title>
+        <proposition xml:id="book-2-propositions-enunciation-9">
+            <statement>
+                <p>
+                    If a straight line be cut into equal and unequal segments, the squares on the unequal
+                    segments of the whole are double of the square on the half and of the square on the straight
+                    line between the points of section.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let a straight line <m>AB</m> be cut into equal segments
+            at <m>C</m>, and into unequal segments at <m>D</m>;
+        </p>
+        <p>
+            I say that the squares on <m>AD</m>, <m>DB</m> are double of the
+            squares on <m>AC</m>, <m>CD</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 392 -->
+        <figure xml:id="book-2-propositions-figure-prop-9">
+            <caption></caption>
+            <image source="book-2-propositions-figure-15" width="44%">
+                <description>
+                    <p>
+                        The triangle <m>AEB</m> on the base <m>AB</m>, with <m>C</m> the middle point of <m>AB</m> and
+                        <m>CE</m> perpendicular to <m>AB</m>, so that the angle at <m>E</m> is right. <m>D</m> lies between
+                        <m>C</m> and <m>B</m>; <m>DF</m> rises parallel to <m>CE</m> to <m>F</m> on <m>EB</m>, and <m>FG</m> runs across to
+                        <m>G</m> on <m>CE</m>, parallel to <m>AB</m>. <m>AF</m> is joined.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let <m>CE</m> be drawn from
+            <m>C</m> at right angles to <m>AB</m>,
+            and let it be made equal to
+            either <m>AC</m> or <m>CB</m>;
+            let <m>EA</m>, <m>EB</m> be joined,
+            let <m>DF</m> be drawn through <m>D</m>
+            parallel to <m>EC</m>,
+            and <m>FG</m> through <m>F</m> parallel to
+            <m>AB</m>,
+            and let <m>AF</m> be joined.
+        </p>
+        <p>
+            Then, since <m>AC</m> is equal to <m>CE</m>,
+        </p>
+        <p>
+            the angle <m>EAC</m> is also equal to the angle <m>AEC</m>.
+        </p>
+        <p>
+            And, since the angle at <m>C</m> is right,
+        </p>
+        <p>
+            the remaining angles <m>EAC</m>, <m>AEC</m> are equal to one
+            right angle. [<xref ref="book-1-propositions-proposition-32" text="custom">I. 32</xref>]
+        </p>
+        <p>
+            And they are equal;
+        </p>
+        <p>
+            therefore each of the angles <m>CEA</m>, <m>CAE</m> is half a right
+            angle.
+        </p>
+        <p>
+            For the same reason
+        </p>
+        <p>
+            each of the angles <m>CEB</m>, <m>EBC</m> is also half a right angle;
+        </p>
+        <p>
+            therefore the whole angle <m>AEB</m> is right.
+        </p>
+        <p>
+            And, since the angle <m>GEF</m> is half a right angle,<fn xml:id="book-2-propositions-corrected-2">The original prints a full stop after <q>half a right angle</q>, an apparent typo for a comma. The sentence runs on overleaf with <q>and the angle EGF is right</q>, as the parallel sentence <q>Again, since the angle at B is half a right angle, and ...</q> on the next page does with a comma.</fn>
+            <!-- page 393 (PDF 406) -->
+            and the angle <m>EGF</m> is right, for it is equal to the interior and
+            opposite angle <m>ECB</m>, [<xref ref="book-1-propositions-proposition-29" text="custom">I. 29</xref>]
+        </p>
+        <p>
+            the remaining angle <m>EFG</m> is half a right angle; [<xref ref="book-1-propositions-proposition-32" text="custom">I. 32</xref>]
+        </p>
+        <p>
+            therefore the angle <m>GEF</m> is equal to the angle <m>EFG</m>,
+        </p>
+        <p>
+            so that the side <m>EG</m> is also equal to <m>GF</m>. [<xref ref="book-1-propositions-proposition-6" text="custom">I. 6</xref>]
+        </p>
+        <p>
+            Again, since the angle at <m>B</m> is half a right angle,
+            and the angle <m>FDB</m> is right, for it is again equal to the interior
+            and opposite angle <m>ECB</m>, [<xref ref="book-1-propositions-proposition-29" text="custom">I. 29</xref>]
+        </p>
+        <p>
+            the remaining angle <m>BFD</m> is half a right angle; [<xref ref="book-1-propositions-proposition-32" text="custom">I. 32</xref>]
+        </p>
+        <p>
+            therefore the angle at <m>B</m> is equal to the angle <m>DFB</m>,
+        </p>
+        <p>
+            so that the side <m>FD</m> is also equal to the side <m>DB</m>. [<xref ref="book-1-propositions-proposition-6" text="custom">I. 6</xref>]
+        </p>
+        <p>
+            Now, since <m>AC</m> is equal to <m>CE</m>,
+        </p>
+        <p>
+            the square on <m>AC</m> is also equal to the square on <m>CE</m>;
+            therefore the squares on <m>AC</m>, <m>CE</m> are double of the square
+            on <m>AC</m>.
+        </p>
+        <p>
+            But the square on <m>EA</m> is equal to the squares on <m>AC</m>, <m>CE</m>,
+            for the angle <m>ACE</m> is right; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+        </p>
+        <p>
+            therefore the square on <m>EA</m> is double of the square on <m>AC</m>.
+        </p>
+        <p>
+            Again, since <m>EG</m> is equal to <m>GF</m>,
+        </p>
+        <p>
+            the square on <m>EG</m> is also equal to the square on <m>GF</m>;
+            therefore the squares on <m>EG</m>, <m>GF</m> are double of the square on
+            <m>GF</m>.
+        </p>
+        <p>
+            But the square on <m>EF</m> is equal to the squares on <m>EG</m>, <m>GF</m>;
+        </p>
+        <p>
+            therefore the square on <m>EF</m> is double of the square on <m>GF</m>.
+        </p>
+        <p>
+            But <m>GF</m> is equal to <m>CD</m>; [<xref ref="book-1-propositions-proposition-34" text="custom">I. 34</xref>]
+            therefore the square on <m>EF</m> is double of the square on <m>CD</m>.
+        </p>
+        <p>
+            But the square on <m>EA</m> is also double of the square on <m>AC</m>;
+        </p>
+        <p>
+            therefore the squares on <m>AE</m>, <m>EF</m> are double of the squares
+            on <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            And the square on <m>AF</m> is equal to the squares on <m>AE</m>, <m>EF</m>,
+            for the angle <m>AEF</m> is right; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the square on <m>AF</m> is double of the squares on <m>AC</m>,
+            <m>CD</m>.
+        </p>
+        <p>
+            But the squares on <m>AD</m>, <m>DF</m> are equal to the square on
+            <m>AF</m>, for the angle at <m>D</m> is right; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the squares on <m>AD</m>, <m>DF</m> are double of the squares
+            on <m>AC</m>, <m>CD</m>.
+        </p>
+        <!-- page 394 (PDF 407) -->
+        <p>
+            And <m>DF</m> is equal to <m>DB</m>;
+            therefore the squares on <m>AD</m>, <m>DB</m> are double of the squares
+            on <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            It is noteworthy that, while the first eight propositions of <xref ref="book-2" text="custom">Book II.</xref> are
+            proved independently of the Pythagorean theorem <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>, all the remaining
+            propositions beginning with the 9th are proved by means of it. Also the 9th
+            and 10th propositions mark a new departure in another respect; the method
+            of demonstration by showing in the figures the various rectangles and squares
+            to which the theorems relate is here abandoned.
+        </p>
+        <p>
+            The 9th and 10th propositions are related to one another in the same way
+            as the 5th and 6th; they really prove the same result which can, as in the
+            earlier case, be comprised in a single enunciation thus: <em>The sum of the squares
+            on the sum and difference of two given straight lines is equal to twice the sum of
+            the squares on the lines.</em>
+        </p>
+        <p>
+            The semi-algebraical proof of Prop. 9 is that suggested by the remark on
+            the algebraical formulae given at the end of the note on <xref ref="book-2-propositions-proposition-7" text="custom">II. 7</xref>. It applies
+            with a very slight modification to both <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref> and <xref ref="book-2-propositions-proposition-10" text="custom">II. 10</xref>. We will put in
+            brackets the variations belonging to <xref ref="book-2-propositions-proposition-10" text="custom">II. 10</xref>.
+            The first of the annexed lines is the figure
+            for <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref> and the second for <xref ref="book-2-propositions-proposition-10" text="custom">II. 10</xref>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "The first of the annexed lines" to
+             "rectangle AC, CD.", p. 394 -->
+        <figure xml:id="book-2-propositions-figure-prop-9-lines">
+            <caption></caption>
+            <image source="book-2-propositions-figure-16" width="39%">
+                <description>
+                    <p>
+                        Two straight lines, one above the other. The upper, for <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, is
+                        <m>AB</m> with its middle point <m>C</m> and the point <m>D</m> between <m>C</m> and <m>B</m>. The lower, for
+                        <xref ref="book-2-propositions-proposition-10" text="custom">II. 10</xref>, is <m>AD</m>, with <m>C</m> the middle point of <m>AB</m> and <m>B</m> between <m>C</m> and
+                        <m>D</m>, <m>BD</m> being the added line.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            By <xref ref="book-2-propositions-proposition-4" text="custom">II. 4</xref>, the square on <m>AD</m> is equal to
+            the squares on <m>AC</m>, <m>CD</m> and twice the
+            rectangle <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            By <xref ref="book-2-propositions-proposition-7" text="custom">II. 7</xref>, the squares on <m>CB</m>, <m>CD</m> (<m>CD</m>, <m>CB</m>) are equal to
+        </p>
+        <p>
+            twice the rectangle <m>CB</m>, <m>CD</m> together with the square on <m>BD</m>.
+        </p>
+        <p>
+            By addition of these equals crosswise,
+        </p>
+        <p>
+            the squares on <m>AD</m>, <m>DB</m> together with twice the rectangle <m>CB</m>, <m>CD</m> are
+            equal to the squares on <m>AC</m>, <m>CD</m>, <m>CB</m>, <m>CD</m> together with twice
+            the rectangle <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            But <m>AC</m>, <m>CB</m> are equal, and therefore the rectangles <m>AC</m>, <m>CD</m> and <m>CB</m>,
+            <m>CD</m> are equal.
+        </p>
+        <p>
+            Taking away the equals, we see that
+        </p>
+        <p>
+            the squares on <m>AD</m>, <m>DB</m> are equal to the squares on <m>AC</m>, <m>CD</m>, <m>CB</m>, <m>CD</m>,
+        </p>
+        <p>
+            i.e. to twice the squares on <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            To show also that the method of geometrical algebra illustrated by
+            <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref><mdash/><xref ref="book-2-propositions-proposition-8" text="custom">8</xref> is still effective for the purpose of
+            proving <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref>, we will now prove <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref> in
+            that manner.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "proving II. 9, 10" to "and draw PQ
+             parallel to DE.", p. 394 -->
+        <figure xml:id="book-2-propositions-figure-prop-9-squares">
+            <caption></caption>
+            <image source="book-2-propositions-figure-17" width="37%">
+                <description>
+                    <p>
+                        The line <m>AB</m> along the top, with <m>C</m> and <m>D</m> on it. Below <m>AD</m> hangs the large square
+                        <m>ADEF</m>, with <m>F</m>, <m>E</m> at its bottom corners, and to its right the small square on
+                        <m>DB</m>, whose lower side meets <m>DE</m> at <m>G</m>. On <m>DE</m> are marked <m>H</m>, <m>L</m>, <m>G</m> from
+                        the top. <m>HK</m> runs across the large square to <m>K</m> on <m>AF</m>, and <m>LNO</m> runs across to
+                        <m>O</m>; <m>CNM</m> runs down from <m>C</m> to <m>M</m> on <m>FE</m>, crossing <m>LO</m> at <m>N</m>. <m>P</m> is on
+                        <m>NO</m>, and <m>PQ</m> runs down from it to <m>Q</m> on <m>FE</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Draw squares on <m>AD</m>, <m>DB</m> respectively
+            as shown in the figure. Measure <m>DH</m> along
+            <m>DE</m> equal to <m>CD</m>, and <m>HL</m> along <m>HE</m> also
+            equal to <m>CD</m>.
+        </p>
+        <p>
+            Draw <m>HK</m>, <m>LNO</m> parallel to <m>EF</m>, and
+            <m>CNM</m> parallel to <m>DE</m>.
+        </p>
+        <p>
+            Measure <m>NP</m> along <m>NO</m> equal to <m>CD</m>,
+            and draw <m>PQ</m> parallel to <m>DE</m>.
+        </p>
+        <!-- page 395 (PDF 408) -->
+        <p>
+            Now, since <m>AD</m>, <m>CD</m> are respectively equal to <m>DE</m>, <m>DH</m>,
+        </p>
+        <p>
+            <m>HE</m> is equal to <m>AC</m> or <m>CB</m>;
+        </p>
+        <p>
+            and, since <m>HL</m> is equal to <m>CD</m>, <m>LE</m> is equal to <m>DB</m>.
+        </p>
+        <p>
+            Similarly, since each of the segments <m>EM</m>, <m>MQ</m> is equal to <m>CD</m>,
+        </p>
+        <p>
+            <m>FQ</m> is equal to <m>EL</m> or <m>BD</m>.
+        </p>
+        <p>
+            Therefore <m>OQ</m> is equal to the square on <m>DB</m>.
+        </p>
+        <p>
+            We have to prove that the squares on <m>AD</m>, <m>DB</m> are equal to twice the
+            squares on <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            Now the square on <m>AD</m> includes <m>KM</m> (the square on <m>AC</m>) and <m>CH</m>, <m>HN</m>
+            (that is, twice the square on <m>CD</m>).
+        </p>
+        <p>
+            Therefore we have to prove that what is left over of the square on <m>AD</m>
+            together with the square on <m>DB</m> is equal to the square on <m>AC</m>.
+        </p>
+        <p>
+            The parts left over are the rectangles <m>CK</m> and <m>NE</m>, which are equal to
+            <m>KN</m>, <m>PM</m> respectively.
+        </p>
+        <p>
+            But the latter with the square on <m>DB</m> are equal to the rectangles <m>KN</m>,
+            <m>PM</m> and the square <m>OQ</m>,
+        </p>
+        <p>
+            i.e. to the square <m>KM</m>, or the square on <m>AC</m>.
+        </p>
+        <p>
+            Hence the required result follows.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 10. -->
+    <section xml:id="book-2-propositions-proposition-10">
+        <title>Proposition 10</title>
+        <proposition xml:id="book-2-propositions-enunciation-10">
+            <statement>
+                <p>
+                    If a straight line be bisected, and a straight line be added to it in a straight line, the
+                    square on the whole with the added straight line and the square on the added straight line
+                    both together are double of the square on the half and of the square described on the
+                    straight line made up of the half and the added straight line as on one straight line.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let a straight line <m>AB</m> be bisected at <m>C</m>, and let a
+            straight line <m>BD</m> be added to it in a straight line;
+        </p>
+        <p>
+            I say that the squares on <m>AD</m>, <m>DB</m> are double of the
+            squares on <m>AC</m>, <m>CD</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 395 -->
+        <figure xml:id="book-2-propositions-figure-prop-10">
+            <caption></caption>
+            <image source="book-2-propositions-figure-18" width="40%">
+                <description>
+                    <p>
+                        The line <m>AD</m>, with <m>C</m> the middle point of <m>AB</m> and <m>BD</m> added beyond <m>B</m>.
+                        <m>CE</m> rises at right angles from <m>C</m>; <m>EA</m> and <m>EB</m> are joined, and <m>EF</m> runs
+                        parallel to <m>AD</m> to <m>F</m> above <m>D</m>. <m>FD</m> comes down and is produced below <m>AD</m>
+                        to <m>G</m>, where <m>EB</m> produced meets it; <m>AG</m> is joined.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let <m>CE</m> be drawn from
+            the point <m>C</m> at right angles to
+            <m>AB</m> [<xref ref="book-1-propositions-proposition-11" text="custom">I. 11</xref>], and let it be made
+            equal to either <m>AC</m> or <m>CB</m> [<xref ref="book-1-propositions-proposition-3" text="custom">I. 3</xref>];
+            let <m>EA</m>, <m>EB</m> be joined;
+            through <m>E</m> let <m>EF</m> be drawn
+            parallel to <m>AD</m>,
+            and through <m>D</m> let <m>FD</m> be drawn
+            parallel to <m>CE</m>. [<xref ref="book-1-propositions-proposition-31" text="custom">I. 31</xref>]
+        </p>
+        <p>
+            Then, since a straight line <m>EF</m> falls on the parallel straight
+            lines <m>EC</m>, <m>FD</m>,
+            <!-- page 396 (PDF 409) -->
+            the angles <m>CEF</m>, <m>EFD</m> are equal to two right angles; [<xref ref="book-1-propositions-proposition-29" text="custom">I. 29</xref>]
+            therefore the angles <m>FEB</m>, <m>EFD</m> are less than two right
+            angles.
+        </p>
+        <p>
+            But straight lines produced from angles less than two
+            right angles meet; [<xref ref="book-1-definitions-postulate-5" text="custom">I. Post. 5</xref>]
+        </p>
+        <p>
+            therefore <m>EB</m>, <m>FD</m>, if produced in the direction <m>B</m>, <m>D</m>, will
+            meet.
+        </p>
+        <p>
+            Let them be produced and meet at <m>G</m>,
+            and let <m>AG</m> be joined.
+        </p>
+        <p>
+            Then, since <m>AC</m> is equal to <m>CE</m>,
+            the angle <m>EAC</m> is also equal to the angle <m>AEC</m>; [<xref ref="book-1-propositions-proposition-5" text="custom">I. 5</xref>]
+            and the angle at <m>C</m> is right;
+        </p>
+        <p>
+            therefore each of the angles <m>EAC</m>, <m>AEC</m> is half a right
+            angle. [<xref ref="book-1-propositions-proposition-32" text="custom">I. 32</xref>]
+        </p>
+        <p>
+            For the same reason
+        </p>
+        <p>
+            each of the angles <m>CEB</m>, <m>EBC</m> is also half a right angle;
+        </p>
+        <p>
+            therefore the angle <m>AEB</m> is right.
+        </p>
+        <p>
+            And, since the angle <m>EBC</m> is half a right angle,
+            the angle <m>DBG</m> is also half a right angle. [<xref ref="book-1-propositions-proposition-15" text="custom">I. 15</xref>]
+        </p>
+        <p>
+            But the angle <m>BDG</m> is also right,
+            for it is equal to the angle <m>DCE</m>, they being alternate; [<xref ref="book-1-propositions-proposition-29" text="custom">I. 29</xref>]
+        </p>
+        <p>
+            therefore the remaining angle <m>DGB</m> is half a right angle;
+            [<xref ref="book-1-propositions-proposition-32" text="custom">I. 32</xref>]
+            therefore the angle <m>DGB</m> is equal to the angle <m>DBG</m>,
+        </p>
+        <p>
+            so that the side <m>BD</m> is also equal to the side <m>GD</m>. [<xref ref="book-1-propositions-proposition-6" text="custom">I. 6</xref>]
+        </p>
+        <p>
+            Again, since the angle <m>EGF</m> is half a right angle,
+            and the angle at <m>F</m> is right, for it is equal to the opposite
+            angle, the angle at <m>C</m>, [<xref ref="book-1-propositions-proposition-34" text="custom">I. 34</xref>]
+        </p>
+        <p>
+            the remaining angle <m>FEG</m> is half a right angle; [<xref ref="book-1-propositions-proposition-32" text="custom">I. 32</xref>]
+            therefore the angle <m>EGF</m> is equal to the angle <m>FEG</m>,
+        </p>
+        <p>
+            so that the side <m>GF</m> is also equal to the side <m>EF</m>. [<xref ref="book-1-propositions-proposition-6" text="custom">I. 6</xref>]
+        </p>
+        <p>
+            Now, since the square on <m>EC</m> is equal to the square on
+            <m>CA</m>,
+            the squares on <m>EC</m>, <m>CA</m> are double of the square on <m>CA</m>.
+        </p>
+        <p>
+            But the square on <m>EA</m> is equal to the squares on <m>EC</m>, <m>CA</m>;
+            [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the square on <m>EA</m> is double of the square on <m>AC</m>.
+            [<em><xref ref="book-1-definitions-common-notion-1" text="custom">C. N. 1</xref></em>]
+        </p>
+        <!-- page 397 (PDF 410) -->
+        <p>
+            Again, since <m>FG</m> is equal to <m>EF</m>,
+            the square on <m>FG</m> is also equal to the square on <m>FE</m>;
+            therefore the squares on <m>GF</m>, <m>FE</m> are double of the square on
+            <m>EF</m>.
+        </p>
+        <p>
+            But the square on <m>EG</m> is equal to the squares on <m>GF</m>, <m>FE</m>;
+            [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the square on <m>EG</m> is double of the square on <m>EF</m>.
+        </p>
+        <p>
+            And <m>EF</m> is equal to <m>CD</m>; [<xref ref="book-1-propositions-proposition-34" text="custom">I. 34</xref>]
+        </p>
+        <p>
+            therefore the square on <m>EG</m> is double of the square on <m>CD</m>.
+        </p>
+        <p>
+            But the square on <m>EA</m> was also proved double of the square
+            on <m>AC</m>;
+            therefore the squares on <m>AE</m>, <m>EG</m> are double of the squares
+            on <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            And the square on <m>AG</m> is equal to the squares on <m>AE</m>,
+            <m>EG</m>; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the square on <m>AG</m> is double of the squares on <m>AC</m>,
+            <m>CD</m>.
+        </p>
+        <p>
+            But the squares on <m>AD</m>, <m>DG</m> are equal to the square on <m>AG</m>;
+            [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the squares on <m>AD</m>, <m>DG</m> are double of the squares
+            on <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            And <m>DG</m> is equal to <m>DB</m>;
+            therefore the squares on <m>AD</m>, <m>DB</m> are double of the squares
+            on <m>AC</m>, <m>CD</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            The alternative proof of this proposition by means of the principles
+            exhibited in <xref ref="book-2-propositions-proposition-1" text="custom">II. 1</xref><mdash/><xref ref="book-2-propositions-proposition-8" text="custom">8</xref> follows the lines of that
+            which I have given for the preceding proposition.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "which I have given for the
+             preceding proposition." to "includes both II. 9 and 10", p. 397 -->
+        <figure xml:id="book-2-propositions-figure-prop-10-alternative">
+            <caption></caption>
+            <image source="book-2-propositions-figure-19" width="30%">
+                <description>
+                    <p>
+                        The line <m>AD</m> along the top, with <m>C</m> and <m>B</m> on it, and the square <m>ADEF</m> below it,
+                        <m>F</m>, <m>E</m> at its bottom corners. A vertical line runs down from <m>C</m> to <m>FE</m>, passing
+                        <m>H</m> and <m>K</m>. A horizontal line through <m>H</m> runs across the square from <m>AF</m> to
+                        <m>G</m> on <m>DE</m>, and a short vertical line from <m>B</m> down to it cuts off the small square
+                        <m>BG</m> in the upper right corner. A lower horizontal line through <m>K</m> runs from <m>AF</m> to
+                        <m>DE</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            It is at once obvious from the figure that the
+            square on <m>AD</m> includes within it twice the square
+            on <m>AC</m> together with once the square on <m>CD</m>.
+            What is left over is the sum of the rectangles <m>AH</m>,
+            <m>KE</m>. These, which are equivalent to <m>BH</m>, <m>GK</m>,
+            make up the square on <m>CD</m> <em>less</em> the square on
+            <m>BD</m>. Adding therefore the square <m>BG</m> to each
+            side, we have the required result.
+        </p>
+        <p>
+            Another alternative proof of the theorem which
+            includes both <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref> and <xref ref="book-2-propositions-proposition-10" text="custom">10</xref> is worth giving. The
+            theorem states that <em>the sum of the squares on the
+            sum and difference of two given straight lines is equal to twice the sum of the
+            squares on the lines.</em>
+        </p>
+        <!-- page 398 (PDF 411) -->
+        <p>
+            Let <m>AD</m>, <m>DB</m> be the two given straight lines (of which <m>AD</m> is the greater),
+            placed so as to be in one straight line. Make <m>AC</m> equal to <m>DB</m> and complete
+            the figure as shown, each of the segments <m>CG</m>
+            and <m>DH</m> being equal to <m>AC</m> or <m>DB</m>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "and DH being equal to AC or DB" to
+             "DB are equal to the squares on AB, CD.", p. 398 -->
+        <figure xml:id="book-2-propositions-figure-prop-10-another">
+            <caption></caption>
+            <image source="book-2-propositions-figure-20" width="26%">
+                <description>
+                    <p>
+                        The square <m>ABEF</m> on the line <m>AB</m>, with <m>C</m> and <m>D</m> on <m>AB</m> near <m>A</m> and <m>B</m>
+                        respectively, and <m>F</m>, <m>E</m> at the bottom corners. Two vertical lines, from <m>C</m> and from
+                        <m>D</m>, and two horizontal lines, at the same distances from the top and the bottom, divide it
+                        into nine parts: the inner square <m>GK</m>, with corners <m>G</m>, <m>H</m>, <m>K</m>, <m>L</m>, four
+                        small squares in the corners, and four rectangles between them.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Now, <m>AD</m>, <m>DB</m> being the given straight lines, <m>AB</m>
+            is their sum and <m>CD</m> is equal to their difference.
+        </p>
+        <p>
+            Also <m>AD</m> is equal to <m>BC</m>.
+        </p>
+        <p>
+            And <m>AE</m> is the square on <m>AB</m>, <m>GK</m> is equal to
+            the square on <m>CD</m>, <m>AK</m> or <m>FH</m> is the square on <m>AD</m>,
+            and <m>BL</m> the square on <m>CB</m>, while each of the small
+            squares <m>AG</m>, <m>BH</m>, <m>EK</m>, <m>FL</m> is equal to the square on
+            <m>AC</m> or <m>DB</m>.
+        </p>
+        <p>
+            We have to prove that twice the squares on <m>AD</m>,
+            <m>DB</m> are equal to the squares on <m>AB</m>, <m>CD</m>.
+        </p>
+        <p>
+            Now twice the square on <m>AD</m> is the sum of the squares on <m>AD</m>, <m>CB</m>,
+            which is equal to the sum of the squares <m>BL</m>, <m>FH</m>; and the figure shows
+            these to be equal to twice the inner square <m>GK</m> and once the remainder of
+            the large square <m>AE</m> excluding the two squares <m>AG</m>, <m>KE</m>, which latter squares
+            are equal to twice the square on <m>AC</m> or <m>DB</m>.
+        </p>
+        <p>
+            Therefore twice the squares on <m>AD</m>, <m>DB</m> are equal to twice the inner
+            square <m>GK</m> together with once the remainder of the large square <m>AE</m>, that is,
+            to the sum of the squares <m>AE</m>, <m>GK</m>, which are the squares on <m>AB</m>, <m>CD</m>.
+        </p>
+
+        <!-- The heading below is set in bold, on lines of its own. -->
+        <paragraphs xml:id="book-2-propositions-side-diagonal-numbers">
+            <title><q>Side</q> and <q>diagonal</q> numbers giving successive approximations to <m>\sqrt{2}</m></title>
+            <p>
+                Zeuthen pointed out (<pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>, 1886,
+                pp. 27, 28) that <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref> have great interest
+                in connexion with a problem of indeterminate
+                analysis which received much attention from
+                the ancient Greeks. If we take the straight line <m>AB</m> divided at <m>C</m> and <m>D</m> as
+                in <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, and if we put <m>CD = x</m>, <m>DB = y</m>, the result obtained by Euclid, namely:
+                <md>
+                    <mrow>\amp AD^2 + DB^2 = 2AC^2 + 2CD^2,</mrow>
+                    <mrow>\text{or} \quad \amp AD^2 - 2AC^2 = 2CD^2 - DB^2,</mrow>
+                </md>
+                becomes the formula
+                <md>
+                    <mrow>(2x + y)^2 - 2(x + y)^2 = 2x^2 - y^2.</mrow>
+                </md>
+            </p>
+            <!-- Original: unnumbered figure, set to the right of the lines "in connexion with a problem of
+                 indeterminate" to "analysis which received much attention from", p. 398 -->
+            <figure xml:id="book-2-propositions-figure-side-diagonal">
+                <caption></caption>
+                <image source="book-2-propositions-figure-21" width="38%">
+                    <shortdescription>A straight line AB, divided at C and D, with D between C and B.</shortdescription>
+                </image>
+            </figure>
+            <p>
+                If therefore <m>x</m>, <m>y</m> be numbers which satisfy one of the two equations
+                <md>
+                    <mrow>2x^2 - y^2 = \pm 1,</mrow>
+                </md>
+                the formula gives us two higher numbers, <m>x + y</m> and <m>2x + y</m>, which satisfy the
+                other of the two equations.
+            </p>
+            <p>
+                Euclid's propositions thus give a general proof of the very formula used
+                for the formation of the succession of what were called <q><term>side</term></q> and <q><term>diagonal</term>
+                numbers.</q>
+            </p>
+            <p>
+                As is well known, Theon of Smyrna (pp. 43, 44, ed. Hiller) describes this
+                system of numbers. The unit, being the beginning of all things, must be
+                potentially both a <em>side</em> and a <em>diameter</em>. Consequently we begin with two units,
+                the one being the first <em>side</em> and the other the first <em>diameter</em>, and (<em>a</em>) from the
+                sum of them, (<em>b</em>) from the sum of twice the first unit and once the second, we
+                form two new numbers
+                <md>
+                    <mrow>1 \cdot 1 + 1 = 2, \quad 2 \cdot 1 + 1 = 3.</mrow>
+                </md>
+                <!-- page 399 (PDF 412) -->
+                Of these new numbers the first is a <em>side-</em> and the second a <em>diagonal</em>-number,
+                or (as we may say)
+                <md>
+                    <mrow>a_2 = 2, \qquad d_2 = 3.</mrow>
+                </md>
+                In the same way as these numbers were formed from <m>a_1 = 1</m>, <m>d_1 = 1</m>, successive
+                pairs of numbers are formed from <m>a_2</m>, <m>d_2</m>, and so on, according to the formula
+                <md>
+                    <mrow>a_{n+1} = a_n + d_n, \quad d_{n+1} = 2a_n + d_n.</mrow>
+                </md>
+                Thus
+                <md>
+                    <mrow>a_3 = 2 + 3 = 5, \quad d_3 = 2 \cdot 2 + 3 = 7,</mrow>
+                    <mrow>a_4 = 5 + 7 = 12, \quad d_4 = 2 \cdot 5 + 7 = 17,</mrow>
+                </md>
+                and so on.
+            </p>
+            <p>
+                Theon states, with reference to these numbers, the general proposition that
+                <md>
+                    <mrow>d_n^2 = 2a_n^2 \pm 1,</mrow>
+                </md>
+                and he observes (1) that the signs alternate as successive <m>d</m>'s and <m>a</m>'s are taken,
+                <m>d_1^2 - 2a_1^2</m> being equal to <m>-1</m>, <m>d_2^2 - 2a_2^2</m> equal to <m>+1</m>, <m>d_3^2 - 2a_3^2</m> equal to <m>-1</m>, and
+                so on, (2) that the sum of the squares of <em>all</em> the <m>d</m>'s will be double of the sum
+                of the squares of <em>all</em> the <m>a</m>'s. [If the number of successive terms in each
+                series is <em>finite</em>, it is of course necessary that the number should be even.]
+                The proof, no doubt omitted because it was well known, may be put
+                algebraically thus
+                <md>
+                    <mrow>d_n^2 - 2a_n^2 \amp = (2a_{n-1} + d_{n-1})^2 - 2(a_{n-1} + d_{n-1})^2</mrow>
+                    <mrow>\amp = 2a_{n-1}^2 - d_{n-1}^2</mrow>
+                    <mrow>\amp = -(d_{n-1}^2 - 2a_{n-1}^2)</mrow>
+                    <mrow>\amp = +(d_{n-2}^2 - 2a_{n-2}^2), \text{ in like manner,}</mrow>
+                </md>
+                and so on, while <m>d_1^2 - 2a_1^2 = -1</m>. Thus the theorem is established.
+            </p>
+            <p>
+                Euclid's propositions enable us to establish the theorem geometrically;
+                and this fact might well be thought to confirm the conjecture that the
+                investigation of the indeterminate equation <m>2x^2 - y^2 = \pm 1</m> in the manner
+                explained by Theon was no new thing but began at a period long before
+                Euclid's time. No one familiar with the truth of the proposition stated by
+                Theon could have failed to observe that, as the corresponding <em>side-</em> and
+                <em>diagonal</em>-numbers were successively formed, the value of <m>d_n^2/a_n^2</m> would
+                approach more and more nearly to 2, and consequently that the successive
+                fractions <m>d_n/a_n</m> would give nearer and nearer approximations to the value of
+                <!-- The denominators of the fractions below are too small and blurred in the scan to be read with
+                     certainty; they are read as 1, 2, 5, 12, 29, which their shapes allow and which are the a's
+                     above. The numerators are clear. -->
+                <m>\sqrt{2}</m>, viz. <m>\frac{1}{1}</m>, <m>\frac{3}{2}</m>, <m>\frac{7}{5}</m>, <m>\frac{17}{12}</m>, <m>\frac{41}{29}</m>, ....
+            </p>
+            <p>
+                It is fairly clear that in the famous passage of Plato's <pubtitle>Republic</pubtitle> (546 C)
+                about the <q>geometrical number</q> some such system of approximations is
+                hinted at. Plato there contrasts the <q><em>rational diameter</em> of five</q> (<foreign xml:lang="grc">ῥητὴ διάμετρος
+                τῆς πεμπάδος</foreign>) with the <q>irrational</q> (diameter). This was certainly taken
+                from the Pythagorean theory of numbers (cf. the expression immediately
+                preceding, 546 B, C <foreign xml:lang="grc">πάντα προσήγορα καὶ ῥητὰ πρὸς ἄλληλα ἀπέφηναν</foreign>, with the
+                phrase <foreign xml:lang="grc">πάντα γνωστὰ καὶ ποτάγορα ἀλλάλοις ἀπεργάζεται</foreign> in the fragment of
+                Philolaus). The reference of Plato is to the following consideration. If the
+                square of side 5 be taken, the diagonal is <m>\sqrt{2 \cdot 25}</m> or <m>\sqrt{50}</m>. This is the
+                Pythagorean <q><em>irrational</em> diameter</q> of 5; and the <q>rational diameter</q> was
+                the approximation <m>\sqrt{50 - 1}</m>, or 7.
+            </p>
+            <p>
+                But the conjecture of Zeuthen, and the attribution of the whole theory of
+                <em>side-</em> and <em>diagonal</em>-numbers to the Pythagoreans, have now been fully confirmed
+                by the publication of Kroll's edition of <pubtitle>Procli Diadochi in Platonis rempublicam
+                commentarii</pubtitle> (Teubner), Vol. II., 1901. The passages (cc. 23 and 27, pp. 24,
+                25 and 27<mdash/>29) which there saw the light for the first time describe the same
+                <!-- page 400 (PDF 413) -->
+                system of forming <em>side-</em> and <em>diagonal</em>-numbers and definitely attribute it, as
+                well as the distinction between the <q>rational</q> and <q>irrational diameter,</q> to
+                the Pythagoreans. Proclus further says (p. 27, 16<mdash/>22) that the property of the
+                <em>side-</em> and <em>diagonal</em>-numbers <q>is proved graphically (<foreign xml:lang="grc">γραμμικῶς</foreign>) in the second
+                book of the Elements by <sq><em>him</em></sq> (<foreign xml:lang="grc">ἀπ' ἐκείνου</foreign>). For, <em>if a straight line be bisected
+                and a straight line be added to it, the square on the whole line including the
+                added straight line and the square on the latter alone are double of the square on
+                the half of the original straight line and of the square on the straight line made
+                up of the half and of the added straight line.</em></q> And this is simply Eucl. <xref ref="book-2-propositions-proposition-10" text="custom">II. 10</xref>.
+                Proclus then goes on to show specifically how this proposition was used to
+                prove that, with the notation above used, the <em>diameter</em> corresponding to the
+                <em>side</em> <m>a + d</m> is <m>2a + d</m>. Let <m>AB</m> be a <em>side</em> and <m>BC</m> equal to it, while <m>CD</m> is the
+                <em>diameter</em> corresponding to <m>AB</m>, i.e. a straight line such that the square on it is
+                double of the square on <m>AB</m>. (I use the figure supplied by Hultsch on p. 397
+                of Kroll's Vol. II.)
+            </p>
+            <!-- Original: unnumbered figure, p. 400 -->
+            <figure xml:id="book-2-propositions-figure-prop-10-hultsch">
+                <caption></caption>
+                <image source="book-2-propositions-figure-22" width="63%">
+                    <description>
+                        <p>
+                            A horizontal line with the points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>G</m>, <m>H</m> on it, from left to right.
+                            Three squares stand on it, side by side and growing in size: a small one on <m>AB</m>, with
+                            its diagonal from <m>E</m> above <m>A</m> to <m>B</m>; a middle one on <m>BD</m>, with its diagonal from
+                            <m>F</m> above <m>B</m> to <m>D</m>; and a large one on <m>DH</m>, with its diagonal from <m>K</m> above <m>D</m>
+                            to <m>H</m>. <m>C</m> is the middle point of <m>BD</m> and <m>G</m> that of <m>DH</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Then, by the theorem of Eucl. <xref ref="book-2-propositions-proposition-10" text="custom">II. 10</xref>, the squares on <m>AD</m>, <m>DC</m> are double
+                of the squares on <m>AB</m>, <m>BD</m>.
+            </p>
+            <p>
+                But the square on <m>DC</m> (i.e. <m>BE</m>) is double of the square on <m>AB</m>; therefore,
+                by subtraction, the square on <m>AD</m> is double of the square on <m>BD</m>.
+            </p>
+            <p>
+                And the square on <m>DF</m>, the <em>diagonal</em> corresponding to the <em>side</em> <m>BD</m>, is
+                double the square of <m>BD</m>.
+            </p>
+            <p>
+                Therefore the square on <m>DF</m> is equal to the square on <m>AD</m>, so that <m>DF</m> is
+                equal to <m>AD</m>.
+            </p>
+            <p>
+                That is, while the <em>side</em> <m>BD</m> is, with our notation, <m>a + d</m>, the corresponding
+                <em>diagonal</em>, being equal to <m>AD</m>, is <m>2a + d</m>.
+            </p>
+            <p>
+                In the above reference by Proclus to <xref ref="book-2-propositions-proposition-10" text="custom">II. 10</xref> <foreign xml:lang="grc">ἀπ' ἐκείνου</foreign> <q>by <em>him</em></q> must
+                apparently mean <foreign xml:lang="grc">ὑπ' Εὐκλείδου</foreign>, <q>by Euclid,</q> although Euclid's name has not
+                been mentioned in the chapter; the phrase would be equivalent to saying
+                <q>in the second Book of the famous Elements.</q> But, when Proclus says <q>this
+                <em>is proved</em> in the second Book of the Elements,</q> he does not imply that it had
+                not been proved before; on the contrary, it is clear that the theorem had
+                been proved by the Pythagoreans, and we have therefore here a confirmation
+                of the inference from the part played by the <em>gnomon</em> and by <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref> in <xref ref="book-2" text="custom">Book II.</xref>
+                that the whole of the substance of that Book was Pythagorean. For further
+                detailed explanation of the passages of Proclus reference should be made to
+                Hultsch's note in Kroll's Vol. II. pp. 393<mdash/>400, and to the separate article,
+                also by Hultsch, in the <pubtitle>Bibliotheca Mathematica</pubtitle> <m>1_3</m>, 1900, pp. 8<mdash/>12.
+            </p>
+            <p>
+                P. Bergh has an ingenious suggestion (see <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>
+                <!-- page 401 (PDF 414) -->
+                XXXI. Hist.-litt. Abt. p. 135, and Cantor, <pubtitle>Geschichte der Mathematik</pubtitle>, <m>1_3</m>, p. 437)
+                as to the way in which the formation of the successive
+                <em>side-</em> and <em>diagonal</em>-numbers may have been discovered,
+                namely by observation from a very simple geometrical
+                figure. Let <m>ABC</m> be an isosceles triangle, right-angled at
+                <m>A</m>, with sides <m>a_{n-1}</m>, <m>a_{n-1}</m>, <m>d_{n-1}</m> respectively. If now the
+                two sides <m>AB</m>, <m>AC</m> about the right angle be lengthened
+                by adding <m>d_{n-1}</m> to each, and the extremities <m>D</m>, <m>E</m> be
+                joined, it is easily seen by means of the figure (in which
+                <m>BF</m>, <m>CG</m> are perpendicular to <m>DE</m>) that the new <em>diagonal</em>
+                <m>d_n</m> is equal to <m>2a_{n-1} + d_{n-1}</m>, while the equal <em>sides</em> <m>a_n</m> are, by construction, equal
+                to <m>a_{n-1} + d_{n-1}</m>.
+            </p>
+            <!-- Original: unnumbered figure, set to the right of the lines "side- and diagonal-numbers may have
+                 been discovered" to "BF, CG are perpendicular to DE", p. 401 -->
+            <figure xml:id="book-2-propositions-figure-prop-10-bergh">
+                <caption></caption>
+                <image source="book-2-propositions-figure-23" width="20%">
+                    <description>
+                        <p>
+                            A large isosceles right-angled triangle <m>AED</m>, right-angled at <m>A</m> at the lower left,
+                            with <m>E</m> above <m>A</m> and <m>D</m> to the right of <m>A</m>. <m>C</m> on <m>AE</m> and <m>B</m> on <m>AD</m> are at
+                            equal distances from <m>A</m>, and <m>BC</m> is joined, making the smaller isosceles right-angled
+                            triangle <m>ABC</m>. From <m>C</m> and <m>B</m> the perpendiculars <m>CG</m>, <m>BF</m> are drawn to the
+                            hypotenuse <m>ED</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </paragraphs>
+
+        <!-- The heading below is set in bold, on a line of its own. The three deductions are numbered I., II.,
+             III. at the start of their paragraphs. -->
+        <paragraphs xml:id="book-2-propositions-deductions">
+            <title>Important deductions from <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref></title>
+            <p>
+                I. Pappus (VII. pp. 856<mdash/>8) uses <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref> for proving the well-known
+                theorem that
+            </p>
+            <p>
+                <em>The sum of the squares on two sides of a triangle is equal to twice the square
+                on half the base together with twice the square on the straight line joining the
+                middle point of the base to the opposite vertex.</em>
+            </p>
+            <p>
+                Let <m>ABC</m> be the given triangle and <m>D</m> the middle point of the base <m>BC</m>.
+                Join <m>AD</m>, and draw <m>AE</m> perpendicular to <m>BC</m> (produced if necessary).
+            </p>
+            <!-- Original: two unnumbered figures side by side, p. 401 -->
+            <figure xml:id="book-2-propositions-figure-pappus-median">
+                <caption></caption>
+                <sidebyside widths="23% 27%" margins="10%" valign="bottom">
+                    <image source="book-2-propositions-figure-24">
+                        <description>
+                            <p>
+                                A triangle <m>ABC</m> on the base <m>BC</m>, with the vertex <m>A</m> above a point between
+                                <m>B</m> and <m>C</m>. <m>D</m> is the middle point of <m>BC</m>, and <m>AD</m> is joined; the
+                                perpendicular <m>AE</m> falls on <m>BC</m> at <m>E</m>, between <m>D</m> and <m>C</m>.
+                            </p>
+                        </description>
+                    </image>
+                    <image source="book-2-propositions-figure-25">
+                        <description>
+                            <p>
+                                A triangle <m>ABC</m> with an obtuse angle at <m>C</m>, the vertex <m>A</m> standing above and
+                                beyond <m>C</m>. <m>D</m> is the middle point of <m>BC</m>, and <m>AD</m> is joined; the perpendicular
+                                <m>AE</m> falls on <m>BC</m> produced beyond <m>C</m>, at <m>E</m>.
+                            </p>
+                        </description>
+                    </image>
+                </sidebyside>
+            </figure>
+            <p>
+                Now, by <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref>,
+                the squares on <m>BE</m>, <m>EC</m> are equal to twice the squares on <m>BD</m>, <m>DE</m>.
+            </p>
+            <p>
+                Add to each twice the square on <m>AE</m>.
+            </p>
+            <p>
+                Then, remembering that
+            </p>
+            <p>
+                the squares on <m>BE</m>, <m>EA</m> are equal to the square on <m>BA</m>,
+            </p>
+            <p>
+                the squares on <m>AE</m>, <m>EC</m> are equal to the square on <m>AC</m>,
+            </p>
+            <p>
+                and the squares on <m>AE</m>, <m>ED</m> are equal to the square on <m>AD</m>,
+            </p>
+            <p>
+                we find that
+            </p>
+            <p>
+                the squares on <m>BA</m>, <m>AC</m> are equal to twice the squares on <m>AD</m>, <m>BD</m>.
+            </p>
+            <p>
+                The proposition is generally proved by means of <xref ref="book-2-propositions-proposition-12" text="custom">II. 12</xref>, <xref ref="book-2-propositions-proposition-13" text="custom">13</xref>, but not, I
+                think, so conveniently as by the method of Pappus.
+            </p>
+            <p>
+                II. The inference was early made by Gregory of St. Vincent (1584<ndash/>1667)
+                and Viviani (1622<ndash/>1703) that <em>In any parallelogram the squares on the diagonals
+                are together equal to the squares on the sides, or to twice the squares on adjacent
+                sides.</em>
+            </p>
+            <p>
+                III. It appears that Leonhard Euler (1707<ndash/>83) was the first to discover
+                the corresponding theorem with reference to any quadrilateral, namely that
+                <em>In any quadrilateral the sum of the squares on the sides is equal to the sum of the
+                squares on the diagonals and four times the square on the line joining the middle
+                <!-- page 402 (PDF 415) -->
+                points of the diagonals.</em> Euler seems however to have proved the property
+                from the corresponding theorem for parallelograms just quoted (cf. Camerer's
+                Euclid, Vol. I. pp. 468, 469) and not from the property of the triangle, though
+                the latter brings out the result more easily.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: PROPOSITION 11. -->
+    <section xml:id="book-2-propositions-proposition-11">
+        <title>Proposition 11</title>
+        <proposition xml:id="book-2-propositions-enunciation-11">
+            <statement>
+                <p>
+                    To cut a given straight line so that the rectangle contained by the whole and one of the
+                    segments is equal to the square on the remaining segment.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>AB</m> be the given straight line;
+        </p>
+        <p>
+            thus it is required to cut <m>AB</m> so that the rectangle contained
+            by the whole and one of the segments is
+            equal to the square on the remaining
+            segment.
+        </p>
+        <!-- Original: unnumbered figure, p. 402 -->
+        <figure xml:id="book-2-propositions-figure-prop-11">
+            <caption></caption>
+            <image source="book-2-propositions-figure-26" width="21%">
+                <description>
+                    <p>
+                        The square <m>ABDC</m>, with <m>A</m>, <m>B</m> at the top corners and <m>C</m>, <m>D</m> at the bottom
+                        corners. <m>E</m> is the middle point of <m>AC</m>, and <m>BE</m> is joined. <m>CA</m> is produced upwards
+                        to <m>F</m>, and on <m>AF</m> the square <m>FH</m> is drawn, with <m>G</m> above <m>H</m>; <m>H</m> lies on
+                        <m>AB</m>, and <m>GH</m> is produced down to <m>K</m> on <m>CD</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let the square <m>ABDC</m> be described
+            on <m>AB</m>; [<xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>]
+            let <m>AC</m> be bisected at the point <m>E</m>, and let
+            <m>BE</m> be joined;
+            let <m>CA</m> be drawn through to <m>F</m>, and let <m>EF</m>
+            be made equal to <m>BE</m>;
+            let the square <m>FH</m> be described on <m>AF</m>, and
+            let <m>GH</m> be drawn through to <m>K</m>.
+        </p>
+        <p>
+            I say that <m>AB</m> has been cut at <m>H</m> so as to make the
+            rectangle contained by <m>AB</m>, <m>BH</m> equal to the square on <m>AH</m>.
+        </p>
+        <p>
+            For, since the straight line <m>AC</m> has been bisected at <m>E</m>,
+            and <m>FA</m> is added to it,
+        </p>
+        <p>
+            the rectangle contained by <m>CF</m>, <m>FA</m> together with the
+            square on <m>AE</m> is equal to the square on <m>EF</m>. [<xref ref="book-2-propositions-proposition-6" text="custom">II. 6</xref>]
+        </p>
+        <p>
+            But <m>EF</m> is equal to <m>EB</m>;
+        </p>
+        <p>
+            therefore the rectangle <m>CF</m>, <m>FA</m> together with the square
+            on <m>AE</m> is equal to the square on <m>EB</m>.
+        </p>
+        <p>
+            But the squares on <m>BA</m>, <m>AE</m> are equal to the square on
+            <m>EB</m>, for the angle at <m>A</m> is right; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+        </p>
+        <p>
+            therefore the rectangle <m>CF</m>, <m>FA</m> together with the square
+            on <m>AE</m> is equal to the squares on <m>BA</m>, <m>AE</m>.
+        </p>
+        <p>
+            Let the square on <m>AE</m> be subtracted from each;
+        </p>
+        <p>
+            therefore the rectangle <m>CF</m>, <m>FA</m> which remains is equal to
+            the square on <m>AB</m>.
+        </p>
+        <!-- page 403 (PDF 416) -->
+        <p>
+            Now the rectangle <m>CF</m>, <m>FA</m> is <m>FK</m>, for <m>AF</m> is equal to
+            <m>FG</m>;
+            and the square on <m>AB</m> is <m>AD</m>;
+        </p>
+        <p>
+            therefore <m>FK</m> is equal to <m>AD</m>.
+        </p>
+        <p>
+            Let <m>AK</m> be subtracted from each;
+        </p>
+        <p>
+            therefore <m>FH</m> which remains is equal to <m>HD</m>.
+        </p>
+        <p>
+            And <m>HD</m> is the rectangle <m>AB</m>, <m>BH</m>, for <m>AB</m> is equal to
+            <m>BD</m>;
+            and <m>FH</m> is the square on <m>AH</m>;
+        </p>
+        <p>
+            therefore the rectangle contained by <m>AB</m>, <m>BH</m> is equal
+            to the square on <m>HA</m>.
+        </p>
+        <p>
+            therefore the given straight line <m>AB</m> has been cut at <m>H</m>
+            so as to make the rectangle contained by <m>AB</m>, <m>BH</m> equal to
+            the square on <m>HA</m>.
+        </p>
+        <p>
+            Q. E. F.
+        </p>
+
+        <p>
+            As the solution of this problem is necessary to that of inscribing a regular
+            pentagon in a circle (Eucl. IV. 10, 11<!-- XREF: Volume II, Book IV, Propositions 10, 11, not in this book -->), we must necessarily conclude that it
+            was solved by the Pythagoreans, or, in other words, that they discovered the
+            geometrical solution of the quadratic equation
+            <md>
+                <mrow>\amp a(a - x) = x^2,</mrow>
+                <mrow>\text{or} \quad \amp x^2 + ax = a^2.</mrow>
+            </md>
+        </p>
+        <p>
+            The solution in <xref ref="book-2-propositions-proposition-11" text="custom">II. 11</xref>, too, exactly corresponds to the solution of the more
+            general equation
+            <md>
+                <mrow>x^2 + ax = b^2,</mrow>
+            </md>
+            which, as shown above (<xref ref="book-2-propositions-simson-ax-plus-x2" text="custom">pp. 387<mdash/>8</xref>), Simson based upon <xref ref="book-2-propositions-proposition-6" text="custom">II. 6</xref>. Only Simson's
+            solution, if applied here, gives us the point <m>F</m> on <m>CA</m> produced and does not
+            directly find the point <m>H</m>. It takes <m>E</m> the middle point of <m>CA</m>, draws <m>AB</m> at
+            right angles to <m>CA</m> and of length equal to <m>CA</m>, and then describes a circle
+            with <m>EB</m> as radius cutting <m>EA</m> produced in <m>F</m>. The only difference between
+            the solution in this case and in the more general case is that <m>AB</m> is here equal
+            to <m>CA</m> instead of being equal to another given straight line <m>b</m>.
+        </p>
+        <p>
+            As in the more general case, there is, from Euclid's point of view, only one
+            solution.
+        </p>
+        <p>
+            The construction shows that <m>CF</m> is also divided at <m>A</m> in the manner
+            described in the enunciation, since the rectangle <m>CF</m>, <m>FA</m> is equal to the
+            square on <m>CA</m>.
+        </p>
+        <p>
+            The problem in <xref ref="book-2-propositions-proposition-11" text="custom">II. 11</xref> reappears in VI. 30<!-- XREF: Volume II, Book VI, Proposition 30, not in this book --> in the form of <em>cutting a given
+            straight line in extreme and mean ratio.</em>
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 12. -->
+    <section xml:id="book-2-propositions-proposition-12">
+        <title>Proposition 12</title>
+        <proposition xml:id="book-2-propositions-enunciation-12">
+            <statement>
+                <p>
+                    In obtuse-angled triangles the square on the side subtending the obtuse angle is greater than
+                    the squares on the sides containing the obtuse angle by twice the rectangle contained by one
+                    of the sides about the obtuse angle, namely that on which the
+                    <!-- page 404 (PDF 417) -->
+                    perpendicular falls, and the straight line cut off outside by the perpendicular towards the
+                    obtuse angle.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>ABC</m> be an obtuse-angled triangle having the angle
+            <m>BAC</m> obtuse, and let <m>BD</m> be drawn from the point <m>B</m> perpendicular
+            to <m>CA</m> produced;
+        </p>
+        <p>
+            I say that the square on <m>BC</m> is greater than the squares
+            on <m>BA</m>, <m>AC</m> by twice the rectangle contained
+            by <m>CA</m>, <m>AD</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 404 -->
+        <figure xml:id="book-2-propositions-figure-prop-12">
+            <caption></caption>
+            <image source="book-2-propositions-figure-27" width="29%">
+                <description>
+                    <p>
+                        The obtuse-angled triangle <m>ABC</m>, with <m>A</m> and <m>C</m> on a horizontal line and <m>B</m> high
+                        above and to the left of <m>A</m>, so that the angle at <m>A</m> is obtuse. <m>CA</m> is produced to
+                        the left to <m>D</m>, directly below <m>B</m>, and the perpendicular <m>BD</m> is drawn.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For, since the straight line <m>CD</m> has
+            been cut at random at the point <m>A</m>,
+        </p>
+        <p>
+            the square on <m>DC</m> is equal to the
+            squares on <m>CA</m>, <m>AD</m> and twice the rectangle
+            contained by <m>CA</m>, <m>AD</m>. [<xref ref="book-2-propositions-proposition-4" text="custom">II. 4</xref>]
+        </p>
+        <p>
+            Let the square on <m>DB</m> be added to
+            each;
+            therefore the squares on <m>CD</m>, <m>DB</m> are equal to the squares on
+            <m>CA</m>, <m>AD</m>, <m>DB</m> and twice the rectangle <m>CA</m>, <m>AD</m>.
+        </p>
+        <p>
+            But the square on <m>CB</m> is equal to the squares on <m>CD</m>, <m>DB</m>,
+            for the angle at <m>D</m> is right; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+        </p>
+        <p>
+            and the square on <m>AB</m> is equal to the squares on <m>AD</m>,
+            <m>DB</m>; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the square on <m>CB</m> is equal to the squares on <m>CA</m>, <m>AB</m>
+            and twice the rectangle contained by <m>CA</m>, <m>AD</m>;
+        </p>
+        <p>
+            so that the square on <m>CB</m> is greater than the squares on
+            <m>CA</m>, <m>AB</m> by twice the rectangle contained by <m>CA</m>, <m>AD</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            Since in this proposition and the next we have to do with the squares on
+            the sides of triangles, the particular form of graphic representation of areas
+            which we have had in <xref ref="book-2" text="custom">Book II.</xref> up to this point does not help us to visualise
+            the results of the propositions in the same way, and only two lines of proof
+            are possible, (1) by means of the <em>results</em> of certain earlier propositions in
+            <xref ref="book-2" text="custom">Book II.</xref> combined with the <em>result</em> of <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref> and (2) by means of the procedure
+            in Euclid's proof of <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref> itself. The alternative proofs of <xref ref="book-2-propositions-proposition-12" text="custom">II. 12</xref>, <xref ref="book-2-propositions-proposition-13" text="custom">13</xref> after the
+            manner of Euclid's proof of <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref> are therefore alone worth giving.
+        </p>
+        <p>
+            These proofs appear in certain modern text-books (e.g. Mehler, Henrici and
+            Treutlein, H. M. Taylor, Smith and Bryant). Smith and Bryant are not
+            correct in saying (p. 142) that they cannot be traced further back than
+            Lardner's Euclid (1828); they are to be found in Gregory of St. Vincent's
+            work (published in 1647) <pubtitle>Opus geometricum quadraturae circuli et sectionum
+            coni</pubtitle>, Book I. Pt. 2, Props. 44, 45 (pp. 31, 32).
+        </p>
+        <p>
+            To prove <xref ref="book-2-propositions-proposition-12" text="custom">II. 12</xref>, take an obtuse-angled triangle <m>ABC</m> in which the angle at
+            <m>A</m> is the obtuse angle.
+        </p>
+        <!-- page 405 (PDF 418) -->
+        <p>
+            Describe squares on <m>BC</m>, <m>CA</m>, <m>AB</m>, as <m>BCED</m>, <m>CAGF</m>, <m>ABKH</m>.
+        </p>
+        <p>
+            Draw <m>AL</m>, <m>BM</m>, <m>CN</m>, perpendicular to <m>BC</m>, <m>CA</m>, <m>AB</m> (produced if necessary),
+            and produce them to meet the further
+            sides of the squares on them in <m>P</m>, <m>Q</m>, <m>R</m> respectively.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "sides of the squares on them" to
+             "all respects;", p. 405 -->
+        <figure xml:id="book-2-propositions-figure-prop-12-alternative">
+            <caption></caption>
+            <image source="book-2-propositions-figure-28" width="36%">
+                <description>
+                    <p>
+                        The obtuse-angled triangle <m>ABC</m>, with <m>BC</m> horizontal and <m>A</m> a little above it,
+                        nearer <m>C</m>. The square <m>BCED</m> hangs below <m>BC</m>; the square <m>ABKH</m> stands on <m>AB</m>,
+                        up to the left, and the square <m>CAGF</m> on <m>CA</m>, up to the right. <m>AL</m> is perpendicular
+                        to <m>BC</m> and produced to <m>P</m> on <m>DE</m>; <m>BM</m> is drawn through <m>M</m> on <m>CA</m> produced and
+                        on to <m>Q</m>; <m>CN</m> is drawn through <m>N</m> on <m>BA</m> produced and on to <m>R</m>. <m>AD</m> and
+                        <m>CK</m> are joined, and <m>BG</m>, <m>CH</m> are drawn dotted.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Join <m>AD</m>, <m>CK</m>.
+        </p>
+        <p>
+            Then, as in <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>, the triangles <m>KBC</m>, <m>ABD</m>
+            are equal in all respects;
+            therefore their doubles, the parallelograms in
+            the same parallels respectively, are equal;
+        </p>
+        <p>
+            that is, the rectangle <m>BP</m> is equal to the
+            rectangle <m>BR</m>.
+        </p>
+        <p>
+            Similarly the rectangle <m>CP</m> is equal to the
+            rectangle <m>CQ</m>.
+        </p>
+        <p>
+            Also, if <m>BG</m>, <m>CH</m> be joined, we see that
+        </p>
+        <p>
+            the triangles <m>BAG</m>, <m>HAC</m> are equal in
+            all respects;
+            therefore their doubles, the rectangles <m>AQ</m>, <m>AR</m>, are equal.
+        </p>
+        <p>
+            Now the square on <m>BC</m> is equal to the sum of the rectangles <m>BP</m>, <m>CP</m>,
+        </p>
+        <p>
+            i.e. to the sum of the rectangles <m>BR</m>, <m>CQ</m>,
+        </p>
+        <p>
+            i.e. to the sum of the squares <m>BH</m>, <m>CG</m> and
+            the rectangles <m>AR</m>, <m>AQ</m>.
+        </p>
+        <p>
+            But the rectangles <m>AR</m>, <m>AQ</m> are equal, and they are respectively the
+            rectangle contained by <m>BA</m>, <m>AN</m> and the rectangle contained by <m>CA</m>, <m>AM</m>.
+        </p>
+        <p>
+            Therefore the square on <m>BC</m> is equal to the squares on <m>BA</m>, <m>AC</m> together
+            with twice the rectangle <m>BA</m>, <m>AN</m> or <m>CA</m>, <m>AM</m>.
+        </p>
+        <p>
+            Incidentally this proof shows that the rectangle <m>BA</m>, <m>AN</m> is equal to the
+            rectangle <m>CA</m>, <m>AM</m>: a result which will be seen later on to be a particular
+            case of the theorem in III. 35<!-- XREF: Volume II, Book III, Proposition 35, not in this book -->.
+        </p>
+        <p>
+            Heron (in an-Nairīzī, ed. Curtze, p. 109) gives a <q>converse</q> of <xref ref="book-2-propositions-proposition-12" text="custom">II. 12</xref>
+            related to it as <xref ref="book-1-propositions-proposition-48" text="custom">I. 48</xref> is related to <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>.
+        </p>
+        <p>
+            <em>In any triangle, if the square on one of the sides is greater than the squares
+            on the other two sides, the angle contained by the latter is obtuse.</em>
+        </p>
+        <p>
+            Let <m>ABC</m> be a triangle such that the square on <m>BC</m> is greater than the
+            squares on <m>BA</m>, <m>AC</m>.
+        </p>
+        <p>
+            Draw <m>AD</m> at right angles to <m>AC</m> and
+            of length equal to <m>AB</m>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "Draw AD at right angles to AC and"
+             to "i.e. to the squares on BA, AC.", p. 405 -->
+        <figure xml:id="book-2-propositions-figure-prop-12-heron">
+            <caption></caption>
+            <image source="book-2-propositions-figure-29" width="42%">
+                <description>
+                    <p>
+                        The line <m>AC</m> horizontal, with <m>AD</m> standing at right angles to it at <m>A</m>. The point
+                        <m>B</m> is above and to the left of <m>A</m>, so that the angle <m>BAC</m> is obtuse; <m>BA</m>, <m>BC</m>
+                        and <m>DC</m> are joined.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Join <m>DC</m>.
+        </p>
+        <p>
+            Then, since <m>DAC</m> is a right angle,
+            the square on <m>DC</m> is equal to the squares
+            on <m>DA</m>, <m>AC</m>, [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+        </p>
+        <p>
+            i.e. to the squares on <m>BA</m>, <m>AC</m>.
+        </p>
+        <p>
+            But the square on <m>BC</m> is greater than
+            the squares on <m>BA</m>, <m>AC</m>; therefore the square on <m>BC</m> is greater than the
+            square on <m>DC</m>.
+        </p>
+        <p>
+            Therefore <m>BC</m> is greater than <m>DC</m>.
+        </p>
+        <p>
+            Thus, in the triangles <m>BAC</m>, <m>DAC</m>,
+            the two sides <m>BA</m>, <m>AC</m> are equal to the two sides <m>DA</m>, <m>AC</m> respectively,
+            but the base <m>BC</m> is greater than the base <m>DC</m>.
+        </p>
+        <!-- page 406 (PDF 419) -->
+        <p>
+            Therefore the angle <m>BAC</m> is greater than the angle <m>DAC</m>; [<xref ref="book-1-propositions-proposition-25" text="custom">I. 25</xref>]
+            that is, the angle <m>BAC</m> is <em>obtuse</em>.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 13. -->
+    <section xml:id="book-2-propositions-proposition-13">
+        <title>Proposition 13</title>
+        <proposition xml:id="book-2-propositions-enunciation-13">
+            <statement>
+                <p>
+                    In acute-angled triangles the square on the side subtending the acute angle is less than the
+                    squares on the sides containing the acute angle by twice the rectangle contained by one of the
+                    sides about the acute angle, namely that on which the perpendicular falls, and the straight
+                    line cut off within by the perpendicular towards the acute angle.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>ABC</m> be an acute-angled triangle having the angle
+            at <m>B</m> acute, and let <m>AD</m> be drawn from the point <m>A</m> perpendicular
+            to <m>BC</m>;
+        </p>
+        <p>
+            I say that the square on <m>AC</m> is less than the squares on
+            <m>CB</m>, <m>BA</m> by twice the rectangle contained
+            by <m>CB</m>, <m>BD</m>.
+        </p>
+        <!-- Original: unnumbered figure, p. 406 -->
+        <figure xml:id="book-2-propositions-figure-prop-13">
+            <caption></caption>
+            <image source="book-2-propositions-figure-30" width="28%">
+                <description>
+                    <p>
+                        The acute-angled triangle <m>ABC</m> on the base <m>BC</m>, with the vertex <m>A</m> above a point
+                        nearer <m>C</m> than <m>B</m>. The perpendicular <m>AD</m> falls on <m>BC</m> at <m>D</m>, between <m>B</m> and
+                        <m>C</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For, since the straight line <m>CB</m> has
+            been cut at random at <m>D</m>,
+        </p>
+        <p>
+            the squares on <m>CB</m>, <m>BD</m> are equal to
+            twice the rectangle contained by <m>CB</m>, <m>BD</m>
+            and the square on <m>DC</m>. [<xref ref="book-2-propositions-proposition-7" text="custom">II. 7</xref>]
+        </p>
+        <p>
+            Let the square on <m>DA</m> be added to
+            each;
+            therefore the squares on <m>CB</m>, <m>BD</m>, <m>DA</m> are equal to twice
+            the rectangle contained by <m>CB</m>, <m>BD</m> and the squares on <m>AD</m>,
+            <m>DC</m>.
+        </p>
+        <p>
+            But the square on <m>AB</m> is equal to the squares on <m>BD</m>,
+            <m>DA</m>, for the angle at <m>D</m> is right; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            and the square on <m>AC</m> is equal to the squares on <m>AD</m>, <m>DC</m>;
+            therefore the squares on <m>CB</m>, <m>BA</m> are equal to the square on
+            <m>AC</m> and twice the rectangle <m>CB</m>, <m>BD</m>,
+        </p>
+        <p>
+            so that the square on <m>AC</m> alone is less than the squares
+            on <m>CB</m>, <m>BA</m> by twice the rectangle contained by <m>CB</m>, <m>BD</m>.
+        </p>
+        <p>
+            Therefore etc.
+        </p>
+        <p>
+            Q. E. D.
+        </p>
+
+        <p>
+            As the text stands, this proposition is unequivocally enunciated of <em>acute-angled</em>
+            triangles; and, as if to obviate any doubt as to whether the restriction
+            was fully intended, the enunciation speaks of the rectangle contained by one
+            of the sides containing the acute angle and the straight line intercepted
+            <em>within</em> by the perpendicular towards the acute angle. On the other hand, it
+            <!-- page 407 (PDF 420) -->
+            is curious that it speaks of the square on the side subtending <em>the</em> acute angle;
+            and again the <em>setting-out</em> begins <q>let <m>ABC</m> be an acute-angled triangle <em>having
+            the angle at</em> <m>B</m> <em>acute</em>,</q> though the last words have no point if all the angles of
+            the triangle are necessarily acute.
+        </p>
+        <p>
+            It was however very early noticed, not only by Isaacus Monachus,
+            Campanus, Peletarius, Clavius, Commandinus and the rest, but by the Greek
+            scholiast (Heiberg, Vol. V. p. 253), that the relation between the sides of a
+            triangle established by this theorem is true of the side opposite to, and the
+            sides about, an acute angle respectively in any sort of triangle whether acute-angled,
+            right-angled or obtuse-angled. The scholiast tries to explain away the
+            word <q>acute-angled</q> in the enunciation: <q>Since in the definitions he calls
+            acute-angled the triangle which has three acute angles, you must know that he
+            does not mean that here, but calls all triangles acute-angled because all have
+            an acute angle, one at least, if not all. The enunciation therefore is: <sq>In any
+            triangle the square on the side subtending the acute angle is less than the
+            squares on the sides containing the acute angle by twice the rectangle, etc.</sq></q>
+        </p>
+        <p>
+            We may judge too by Heron's enunciation of his <q>converse</q> of the
+            proposition that he would have left the word <q>acute-angled</q> out of the
+            enunciation. His converse is: <em>In any triangle in which the square on one of
+            the sides is less than the squares on the other two sides, the angle contained by the
+            latter sides is acute.</em>
+        </p>
+        <p>
+            If the triangle that we take is a right-angled triangle, and the perpendicular
+            is drawn, not from the right angle, but from the acute angle
+            <em>not</em> referred to in the enunciation, the proposition reduces
+            to <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>, and this case need not detain us.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "not referred to in the enunciation"
+             to "Let us take first the case where all the angles of the", p. 407 -->
+        <figure xml:id="book-2-propositions-figure-prop-13-right">
+            <caption></caption>
+            <image source="book-2-propositions-figure-31" width="18%">
+                <shortdescription>A triangle ABC right-angled at C, with BC horizontal and A directly above C.</shortdescription>
+            </image>
+        </figure>
+        <p>
+            The other cases can be proved, like <xref ref="book-2-propositions-proposition-12" text="custom">II. 12</xref>, after the
+            manner of <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>.
+        </p>
+        <p>
+            Let us take first the case where all the angles of the
+            triangle are acute.
+        </p>
+        <!-- Original: unnumbered figure, p. 407 -->
+        <figure xml:id="book-2-propositions-figure-prop-13-acute">
+            <caption></caption>
+            <image source="book-2-propositions-figure-32" width="51%">
+                <description>
+                    <p>
+                        The acute-angled triangle <m>ABC</m>, with <m>BC</m> horizontal and <m>A</m> above it. The square
+                        <m>BCED</m> hangs below <m>BC</m>; the square <m>ABKH</m> stands on <m>AB</m>, up to the left, and the
+                        square <m>CAGF</m> on <m>CA</m>, up to the right. <m>AL</m> is perpendicular to <m>BC</m> and
+                        produced to <m>P</m> on <m>DE</m>; <m>BM</m> is perpendicular to <m>CA</m> and produced to <m>Q</m> on
+                        <m>GF</m>; <m>CN</m> is perpendicular to <m>AB</m> and produced to <m>R</m> on <m>KH</m>. <m>KC</m> and <m>AD</m>
+                        are joined, and <m>BG</m>, <m>CH</m> are drawn dotted.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            As before, if we draw <m>ALP</m>, <m>BMQ</m>, <m>CNR</m> perpendicular to <m>BC</m>, <m>CA</m>, <m>AB</m>
+            and meeting the further sides of the squares on <m>BC</m>, <m>CA</m>, <m>AB</m> in <m>P</m>, <m>Q</m>, <m>R</m>, and
+            if we join <m>KC</m>, <m>AD</m>, we have
+        </p>
+        <p>
+            the triangles <m>KBC</m>, <m>ABD</m> equal in all respects,
+        </p>
+        <p>
+            and consequently the rectangles <m>BP</m>, <m>BR</m> equal to one another.
+        </p>
+        <p>
+            Similarly the rectangles <m>CP</m>, <m>CQ</m> are equal to one another.
+        </p>
+        <!-- page 408 (PDF 421) -->
+        <p>
+            Next, by joining <m>BG</m>, <m>CH</m>, we prove in like manner that the rectangles <m>AR</m>,
+            <m>AQ</m> are equal.
+        </p>
+        <p>
+            Now the square on <m>BC</m> is equal to the sum of the rectangles <m>BP</m>, <m>CP</m>,
+        </p>
+        <p>
+            i.e. to the sum of the rectangles <m>BR</m>, <m>CQ</m>,
+        </p>
+        <p>
+            i.e. to the sum of the squares <m>BH</m>, <m>CG</m> diminished by the rectangles
+            <m>AR</m>, <m>AQ</m>.
+        </p>
+        <p>
+            But the rectangles <m>AR</m>, <m>AQ</m> are equal, and they are respectively the
+            rectangles contained by <m>BA</m>, <m>AN</m> and by <m>CA</m>, <m>AM</m>.
+        </p>
+        <p>
+            Therefore the square on <m>BC</m> is less than the squares on <m>BA</m>, <m>AC</m> by
+            twice the rectangle <m>BA</m>, <m>AN</m> or <m>CA</m>, <m>AM</m>.
+        </p>
+        <p>
+            Next suppose that we have to prove the theorem in the case where the
+            triangle has an obtuse angle at <m>A</m>.
+        </p>
+        <p>
+            Take <m>B</m> as the acute angle under consideration,
+            so that <m>AC</m> is the side opposite to it.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "Take B as the acute angle under
+             consideration" to "of the rectangles BP, BR", p. 408 -->
+        <figure xml:id="book-2-propositions-figure-prop-13-obtuse">
+            <caption></caption>
+            <image source="book-2-propositions-figure-33" width="35%">
+                <description>
+                    <p>
+                        The triangle <m>ABC</m> with an obtuse angle at <m>A</m>, which lies a little above <m>BC</m>, nearer
+                        <m>C</m>. The square <m>BCED</m> hangs below <m>BC</m>; the square <m>ABKH</m> stands on <m>AB</m>, up to
+                        the left, and the square <m>CAGF</m> on <m>CA</m>, up to the right. <m>AL</m> is perpendicular to
+                        <m>BC</m> and produced to <m>P</m> on <m>DE</m>; the perpendiculars from <m>B</m> and <m>C</m> meet
+                        <m>CA</m>, <m>BA</m> produced at <m>M</m>, <m>N</m> and are produced to <m>Q</m>, <m>R</m>. <m>KC</m> and <m>AD</m>
+                        are joined, and <m>BG</m>, <m>CH</m> are drawn dotted.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Now the square on <m>CA</m> is equal to the
+            difference of the rectangles <m>CQ</m>, <m>AQ</m>,
+        </p>
+        <p>
+            i.e. to the difference between <m>CP</m> and
+            <m>AQ</m>,
+        </p>
+        <p>
+            i.e. to the difference between the square
+            <m>BE</m> and the sum of the rectangles
+            <m>BP</m>, <m>AQ</m>,
+        </p>
+        <p>
+            i.e. to the difference between the square
+            <m>BE</m> and the sum of the rectangles
+            <m>BP</m>, <m>AR</m>,
+        </p>
+        <p>
+            i.e. to the difference between the sum of
+            the squares <m>BE</m>, <m>BH</m> and the sum
+            of the rectangles <m>BP</m>, <m>BR</m>
+        </p>
+        <p>
+            (since <m>AR</m> is the difference between <m>BR</m> and <m>BH</m>).
+        </p>
+        <p>
+            But <m>BP</m>, <m>BR</m> are equal, and they are respectively the rectangles <m>CB</m>, <m>BL</m>
+            and <m>AB</m>, <m>BN</m>.
+        </p>
+        <p>
+            Therefore the square on <m>CA</m> is less than the squares on <m>AB</m>, <m>BC</m> by twice
+            the rectangle <m>CB</m>, <m>BL</m> or <m>AB</m>, <m>BN</m>.
+        </p>
+        <p>
+            Heron's proof of his converse proposition (an-Nairīzī, ed. Curtze, p. 110),
+            which is also given by the Greek scholiast above quoted,
+            is of course simple. For let <m>ABC</m> be a triangle in which
+            the square on <m>AC</m> is less than the squares on <m>AB</m>, <m>BC</m>.
+        </p>
+        <!-- Original: unnumbered figure, set to the right of the lines "is of course simple" to "AB, BC.",
+             p. 408 -->
+        <figure xml:id="book-2-propositions-figure-prop-13-heron">
+            <caption></caption>
+            <image source="book-2-propositions-figure-34" width="21%">
+                <description>
+                    <p>
+                        The line <m>BC</m> horizontal, with <m>BD</m> standing at right angles to it at <m>B</m>. The point
+                        <m>A</m> is a little to the right of <m>D</m> and as high, so that the angle <m>ABC</m> is acute;
+                        <m>AB</m>, <m>AC</m> and <m>DC</m> are joined.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Draw <m>BD</m> at right angles to <m>BC</m> and of length equal
+            to <m>BA</m>.
+        </p>
+        <p>
+            Join <m>DC</m>.
+        </p>
+        <p>
+            Then, since the angle <m>CBD</m> is right,
+            the square on <m>DC</m> is equal to the squares on <m>DB</m>, <m>BC</m>,
+            i.e. to the squares on <m>AB</m>, <m>BC</m>. [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+        </p>
+        <p>
+            But the square on <m>AC</m> is less than the squares on
+            <m>AB</m>, <m>BC</m>.
+        </p>
+        <p>
+            Therefore the square on <m>AC</m> is less than the square on <m>DC</m>.
+        </p>
+        <p>
+            Therefore <m>AC</m> is less than <m>DC</m>.
+        </p>
+        <p>
+            Hence in the two triangles <m>DBC</m>, <m>ABC</m> the sides about the angles <m>DBC</m>,
+            <m>ABC</m> are respectively equal, but the base <m>DC</m> is greater than the base <m>AC</m>.
+        </p>
+        <!-- page 409 (PDF 422) -->
+        <p>
+            Therefore the angle <m>DBC</m> (a right angle) is greater than the angle <m>ABC</m>
+            [<xref ref="book-1-propositions-proposition-25" text="custom">I. 25</xref>], which latter is therefore <em>acute</em>.
+        </p>
+        <p>
+            It may be noted, lastly, that <xref ref="book-2-propositions-proposition-12" text="custom">II. 12</xref>, <xref ref="book-2-propositions-proposition-13" text="custom">13</xref> are supplementary to <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref> and
+            complete the theory of the relations between the squares on the sides of <em>any</em>
+            triangle, whether right-angled or not.
+        </p>
+    </section>
+
+    <!-- Original: PROPOSITION 14. -->
+    <section xml:id="book-2-propositions-proposition-14">
+        <title>Proposition 14</title>
+        <proposition xml:id="book-2-propositions-enunciation-14">
+            <statement>
+                <p>
+                    To construct a square equal to a given rectilineal figure.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>A</m> be the given rectilineal figure;
+        </p>
+        <p>
+            thus it is required to construct a square equal to the rectilineal
+            figure <m>A</m>.
+        </p>
+        <!-- Original: unnumbered figure (two drawings side by side), p. 409 -->
+        <figure xml:id="book-2-propositions-figure-prop-14">
+            <caption></caption>
+            <image source="book-2-propositions-figure-35" width="59%">
+                <description>
+                    <p>
+                        On the left, an irregular quadrilateral marked <m>A</m>, the given rectilineal figure. On the
+                        right, the rectangle <m>BD</m> with <m>B</m>, <m>E</m> at its top corners and <m>C</m>, <m>D</m> at its
+                        bottom corners. <m>BE</m> is produced to <m>F</m>, and <m>G</m> is the middle point of <m>BF</m>. A
+                        semicircle on <m>BF</m> stands above it; <m>DE</m> is produced upwards to <m>H</m> on the
+                        semicircle, and <m>GH</m> is joined.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            For let there be constructed the rectangular parallelogram
+            <m>BD</m> equal to the rectilineal figure <m>A</m>. [<xref ref="book-1-propositions-proposition-45" text="custom">I. 45</xref>]
+        </p>
+        <p>
+            Then, if <m>BE</m> is equal to <m>ED</m>, that which was enjoined
+            will have been done; for a square <m>BD</m> has been constructed
+            equal to the rectilineal figure <m>A</m>.
+        </p>
+        <p>
+            But, if not, one of the straight lines <m>BE</m>, <m>ED</m> is greater.
+        </p>
+        <p>
+            Let <m>BE</m> be greater, and let it be produced to <m>F</m>;
+            let <m>EF</m> be made equal to <m>ED</m>, and let <m>BF</m> be bisected at <m>G</m>.
+        </p>
+        <p>
+            With centre <m>G</m> and distance one of the straight lines <m>GB</m>,
+            <m>GF</m> let the semicircle <m>BHF</m> be described; let <m>DE</m> be produced
+            to <m>H</m>, and let <m>GH</m> be joined.
+        </p>
+        <p>
+            Then, since the straight line <m>BF</m> has been cut into equal
+            segments at <m>G</m>, and into unequal segments at <m>E</m>,
+        </p>
+        <p>
+            the rectangle contained by <m>BE</m>, <m>EF</m> together with the
+            square on <m>EG</m> is equal to the square on <m>GF</m>. [<xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref>]
+        </p>
+        <p>
+            But <m>GF</m> is equal to <m>GH</m>;
+            therefore the rectangle <m>BE</m>, <m>EF</m> together with the square on
+            <m>GE</m> is equal to the square on <m>GH</m>.
+        </p>
+        <p>
+            But the squares on <m>HE</m>, <m>EG</m> are equal to the square on
+            <m>GH</m>; [<xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>]
+            therefore the rectangle <m>BE</m>, <m>EF</m> together with the square on
+            <m>GE</m> is equal to the squares on <m>HE</m>, <m>EG</m>.
+        </p>
+        <p>
+            Let the square on <m>GE</m> be subtracted from each;
+        </p>
+        <!-- page 410 (PDF 423) -->
+        <p>
+            therefore the rectangle contained by <m>BE</m>, <m>EF</m> which
+            remains is equal to the square on <m>EH</m>.
+        </p>
+        <p>
+            But the rectangle <m>BE</m>, <m>EF</m> is <m>BD</m>, for <m>EF</m> is equal to <m>ED</m>;
+        </p>
+        <p>
+            therefore the parallelogram <m>BD</m> is equal to the square on
+            <m>HE</m>.
+        </p>
+        <p>
+            And <m>BD</m> is equal to the rectilineal figure <m>A</m>.
+        </p>
+        <p>
+            Therefore the rectilineal figure <m>A</m> is also equal to the square
+            which can be described on <m>EH</m>.
+        </p>
+        <p>
+            Therefore a square, namely that which can be described
+            on <m>EH</m>, has been constructed equal to the given rectilineal
+            figure <m>A</m>.
+        </p>
+        <p>
+            Q. E. F.
+        </p>
+
+        <p>
+            7. <alert>that which was enjoined will have been done</alert>, literally <q>would have been
+            done,</q> <foreign xml:lang="grc">γεγονὸς ἂν εἴη τὸ ἐπιταχθέν</foreign>.
+        </p>
+        <p>
+            35, 36. <alert>which can be described</alert>, expressed by the future passive participle, <foreign xml:lang="grc">ἀναγραφησομένῳ</foreign>,
+            <foreign xml:lang="grc">ἀναγραφησόμενον</foreign>.
+        </p>
+
+        <p>
+            Heiberg (<pubtitle>Mathematisches zu Aristoteles</pubtitle>, p. 20) quotes as bearing on this
+            proposition Aristotle's remark (<pubtitle>De anima</pubtitle> II. 2, 413 a 19: cf. <pubtitle>Metaph.</pubtitle> 996 b 21)
+            that <q>squaring</q> (<foreign xml:lang="grc">τετραγωνισμός</foreign>) is better defined as the <q>finding of the mean
+            (proportional)</q> than as <q>the making of an equilateral rectangle equal to a
+            given oblong,</q> because the former definition states the <em>cause</em>, the latter the
+            <em>conclusion</em> only. This, Heiberg thinks, implies that in the text-books which were
+            in Aristotle's hands the problem of <xref ref="book-2-propositions-proposition-14" text="custom">II. 14</xref> was solved by means of proportions.
+            As a matter of fact, the actual <em>construction</em> is the same in <xref ref="book-2-propositions-proposition-14" text="custom">II. 14</xref> as in VI. 13<!-- XREF: Volume II, Book VI, Proposition 13, not in this book -->;
+            and the change made by Euclid must have been confined to substituting in
+            the <em>proof</em> of the correctness of the construction an argument based on the
+            principles of <xref ref="book-1" text="custom">Books I.</xref> and <xref ref="book-2" text="custom">II.</xref> instead of Book VI.<!-- XREF: Volume II, not in this book (Book VI) -->
+        </p>
+        <p>
+            As <xref ref="book-2-propositions-proposition-12" text="custom">II. 12</xref>, <xref ref="book-2-propositions-proposition-13" text="custom">13</xref> are supplementary to <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>, so <xref ref="book-2-propositions-proposition-14" text="custom">II. 14</xref> completes the theory of
+            <em>transformation of areas</em> so far as it can be carried without the use of proportions.
+            As we have seen, the propositions <xref ref="book-1-propositions-proposition-42" text="custom">I. 42</xref>, <xref ref="book-1-propositions-proposition-44" text="custom">44</xref>, <xref ref="book-1-propositions-proposition-45" text="custom">45</xref> enable us to construct a
+            parallelogram having a given side and angle, and equal to any given rectilineal
+            figure. The parallelogram can also be transformed into an equal triangle with
+            the same given side and angle by making the other side about the angle twice
+            the length. Thus we can, as a particular case, construct a rectangle on a
+            given base (or a right-angled triangle with one of the sides about the right
+            angle of given length) equal to a given square. Further, <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref> enables us
+            to make a square equal to the sum of any number of squares or to the
+            difference between any two squares. The problem still remaining unsolved is
+            to transform any rectangle (as representing an area equal to that of any
+            rectilineal figure) into a square of equal area. The solution of this problem,
+            given in <xref ref="book-2-propositions-proposition-14" text="custom">II. 14</xref>, is of course the equivalent of the extraction of the square root,
+            or of the solution of the pure quadratic equation
+            <md>
+                <mrow>x^2 = ab.</mrow>
+            </md>
+        </p>
+        <p>
+            Simson pointed out that, in the construction given by Euclid in this case,
+            it was not necessary to put in the words <q><em>Let</em> <m>BE</m> <em>be greater</em>,</q> since the
+            construction is not affected by the question whether <m>BE</m> or <m>ED</m> is the greater.
+            This is true, but after all the words do little harm, and perhaps Euclid may
+            have regarded it as conducive to clearness to have the points <m>B</m>, <m>G</m>, <m>E</m>, <m>F</m> in
+            the same relative positions as the corresponding points <m>A</m>, <m>C</m>, <m>D</m>, <m>B</m> in the
+            figure of <xref ref="book-2-propositions-proposition-5" text="custom">II. 5</xref> which he quotes in the proof.
+        </p>
+    </section>
 </chapter>
