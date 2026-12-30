@@ -1482,7 +1482,7 @@
                 Enriques and Amaldi (<pubtitle>Elementi di geometria</pubtitle>, Bologna, 1905), Veronese
                 (in his <pubtitle>Elementi</pubtitle>) and Hilbert all assume as a <em>postulate</em> the property stated in
                 Simson's definition. But G. Ingrami (<pubtitle>Elementi di geometria</pubtitle>, Bologna, 1904)
-                proves it in the course of a remarkable series of closely argued propositions<fn xml:id="book-1-notes-corrected-1">The original prints <q>proposition</q>, an apparent typo.</fn>
+                proves it in the course of a remarkable series of closely argued propositions<fn xml:id="book-1-notes-corrected-1">The original prints <q>proposition</q>, an apparent typo for <q>propositions</q>.</fn>
                 based upon a much less comprehensive postulate. He evolves the theory of
                 the plane from that of a triangle, beginning with a triangle as a mere <term>three-side</term>
                 (trilatero), i.e. a <em>frame</em>, as it were. His postulate relates to the <em>three-side</em> and
@@ -2407,7 +2407,7 @@
             <title>20</title>
             <p>
                 <em>Isosceles</em> (<foreign xml:lang="grc">ἰσοσκελής</foreign>, with equal legs) is used by Plato as well as Aristotle.
-                <em>Scalene</em> (<foreign xml:lang="grc">σκαληνός</foreign>, with the variant<fn xml:id="book-1-notes-corrected-2">The original prints <q>varient</q>, an apparent typo.</fn> <foreign xml:lang="grc">σκαληνής</foreign>) is used by Aristotle of a triangle
+                <em>Scalene</em> (<foreign xml:lang="grc">σκαληνός</foreign>, with the variant<fn xml:id="book-1-notes-corrected-2">The original prints <q>varient</q>, an apparent typo for <q>variant</q>.</fn> <foreign xml:lang="grc">σκαληνής</foreign>) is used by Aristotle of a triangle
                 with no two sides equal: cf. also Tim. Locr. 98 B. Plato, <pubtitle>Euthyphro</pubtitle> 12 D,
                 <!-- page 188 (PDF 201) -->
                 applies the term <q>scalene</q> to an <em>odd</em> number in contrast to <q>isosceles</q> used
@@ -3926,7 +3926,7 @@
                     the other:
                 </p>
                 <p>
-                    therefore they meet towards <m>A</m>, <m>C</m><fn xml:id="book-1-notes-corrected-3">The original prints <m>A</m>, <m>B</m>, an apparent misprint. The two possibilities set out just above are that the lines <m>AB</m>, <m>CD</m> meet towards <m>A</m>, <m>C</m> or towards <m>B</m>, <m>D</m>, and the second has just been excluded.</fn>, that is, on the side where are the
+                    therefore they meet towards <m>A</m>, <m>C</m><fn xml:id="book-1-notes-corrected-3">The original prints <m>A</m>, <m>B</m>, an apparent misprint for <m>A</m>, <m>C</m>. The two possibilities set out just above are that the lines <m>AB</m>, <m>CD</m> meet towards <m>A</m>, <m>C</m> or towards <m>B</m>, <m>D</m>, and the second has just been excluded.</fn>, that is, on the side where are the
                     angles less than two right angles.
                 </p>
                 <p>
@@ -6240,7 +6240,7 @@
             approval of it.
         </p>
         <p>
-            Clavius added the axiom that <em>the whole is equal to the sum of its parts</em><fn xml:id="book-1-notes-corrected-4">The original prints <q>is the equal</q>, an apparent typo.</fn>.
+            Clavius added the axiom that <em>the whole is equal to the sum of its parts</em><fn xml:id="book-1-notes-corrected-4">The original prints <q>is the equal</q>, an apparent typo for <q>is equal</q>.</fn>.
         </p>
     </section>
 
@@ -6967,10 +6967,10 @@
                     which is absurd.
                 </p>
                 <p>
-                    Similarly it may be proved that <m>O'M</m> is not greater than <m>R'</m><fn xml:id="book-1-notes-corrected-5">The original prints <m>R</m>, an apparent misprint. The proof establishes <m>O'M = R'</m> (<q>I say that <m>O'M = R'</m></q>); the case just treated is <m>O'M &lt; R'</m>, and this is its counterpart.</fn>.
+                    Similarly it may be proved that <m>O'M</m> is not greater than <m>R'</m><fn xml:id="book-1-notes-corrected-5">The original prints <m>R</m>, an apparent misprint for <m>R'</m>. The proof establishes <m>O'M = R'</m> (<q>I say that <m>O'M = R'</m></q>); the case just treated is <m>O'M &lt; R'</m>, and this is its counterpart.</fn>.
                 </p>
                 <p>
-                    Hence <m>O'M = R'</m><fn xml:id="book-1-notes-corrected-6">The original prints <m>O'M = R</m>, an apparent misprint. This is the conclusion announced as <q>I say that <m>O'M = R'</m></q>, reached from <m>O'M</m> being neither less nor greater than <m>R'</m>.</fn>.
+                    Hence <m>O'M = R'</m><fn xml:id="book-1-notes-corrected-6">The original prints <m>O'M = R</m>, an apparent misprint for <m>O'M = R'</m>. This is the conclusion announced as <q>I say that <m>O'M = R'</m></q>, reached from <m>O'M</m> being neither less nor greater than <m>R'</m>.</fn>.
                 </p>
                 <p>
                     [To find a point <m>M'</m> such that the chord <m>MM'</m> is not greater than <m>\sigma</m>, we
