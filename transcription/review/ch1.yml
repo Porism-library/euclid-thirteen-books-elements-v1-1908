@@ -1,0 +1,22 @@
+entry: ch1
+decisions:
+  - pdf_page: 17
+    where: "footnote 5 (on 'Zenarchus'), Suter's translation"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Abhandlungen sur Gesch. d. Math.'
+    corrected: 'Abhandlungen zur Gesch. d. Math.'
+    prints: '"sur"'
+    means: '"zur"'
+    note: "The 300 dpi zoom shows an italic s with no descender, the same shape as the s of 'Gesch.' (the book's italic z has a long curled descender). The series is the Abhandlungen zur Geschichte der Mathematik, so 'zur' is the only possible correction. The CORRECTED 1 comment follows the footnote, and the 'As printed' comment has been removed."
+  - pdf_page: 19
+    where: "footnote 1 (on 'a later passage')"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "new rule: 'Heiberg's Euclid' is printed in roman, so pubtitle (which renders italic) misrepresents the page. It is now plain text, and conventions.md has a rule for this recurring citation."
+summary: "There were two findings. 'sur' for 'zur' in footnote 5 on PDF 17 is a printer's slip and goes to correction 1. The pubtitle on the roman 'Heiberg's Euclid' (PDF 19) was removed, which is a new rule. I checked the other pages against the scan and found no further errors. All five of the transcriber's proposed book-wide rules are sound and have been added to conventions.md. The small-capitals rule now also covers other roman numerals such as 'vol. v.'."
