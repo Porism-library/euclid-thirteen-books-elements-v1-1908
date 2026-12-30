@@ -1,0 +1,147 @@
+entry: book-1-notes
+decisions:
+  - pdf_page: 169
+    pdf_pages: [169, 176, 202]
+    where: "Def. 1 (Mathematisches zu Aristoteles); Def. 2, footnote (Abhandlungen zur Gesch. der Math.); Def. 22 (Beiträge zur Terminologie)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["s", "z"]
+    note: "At 300 dpi the first letter of 'su'/'sur' in all three italic German titles has the same squat, angular shape as the z of 'Urkunden zur' on PDF 232, which the transcription already reads as z. This fount's italic z in text has no descender; the conventions' 'long curled descender' describes the mathematical z. Four separate identical misprints (with ch1 PDF 17) are unlikely. Read zu/zur; the 'As printed' comments were replaced with a note on the glyph."
+  - pdf_page: 174
+    pdf_pages: [174, 185, 190, 194, 240]
+    where: "pole (PDF 174), Simson's definition (185), horn-like (190), gnomon-wise (194), Without deformation (240)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page sets these words in italic or in quotation marks, and em/q give that faithfully. They name things in passing rather than define a term of the text; whether to add term is editorial taste that no rule in conventions.md asks for."
+  - pdf_page: 188
+    where: "Def. 7, Other views, Ingrami"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'closely argued proposition'
+    corrected: 'closely argued propositions'
+    prints: '"proposition"'
+    means: '"propositions"'
+    note: "zoom shows 'proposition' with no s at the line end; 'a series of ... propositions' is meant"
+  - pdf_page: 200
+    where: "Defs. 19-21, note 20"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'the varient'
+    corrected: 'the variant'
+    prints: '"varient"'
+    means: '"variant"'
+    note: "zoom shows 'varient' clearly"
+  - pdf_page: 219
+    where: "Ptolemy, IV, step (2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'meet towards <m>A</m>, <m>B</m>'
+    corrected: 'meet towards <m>A</m>, <m>C</m>'
+    prints: '$A$, $B$'
+    means: '$A$, $C$'
+    reason: 'The two possibilities set out just above are that the lines $AB$, $CD$ meet towards $A$, $C$ or towards $B$, $D$, and the second has just been excluded.'
+    note: "zoom shows 'towards A, B' clearly; the alternatives are 'towards A, C, or towards B, D', and B, D was just ruled out"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 226
+    where: "Lambert, displays (1) and (2)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "zoom shows '(1),' and '(2),' after the dotted leaders; commas added to both mrows"
+  - pdf_page: 236
+    where: "Common Notions 2, 3, discussion of axiom (a): 'quoted below (e)' and 'his axiom (e)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zooms p236-e-quoted-below, p236-his-axiom-e) shows italic e in both places: a closed upper eye, like the e of 'equals' and 'are' in axiom (a) (zoom p236-c-label-and-italic-e) and the label (e) on PDF 237 (zoom p237-e-f-labels). It is not the open c of the labels (c) on the same page (zooms p236-c-label-and-italic-e, p236-c-examples), and not the f of (f) on PDF 237, which has an ascender and a descender. So what is printed is settled: (e), twice. Only the sense argues for (f): the axiom 'about equals added to unequals' is (f), while (e) is unequals added to equals. The photograph cannot show that, and because the same letter is printed twice the slip is not certain enough to correct. A person should decide whether both should read (f). The text keeps (e) and the existing 'As printed' comment at the first one."
+  - pdf_page: 242
+    where: "Hilbert's system, postulate (10), '(bc) = (b'c')' in the text"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: "(bc) = (b'c')"
+    corrected: "(bc) \\equiv (b'c')"
+    prints: "$(bc) = (b'c')$"
+    means: "$(bc) \\equiv (b'c')$"
+    reason: "The postulate is about congruent angles, and the parallel postulate (9) and the hypothesis $(ab) \\equiv (a'b')$ in the same line use $\\equiv$."
+    note: "zoom shows a plain = here, beside ≡ in (ab) ≡ (a'b') on the same line Left as printed: a second reviewer is not certain of the correction (The page prints '=' clearly. Elsewhere the list writes congruence with ≡, and so does the matching hypothesis (ab) ≡ (a'b') in the same line, so ≡ was probably meant. But writing '=' for congruent angles does not make the statement false. It may be a notational slip rather than an error the author would have listed, so I am not certain)."
+    reading: 1
+    reader_note: The original prints $(bc) = (b'c')$, perhaps a misprint for $(bc) \equiv (b'c')$. The postulate is about congruent angles, and the parallel postulate (9) and the hypothesis $(ab) \equiv (a'b')$ in the same line use $\equiv$.
+  - pdf_page: 242
+    where: "Hilbert's system, postulate (10), display (ac) = (a'c')"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: "(ac) = (a'c')."
+    corrected: "(ac) \\equiv (a'c')."
+    prints: "$(ac) = (a'c')$"
+    means: "$(ac) \\equiv (a'c')$"
+    reason: "The conclusion is the congruence of the angles, as $AC \\equiv A'C'$ concludes the parallel postulate (9)."
+    note: "zoom shows a plain = in the display; (9)'s display has ≡ Left as printed: a second reviewer is not certain of the correction (Same as place 4. Postulate (9), the parallel case, ends with AC ≡ A'C', so ≡ is probably intended here. Still, '=' is only an inconsistency of notation, not a mathematical error, so I am not certain)."
+    reading: 2
+    reader_note: The original prints $(ac) = (a'c')$, perhaps a misprint for $(ac) \equiv (a'c')$. The conclusion is the congruence of the angles, as $AC \equiv A'C'$ concludes the parallel postulate (9).
+  - pdf_page: 245
+    where: "Common Notion 5, last sentence"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'the whole is the equal to'
+    corrected: 'the whole is equal to'
+    prints: '"is the equal"'
+    means: '"is equal"'
+    note: "zoom shows 'is the equal to the sum of its parts'; the stray 'the' is a compositor's slip"
+  - pdf_page: 251
+    pdf_pages: [251, 252]
+    where: "Intersections of two circles, displays (α), (β) (PDF 251) and (γ) (PDF 252)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "zooms show a full stop after each label: '(α).', '(β).', '(γ).'; added before the tags"
+  - pdf_page: 252
+    where: "Proof of theorem, 'O'M is not greater than R'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: "<m>O'M</m> is not greater than <m>R</m>"
+    corrected: "<m>O'M</m> is not greater than <m>R'</m>"
+    prints: '$R$'
+    means: "$R'$"
+    reason: "The proof establishes $O'M = R'$ (\"I say that $O'M = R'$\"); the case just treated is $O'M < R'$, and this is its counterpart."
+    note: "zoom shows R with no prime"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 252
+    where: "Proof of theorem, 'Hence O'M = R'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: "Hence <m>O'M = R</m>"
+    corrected: "Hence <m>O'M = R'</m>"
+    prints: "$O'M = R$"
+    means: "$O'M = R'$"
+    reason: "This is the conclusion announced as \"I say that $O'M = R'$\", reached from $O'M$ being neither less nor greater than $R'$."
+    note: "zoom shows R with no prime"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "Settled all 11 findings on the page images. Fixed the three German titles (the s-shaped italic is this fount's z, as in 'Urkunden zur'), the commas after Lambert's (1), (2) and the full stops after (α), (β), (γ). Rejected the term markup suggestions. Passed eight slips of the original as misprints (proposition, varient, A, B for A, C, two = for ≡ in Hilbert's (10), 'is the equal', and two R for R'). Left the doubled '(e)' on PDF 236 as a question: the full-size photograph confirms (e) is printed both times, and only the sense argues for (f)."

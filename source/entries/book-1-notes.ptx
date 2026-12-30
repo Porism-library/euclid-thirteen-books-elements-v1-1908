@@ -65,7 +65,7 @@
                 that <em>points</em> exist. It would appear therefore that, when Aristotle objects to
                 the definition of a point as the extremity of a line (<foreign xml:lang="grc">πέρας γραμμῆς</foreign>) as unscientific
                 (<pubtitle>Topics</pubtitle> VI. 4, 141 b 21), he is aiming at Plato. Heiberg conjectures
-                (<pubtitle>Mathematisches su Aristoteles</pubtitle><!-- As printed: "su"; the s has the shape of the s of "Mathematisches" (600 dpi zoom); should be "zu". -->, p. 8) that it was due to Plato's influence that
+                (<pubtitle>Mathematisches zu Aristoteles</pubtitle><!-- The italic z of this fount has no descender and looks like an s; the same glyph is read z in "Urkunden zur" (PDF 232). -->, p. 8) that it was due to Plato's influence that
                 the word for <q>point</q> generally used by Aristotle (<foreign xml:lang="grc">στιγμή</foreign>) was replaced by
                 <foreign xml:lang="grc">σημεῖον</foreign> (the regular term used by Euclid, Archimedes and later writers), the
                 latter term (= <em>nota</em>, a conventional mark) probably being considered more
@@ -561,7 +561,7 @@
             <p>
                 Tannery<fn><pubtitle>Pour l'histoire des lignes et surfaces courbes dans l'antiquité</pubtitle> in <pubtitle>Bulletin des sciences
                 mathém. et astronom.</pubtitle> VIII. (1884), pp. 25<mdash/>27.</fn> has discussed these passages, as also did Schiaparelli<fn><pubtitle>Die homocentrischen Sphären des Eudoxus, des Kallippus und des Aristoteles</pubtitle> (<pubtitle>Abhandlungen
-                sur Gesch. der Math.</pubtitle><!-- As printed: "sur"; the s has no descender, unlike the book's italic z; should be "zur" (compare the same slip in ch1, PDF 17). --> 1. Heft, 1877, pp. 149<mdash/>152.</fn>. It is clear
+                zur Gesch. der Math.</pubtitle><!-- The italic z of this fount has no descender and looks like an s (compare "Urkunden zur", PDF 232). --> 1. Heft, 1877, pp. 149<mdash/>152.</fn>. It is clear
                 that Proclus' remark that the difference in the three curves which he mentions
                 corresponds to the difference between the three surfaces is a slip, due perhaps
                 to too hurried transcribing from Geminus: all three arise from plane sections
@@ -1482,7 +1482,7 @@
                 Enriques and Amaldi (<pubtitle>Elementi di geometria</pubtitle>, Bologna, 1905), Veronese
                 (in his <pubtitle>Elementi</pubtitle>) and Hilbert all assume as a <em>postulate</em> the property stated in
                 Simson's definition. But G. Ingrami (<pubtitle>Elementi di geometria</pubtitle>, Bologna, 1904)
-                proves it in the course of a remarkable series of closely argued proposition<!-- As printed: "proposition", ending short of the margin with a gap where an "s" may have failed to print; "propositions" is meant. -->
+                proves it in the course of a remarkable series of closely argued propositions<fn xml:id="book-1-notes-corrected-1">The original prints <q>proposition</q>, an apparent typo.</fn>
                 based upon a much less comprehensive postulate. He evolves the theory of
                 the plane from that of a triangle, beginning with a triangle as a mere <term>three-side</term>
                 (trilatero), i.e. a <em>frame</em>, as it were. His postulate relates to the <em>three-side</em> and
@@ -2407,7 +2407,7 @@
             <title>20</title>
             <p>
                 <em>Isosceles</em> (<foreign xml:lang="grc">ἰσοσκελής</foreign>, with equal legs) is used by Plato as well as Aristotle.
-                <em>Scalene</em> (<foreign xml:lang="grc">σκαληνός</foreign>, with the varient<!-- As printed: "varient"; should be "variant". --> <foreign xml:lang="grc">σκαληνής</foreign>) is used by Aristotle of a triangle
+                <em>Scalene</em> (<foreign xml:lang="grc">σκαληνός</foreign>, with the variant<fn xml:id="book-1-notes-corrected-2">The original prints <q>varient</q>, an apparent typo.</fn> <foreign xml:lang="grc">σκαληνής</foreign>) is used by Aristotle of a triangle
                 with no two sides equal: cf. also Tim. Locr. 98 B. Plato, <pubtitle>Euthyphro</pubtitle> 12 D,
                 <!-- page 188 (PDF 201) -->
                 applies the term <q>scalene</q> to an <em>odd</em> number in contrast to <q>isosceles</q> used
@@ -2522,7 +2522,7 @@
             name was originally given was made up of two equal cones, that the plane
             rhombus then received its name from that solid, and that Archimedes, in
             taking up the old name again, extended its signification (cf. J. H. T. Müller,
-            <pubtitle>Beiträge sur Terminologie der griechischen Mathematiker</pubtitle><!-- As printed: "sur"; the s has no descender, unlike the book's italic z (600 dpi zoom); should be "zur". -->, 1860, p. 20).
+            <pubtitle>Beiträge zur Terminologie der griechischen Mathematiker</pubtitle><!-- The italic z of this fount has no descender and looks like an s (compare "Urkunden zur", PDF 232). -->, 1860, p. 20).
             Proclus, while he speaks of a rhombus as being like a shaken, i.e. deformed,
             square, and of a rhomboid as an oblong that has been moved, tries to explain
             the rhombus by reference to the appearance of a <em>spinning</em> square (<foreign xml:lang="grc">τετράγωνον
@@ -3926,7 +3926,7 @@
                     the other:
                 </p>
                 <p>
-                    therefore they meet towards <m>A</m>, <m>B</m><!-- As printed: "A, B"; the lines are AB, CD and the other side is towards A, C. -->, that is, on the side where are the
+                    therefore they meet towards <m>A</m>, <m>C</m><fn xml:id="book-1-notes-corrected-3">The original prints <m>A</m>, <m>B</m>, an apparent misprint. The two possibilities set out just above are that the lines <m>AB</m>, <m>CD</m> meet towards <m>A</m>, <m>C</m> or towards <m>B</m>, <m>D</m>, and the second has just been excluded.</fn>, that is, on the side where are the
                     angles less than two right angles.
                 </p>
                 <p>
@@ -4582,11 +4582,11 @@
                     Thus the numerical expression for the area of a triangle is, under the
                     <em>third</em> hypothesis
                     <md>
-                        <mrow xml:id="book-1-notes-equation-lambert-1">\Delta = k(\pi - A - B - C) \tag{1}</mrow>
+                        <mrow xml:id="book-1-notes-equation-lambert-1">\Delta = k(\pi - A - B - C), \tag{1}</mrow>
                     </md>
                     and under the <em>second</em> hypothesis
                     <md>
-                        <mrow xml:id="book-1-notes-equation-lambert-2">\Delta = k(A + B + C - \pi) \tag{2}</mrow>
+                        <mrow xml:id="book-1-notes-equation-lambert-2">\Delta = k(A + B + C - \pi), \tag{2}</mrow>
                     </md>
                     where <m>k</m> is a positive constant.
                 </p>
@@ -5976,8 +5976,7 @@
             <p>
                 (10) <em>If</em> <m>(ab)</m>, <m>(bc)</m> <em>are two consecutive angles in the same plane</em> <m>\pi</m> (<em>angles,
                 that is, having the vertex and one side common</em>), <em>and</em> <m>(a'b')</m>, <m>(b'c')</m> <em>two consecutive
-                angles in another plane</em> <m>\pi'</m>, <em>and if</em> <m>(ab) \equiv (a'b')</m>, <m>(bc) = (b'c')</m>, <em>then</em>
-                <!-- As printed: "=" in (bc) = (b'c') and in the display, where ≡ (congruent), as in (9), is meant. -->
+                angles in another plane</em> <m>\pi'</m>, <em>and if</em> <m>(ab) \equiv (a'b')</m>, <m>(bc) = (b'c')</m><fn xml:id="book-1-notes-reading-1">The original prints <m>(bc) = (b'c')</m>, perhaps a misprint for <m>(bc) \equiv (b'c')</m>. The postulate is about congruent angles, and the parallel postulate (9) and the hypothesis <m>(ab) \equiv (a'b')</m> in the same line use <m>\equiv</m>. <url href="https://github.com/Porism-library/euclid-thirteen-books-elements-v1-1908/issues/6" visual="the question on GitHub">See the question on GitHub</url></fn>, <em>then</em><fn xml:id="book-1-notes-reading-2">The original prints <m>(ac) = (a'c')</m>, perhaps a misprint for <m>(ac) \equiv (a'c')</m>. The conclusion is the congruence of the angles, as <m>AC \equiv A'C'</m> concludes the parallel postulate (9). <url href="https://github.com/Porism-library/euclid-thirteen-books-elements-v1-1908/issues/6" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>(ac) = (a'c').</mrow>
                 </md>
@@ -6241,7 +6240,7 @@
             approval of it.
         </p>
         <p>
-            Clavius added the axiom that <em>the whole is the equal to the sum of its parts</em><!-- As printed: "is the equal"; "is equal" is meant. -->.
+            Clavius added the axiom that <em>the whole is equal to the sum of its parts</em><fn xml:id="book-1-notes-corrected-4">The original prints <q>is the equal</q>, an apparent typo.</fn>.
         </p>
     </section>
 
@@ -6800,7 +6799,7 @@
             <p>
                 Then
                 <md>
-                    <mrow xml:id="book-1-notes-equation-two-circles-alpha">AO' = AO + OO' = R + OO' \tag{$\alpha$}</mrow>
+                    <mrow xml:id="book-1-notes-equation-two-circles-alpha">AO' = AO + OO' = R + OO'. \tag{$\alpha$}</mrow>
                 </md>
                 But, in the triangle <m>OO'Y</m>,
                 <md>
@@ -6836,7 +6835,7 @@
             <p>
                 Then
                 <md>
-                    <mrow xml:id="book-1-notes-equation-two-circles-beta">OO' = OA + AO' = R + AO' \tag{$\beta$}</mrow>
+                    <mrow xml:id="book-1-notes-equation-two-circles-beta">OO' = OA + AO' = R + AO'. \tag{$\beta$}</mrow>
                 </md>
                 From the triangle <m>OO'X</m> we have
                 <md>
@@ -6870,7 +6869,7 @@
             <p>
                 Then
                 <md>
-                    <mrow xml:id="book-1-notes-equation-two-circles-gamma">R = OA = OO' + O'A \tag{$\gamma$}</mrow>
+                    <mrow xml:id="book-1-notes-equation-two-circles-gamma">R = OA = OO' + O'A. \tag{$\gamma$}</mrow>
                 </md>
                 And, in the triangle <m>OO'X</m>,
                 <md>
@@ -6968,10 +6967,10 @@
                     which is absurd.
                 </p>
                 <p>
-                    Similarly it may be proved that <m>O'M</m> is not greater than <m>R</m><!-- As printed: "R" (no accent); R' is meant, as in the line before. -->.
+                    Similarly it may be proved that <m>O'M</m> is not greater than <m>R'</m><fn xml:id="book-1-notes-corrected-5">The original prints <m>R</m>, an apparent misprint. The proof establishes <m>O'M = R'</m> (<q>I say that <m>O'M = R'</m></q>); the case just treated is <m>O'M &lt; R'</m>, and this is its counterpart.</fn>.
                 </p>
                 <p>
-                    Hence <m>O'M = R</m><!-- As printed: "R"; R' is meant. -->.
+                    Hence <m>O'M = R'</m><fn xml:id="book-1-notes-corrected-6">The original prints <m>O'M = R</m>, an apparent misprint. This is the conclusion announced as <q>I say that <m>O'M = R'</m></q>, reached from <m>O'M</m> being neither less nor greater than <m>R'</m>.</fn>.
                 </p>
                 <p>
                     [To find a point <m>M'</m> such that the chord <m>MM'</m> is not greater than <m>\sigma</m>, we
