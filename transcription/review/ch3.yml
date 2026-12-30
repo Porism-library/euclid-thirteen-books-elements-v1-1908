@@ -1,0 +1,33 @@
+entry: ch3
+decisions:
+  - pdf_page: 32
+    where: "introduction, Proclus quotation, last line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'but not a platform'
+    corrected: 'but not a figure'
+    prints: '"a platform" in "but not a platform and sixpence"'
+    means: '"a figure"'
+    reason: 'The Pythagorean saying contrasts "a figure and a platform" with "a figure and sixpence".'
+    note: "The zoom clearly prints 'but not a platform and sixpence' (a reader's pencil strikes 'platform'; pencil is not print). The saying (σχῆμα καὶ βάθρον, ἀλλ' οὐ σχῆμα καὶ τριώβολον) shows the second 'platform' must be 'figure'; only that word makes the contrast work. The old 'As printed' comment is gone; a comment about the pencil stroke stays."
+  - pdf_page: 32
+    where: "introduction, Proclus quotation, full stop after 'sixpence'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi there is a dark mark after the footnote mark, under the pencil stroke, where the full stop stands; the reviewer confirmed the rest of the chapter, where a quotation ending in a footnote is set as mark, full stop, closing quotes (e.g. 'of Euclid', PDF 38). The full stop is kept. Either way the sense does not change."
+  - pdf_page: 37
+    where: "Porphyry, second paragraph"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: 'Potphyry'
+    corrected: 'Porphyry'
+    prints: '"Potphyry"'
+    note: "Zoomed at 300 dpi: the third letter has a crossbar and reads as t, unlike the r of 'Porphyry' elsewhere on the page. This is a plain misspelling of Porphyry. The 'As printed' comment is removed. Left as printed: the decision does not say what the note should give."
+summary: "The reviewer found no transcription errors. Two slips of the original go to correction: the second 'platform' in the Proclus quotation (should be 'figure') and 'Potphyry' (should be 'Porphyry'). The doubtful full stop under the pencil stroke is kept as it is."
