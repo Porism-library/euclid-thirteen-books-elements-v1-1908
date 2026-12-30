@@ -843,7 +843,7 @@
             </p>
             <p>
                 It is of course a necessary condition of the possibility of a real solution
-                that <m>b^2</m> must not be greater that<!-- As printed: "that"; "than" is meant. --> <m>(\frac{1}{2}a)^2</m>. This condition itself can easily be
+                that <m>b^2</m> must not be greater than<fn xml:id="book-2-propositions-corrected-1">The original prints <q>that</q>, an apparent typo for <q>than</q>.</fn> <m>(\frac{1}{2}a)^2</m>. This condition itself can easily be
                 obtained from Euclid's proposition; for, since the sum of the rectangle <m>AD</m>,
                 <m>DB</m> and the square on <m>CD</m> is equal to the square on <m>CB</m>, which is constant,
                 it follows that, as <m>CD</m> diminishes, i.e. as <m>D</m> moves nearer to <m>C</m>, the rectangle
@@ -1623,8 +1623,7 @@
             therefore the whole angle <m>AEB</m> is right.
         </p>
         <p>
-            And, since the angle <m>GEF</m> is half a right angle.<!-- As printed: a full stop after "angle", where the
-            sentence runs on to the next page; a comma is meant. -->
+            And, since the angle <m>GEF</m> is half a right angle,<fn xml:id="book-2-propositions-corrected-2">The original prints a full stop after <q>half a right angle</q>, an apparent typo for a comma. The sentence runs on overleaf with <q>and the angle EGF is right</q>, as the parallel sentence <q>Again, since the angle at B is half a right angle, and ...</q> on the next page does with a comma.</fn>
             <!-- page 393 (PDF 406) -->
             and the angle <m>EGF</m> is right, for it is equal to the interior and
             opposite angle <m>ECB</m>, [<xref ref="book-1-propositions-proposition-29" text="custom">I. 29</xref>]

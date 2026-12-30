@@ -1,0 +1,35 @@
+entry: book-2-propositions
+decisions:
+  - pdf_page: 397
+    where: "Prop. 5 commentary, paragraph 'It is of course a necessary condition'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'must not be greater that'
+    corrected: 'must not be greater than'
+    prints: '"that"'
+    means: '"than"'
+    note: "the zoom shows 'greater that (½a)²' clearly; only 'than' makes the comparison; the 'As printed' comment is replaced by the CORRECTED marker"
+  - pdf_page: 405
+    where: "Prop. 9, last line of the page: 'And, since the angle GEF is half a right angle.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '<m>GEF</m> is half a right angle.'
+    corrected: '<m>GEF</m> is half a right angle,'
+    prints: 'a full stop after "half a right angle"'
+    means: 'a comma'
+    reason: 'The sentence runs on overleaf with "and the angle EGF is right", as the parallel sentence "Again, since the angle at B is half a right angle, and ..." on the next page does with a comma.'
+    note: "the full-size zoom shows a full stop, matching the full stop after 'is right.' just above, not a speck; the clause continues in lower case on PDF 406, so only a comma works; the 'As printed' comment is replaced by the CORRECTED marker"
+  - pdf_page: 416
+    where: "Prop. 11, end of the proof: 'to the square on HA. therefore the given straight line AB ...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the zoom confirms the page prints a full stop and a lower-case 'therefore', as transcribed; it is a slip, but there is more than one way to mend it (a semicolon, or 'Therefore' with a capital), so it does not meet the bar for a correction and stays as printed, without a note"
+summary: "Three slips of the original raised by the reviewer, all confirmed on zooms of the page. 'greater that' (PDF 397) and the mid-sentence full stop (PDF 405) are marked for correction; the lower-case 'therefore' after a full stop (PDF 416) stays as printed, since more than one correction would work. No transcription errors were found."
