@@ -1,7 +1,168 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="greek-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index of Greek words and forms</title>
-    <p>
-        Not yet transcribed (printed pages 411-412).
-    </p>
+    <!-- The original sets this index in two columns; each index entry is one paragraph here.
+         Every number is a printed page of this volume (PDF page = printed page + 13); each is
+         followed by an XREF comment naming the entry that holds that page.  The digitizer's
+         blue underlining of the page numbers is not transcribed. -->
+
+    <!-- page 411 (PDF 424) -->
+    <p><foreign xml:lang="grc">ἀγώνιον</foreign>, <em>angle-less</em> (figure) 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">ἀδύνατον</foreign>: <foreign xml:lang="grc">ἡ εἰς τὸ ἀδ. ἀπαγωγή, ἡ διὰ τοῦ ἀδ. δεῖξις, ἡ εἰς τὸ ἀδ. ἄγουσα ἀπόδειξις</foreign> 136<!-- XREF: ch9, page 136 (PDF 149) --></p>
+    <p><foreign xml:lang="grc">ἀκιδοειδής</foreign>, <em>barb-like</em> 188<!-- XREF: book-1-notes, page 188 (PDF 201) --></p>
+    <p><foreign xml:lang="grc">ἀμβλεῖα</foreign> (<foreign xml:lang="grc">γωνία</foreign>), obtuse (angle) 181<!-- XREF: book-1-notes, page 181 (PDF 194) --></p>
+    <p><foreign xml:lang="grc">ἀμβλυγώνιος</foreign>, obtuse-angled 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">ἀμερής</foreign>, indivisible 41<!-- XREF: ch4, page 41 (PDF 54) -->, 268<!-- XREF: book-1-propositions, page 268 (PDF 281) --></p>
+    <p><foreign xml:lang="grc">ἀμφίκοιλος</foreign> (of curvilineal angles) 178<!-- XREF: book-1-notes, page 178 (PDF 191) --></p>
+    <p><foreign xml:lang="grc">ἀμφίκυρτος</foreign> 178<!-- XREF: book-1-notes, page 178 (PDF 191) --></p>
+    <p><foreign xml:lang="grc">ἀναγράφειν ἀπό</foreign> to <em>describe on</em> contrasted with to <em>construct</em> (<foreign xml:lang="grc">συστήσασθαι</foreign>) 348<!-- XREF: book-1-propositions, page 348 (PDF 361) --></p>
+    <p><foreign xml:lang="grc">ἀναλυόμενος</foreign> (<foreign xml:lang="grc">τόπος</foreign>), <pubtitle>Treasury of Analysis</pubtitle> 8<!-- XREF: ch2, page 8 (PDF 21) -->, 10<!-- XREF: ch2, page 10 (PDF 23) -->, 11<!-- XREF: ch2, page 11 (PDF 24) -->, 138<!-- XREF: ch9, page 138 (PDF 151) --></p>
+    <p><foreign xml:lang="grc">ἀναστροφικός</foreign> (species of locus) 330<!-- XREF: book-1-propositions, page 330 (PDF 343) --></p>
+    <p><foreign xml:lang="grc">ἀνομοιομερής</foreign>, <em>non-uniform</em> 40<!-- XREF: ch4, page 40 (PDF 53) -->, 161<ndash/>2<!-- XREF: book-1-notes, pages 161-162 (PDF 174-175) --></p>
+    <p><foreign xml:lang="grc">ἀντιστροφή</foreign>, <em>conversion</em> 256<ndash/>7<!-- XREF: book-1-propositions, pages 256-257 (PDF 269-270) -->: <em>leading</em> variety, <foreign xml:lang="grc">ἡ προηγουμένη</foreign> or <foreign xml:lang="grc">ἡ κυρίως</foreign>, <em>ibid.</em></p>
+    <p><foreign xml:lang="grc">ἀνύπαρκτος</foreign>, non-existent 129<!-- XREF: ch9, page 129 (PDF 142) --></p>
+    <p><foreign xml:lang="grc">ἀόριστος</foreign>, <em>indeterminate</em>: (of lines or curves) 160<!-- XREF: book-1-notes, page 160 (PDF 173) -->: (of problems) 129<!-- XREF: ch9, page 129 (PDF 142) --></p>
+    <p><foreign xml:lang="grc">ἀπαγωγή</foreign>, <em>reduction</em> 135<!-- XREF: ch9, page 135 (PDF 148) -->: <foreign xml:lang="grc">εἰς τὸ ἀδύνατον</foreign> 136<!-- XREF: ch9, page 136 (PDF 149) --></p>
+    <p><foreign xml:lang="grc">ἄπειρος</foreign>, infinite: <foreign xml:lang="grc">ἡ ἐπ' ἄπ. ἐκβαλλομένη</foreign> of line or curve extending without limit and not <q>forming a figure</q> 160<ndash/>1<!-- XREF: book-1-notes, pages 160-161 (PDF 173-174) -->: <foreign xml:lang="grc">ἐπ' ἄπ.</foreign> or <foreign xml:lang="grc">εἰς ἄπ.</foreign> adverbial 190<!-- XREF: book-1-notes, page 190 (PDF 203) -->: <foreign xml:lang="grc">ἐπ' ἄπ. διαιρεῖσθαι</foreign> 268<!-- XREF: book-1-propositions, page 268 (PDF 281) -->: Aristotle on <foreign xml:lang="grc">τὸ ἄπειρον</foreign> 232<ndash/>4<!-- XREF: book-1-notes, pages 232-234 (PDF 245-247) --></p>
+    <p><foreign xml:lang="grc">ἁπλοῦς</foreign>, simple: (of lines or curves) 161<ndash/>2<!-- XREF: book-1-notes, pages 161-162 (PDF 174-175) -->: (of surfaces) 170<!-- XREF: book-1-notes, page 170 (PDF 183) --></p>
+    <p><foreign xml:lang="grc">ἀπόδειξις</foreign>, <em>proof</em> (one of necessary divisions of a proposition) 129<!-- XREF: ch9, page 129 (PDF 142) -->, 130<!-- XREF: ch9, page 130 (PDF 143) --></p>
+    <p><foreign xml:lang="grc">ἅπτεσθαι</foreign>, to <em>meet</em> (occasionally <em>touch</em>) 57<!-- XREF: ch5, page 57 (PDF 70) --></p>
+    <p><foreign xml:lang="grc">ἄρρητος</foreign>, irrational: of <foreign xml:lang="grc">λόγος</foreign> 137<!-- XREF: ch9, page 137 (PDF 150) -->: of <em>diameter</em> (diagonal) 399<!-- XREF: book-2-propositions, page 399 (PDF 412) --></p>
+    <p><foreign xml:lang="grc">ἀσύμβατος</foreign>, incompatible 129<!-- XREF: ch9, page 129 (PDF 142) --></p>
+    <p><foreign xml:lang="grc">ἀσύμπτωτος</foreign>, not-meeting, non-secant, <em>asymptotic</em> 40<!-- XREF: ch4, page 40 (PDF 53) -->, 161<!-- XREF: book-1-notes, page 161 (PDF 174) -->, 203<!-- XREF: book-1-notes, page 203 (PDF 216) --></p>
+    <p><foreign xml:lang="grc">ἀσύνθετος</foreign>, incomposite: (of lines) 160<!-- XREF: book-1-notes, page 160 (PDF 173) -->, 161<!-- XREF: book-1-notes, page 161 (PDF 174) -->: (of surfaces) 170<!-- XREF: book-1-notes, page 170 (PDF 183) --></p>
+    <p><foreign xml:lang="grc">ἄτακτος</foreign>, <em>unordered</em>: (of problems) 128<!-- XREF: ch9, page 128 (PDF 141) -->: (of irrationals) 115<!-- XREF: ch9, page 115 (PDF 128) --></p>
+    <p><foreign xml:lang="grc">ἄτομοι γραμμαί</foreign>, <q>indivisible lines</q> 268<!-- XREF: book-1-propositions, page 268 (PDF 281) --></p>
+    <p><foreign xml:lang="grc">ἀψίς</foreign> = segment of circle less than semicircle 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">βάθος</foreign>, depth 158<ndash/>9<!-- XREF: book-1-notes, pages 158-159 (PDF 171-172) --></p>
+    <p><foreign xml:lang="grc">βάσις</foreign>, base 248<ndash/>9<!-- XREF: book-1-propositions, pages 248-249 (PDF 261-262) --></p>
+    <p><foreign xml:lang="grc">γεγράφθω</foreign> 242<!-- XREF: book-1-propositions, page 242 (PDF 255) --></p>
+    <p><foreign xml:lang="grc">γνώμων</foreign>, <em>see</em> gnomon<!-- XREF: english-index, Gnomon --></p>
+    <p><foreign xml:lang="grc">γραμμή</foreign>, line (or curve) <em>q.v.</em><!-- XREF: english-index, Line --></p>
+    <p><foreign xml:lang="grc">γραμμικῶς</foreign>, graphically 400<!-- XREF: book-2-propositions, page 400 (PDF 413) --></p>
+    <p><foreign xml:lang="grc">δεδομένος</foreign> <em>given</em>, different senses 132<ndash/>3<!-- XREF: ch9, pages 132-133 (PDF 145-146) -->: Euclid's <foreign xml:lang="grc">δεδομένα</foreign> or <pubtitle>Data</pubtitle>, <em>q.v.</em><!-- XREF: english-index, Data --></p>
+    <p><foreign xml:lang="grc">δείγματα</foreign>, <em>illustrations</em>, of Stoics 329<!-- XREF: book-1-propositions, page 329 (PDF 342) --></p>
+    <p><foreign xml:lang="grc">δεῖ δή</foreign>, <q>thus it is required,</q> introducing <foreign xml:lang="grc">διορισμός</foreign> 293<!-- XREF: book-1-propositions, page 293 (PDF 306) --></p>
+    <p><foreign xml:lang="grc">διάγραμμα</foreign> = proposition (Aristotle) 252<!-- XREF: book-1-propositions, page 252 (PDF 265) --></p>
+    <p><foreign xml:lang="grc">διαίρεσις</foreign>: <em>point of</em> division (Aristotle) 165<!-- XREF: book-1-notes, page 165 (PDF 178) -->, 170<!-- XREF: book-1-notes, page 170 (PDF 183) -->, 171<!-- XREF: book-1-notes, page 171 (PDF 184) -->: method of division (exhaustion) 285<!-- XREF: book-1-propositions, page 285 (PDF 298) -->: Euclid's <pubtitle>περὶ διαιρέσεων</pubtitle> 8<!-- XREF: ch2, page 8 (PDF 21) -->, 9<!-- XREF: ch2, page 9 (PDF 22) -->, 18<!-- XREF: ch2, page 18 (PDF 31) -->, 87<!-- XREF: ch7, page 87 (PDF 100) -->, 110<!-- XREF: ch8, page 110 (PDF 123) --></p>
+    <p><foreign xml:lang="grc">διαστάσεις</foreign>, almost = <em>dimensions</em> 157<!-- XREF: book-1-notes, page 157 (PDF 170) -->, 158<!-- XREF: book-1-notes, page 158 (PDF 171) --></p>
+    <p><foreign xml:lang="grc">διαστατόν</foreign> <em>extended</em>, <foreign xml:lang="grc">ἐφ' ἓν</foreign> <em>one way</em>, <foreign xml:lang="grc">ἐπὶ δύο</foreign> <em>two ways</em>, <foreign xml:lang="grc">ἐπὶ τρία</foreign> <em>three ways</em> (of lines, surfaces and solids respectively) 158<!-- XREF: book-1-notes, page 158 (PDF 171) -->, 170<!-- XREF: book-1-notes, page 170 (PDF 183) --></p>
+    <p><foreign xml:lang="grc">διάστημα</foreign>, distance 166<!-- XREF: book-1-notes, page 166 (PDF 179) -->, 167<!-- XREF: book-1-notes, page 167 (PDF 180) -->, 207<!-- XREF: book-1-notes, page 207 (PDF 220) -->: (of radius of circle) 199<!-- XREF: book-1-notes, page 199 (PDF 212) -->: (of an angle) = divergence 176<ndash/>7<!-- XREF: book-1-notes, pages 176-177 (PDF 189-190) --></p>
+    <p><foreign xml:lang="grc">διεξοδικός</foreign> (of a class of loci) 330<!-- XREF: book-1-propositions, page 330 (PDF 343) --></p>
+    <p><foreign xml:lang="grc">διήχθω</foreign>, <q>let it be drawn through</q> (= produced) 280<!-- XREF: book-1-propositions, page 280 (PDF 293) --></p>
+    <p><foreign xml:lang="grc">διορισμός</foreign> = (1) particular statement or definition, one of the formal divisions of a proposition 129<!-- XREF: ch9, page 129 (PDF 142) -->: (2) statement of condition of possibility 128<!-- XREF: ch9, page 128 (PDF 141) -->, 129<!-- XREF: ch9, page 129 (PDF 142) -->, 130<!-- XREF: ch9, page 130 (PDF 143) -->, 131<!-- XREF: ch9, page 131 (PDF 144) -->, 234<!-- XREF: book-1-notes, page 234 (PDF 247) -->, 243<!-- XREF: book-1-propositions, page 243 (PDF 256) -->, 293<!-- XREF: book-1-propositions, page 293 (PDF 306) --></p>
+    <p><foreign xml:lang="grc">εἰσαγωγὴ ἁρμονική</foreign>, <pubtitle>Introduction to Harmony</pubtitle>, by Cleonides 17<!-- XREF: ch2, page 17 (PDF 30) --></p>
+    <p><foreign xml:lang="grc">ἑκατέρᾳ ἑκατέρᾳ</foreign>, meaning <em>respectively</em> 248<!-- XREF: book-1-propositions, page 248 (PDF 261) -->, 350<!-- XREF: book-1-propositions, page 350 (PDF 363) --></p>
+    <p><foreign xml:lang="grc">ἐκβεβλήσθωσαν</foreign>, use of, 244<!-- XREF: book-1-propositions, page 244 (PDF 257) --></p>
+    <p><foreign xml:lang="grc">ἐκεῖνος</foreign> = Euclid 400<!-- XREF: book-2-propositions, page 400 (PDF 413) --></p>
+    <p><foreign xml:lang="grc">ἔκθεσις</foreign>, <em>setting-out</em>, one of formal divisions of proposition 129<!-- XREF: ch9, page 129 (PDF 142) -->: may be omitted sometimes 130<!-- XREF: ch9, page 130 (PDF 143) --></p>
+    <p><foreign xml:lang="grc">ἐκτός</foreign>, <foreign xml:lang="grc">κατὰ τὸ</foreign> (of an <em>exterior</em> angle in sense of re-entrant) 263<!-- XREF: book-1-propositions, page 263 (PDF 276) -->: <foreign xml:lang="grc">ἡ ἐκτὸς γωνία</foreign>, the <em>exterior</em> angle 280<!-- XREF: book-1-propositions, page 280 (PDF 293) --></p>
+    <p><foreign xml:lang="grc">ἑλικοειδής</foreign>, spiral-shaped 159<!-- XREF: book-1-notes, page 159 (PDF 172) --></p>
+    <p><foreign xml:lang="grc">ἔλλειψις</foreign>, <em>falling-short</em> (with reference to application of areas) 36<!-- XREF: ch4, page 36 (PDF 49) -->, 343<ndash/>5<!-- XREF: book-1-propositions, pages 343-345 (PDF 356-358) -->, 383<ndash/>4<!-- XREF: book-2-propositions, pages 383-384 (PDF 396-397) --></p>
+    <p><foreign xml:lang="grc">ἐλλιπὲς πρόβλημα</foreign>, a deficient (= indeterminate) problem 129<!-- XREF: ch9, page 129 (PDF 142) --></p>
+    <p><foreign xml:lang="grc">ἐναλλάξ</foreign>, alternately or (adjectivally) alternate 308<!-- XREF: book-1-propositions, page 308 (PDF 321) --></p>
+    <p><foreign xml:lang="grc">ἔννοια</foreign>, <em>notion</em>, use of, 221<!-- XREF: book-1-notes, page 221 (PDF 234) --></p>
+    <p><foreign xml:lang="grc">ἔνστασις</foreign>, <em>objection</em> 135<!-- XREF: ch9, page 135 (PDF 148) --></p>
+    <p><foreign xml:lang="grc">ἐντός</foreign>, <foreign xml:lang="grc">κατὰ τὸ</foreign> or <foreign xml:lang="grc">ἡ ἐντὸς</foreign> (<foreign xml:lang="grc">γωνία</foreign>) of an <em>interior</em> angle 263<!-- XREF: book-1-propositions, page 263 (PDF 276) -->, 280<!-- XREF: book-1-propositions, page 280 (PDF 293) -->: <foreign xml:lang="grc">ἡ ἐντὸς καὶ ἀπεναντίον γωνία</foreign>, the interior and opposite angle 280<!-- XREF: book-1-propositions, page 280 (PDF 293) --></p>
+    <p><foreign xml:lang="grc">ἐπεζεύχθωσαν</foreign> (<foreign xml:lang="grc">ἐπιζεύγνυμι</foreign>, join) 242<!-- XREF: book-1-propositions, page 242 (PDF 255) --></p>
+    <p><foreign xml:lang="grc">ἐπίπεδον</foreign>, <em>plane</em> in Euclid, used for <em>surface</em> also in Plato and Aristotle 169<!-- XREF: book-1-notes, page 169 (PDF 182) --></p>
+    <p><foreign xml:lang="grc">ἐπιπροσθεῖν, ἐπίπροσθεν εἶναι</foreign>, to stand in front of (hiding from view) 165<!-- XREF: book-1-notes, page 165 (PDF 178) -->, 166<!-- XREF: book-1-notes, page 166 (PDF 179) --></p>
+    <p><foreign xml:lang="grc">ἐπιφάνεια</foreign>, surface (Euclid) 169<!-- XREF: book-1-notes, page 169 (PDF 182) --></p>
+    <p><foreign xml:lang="grc">ἑτερόμηκες</foreign>, oblong 151<!-- XREF: ch9, page 151 (PDF 164) -->, 188<!-- XREF: book-1-notes, page 188 (PDF 201) --></p>
+    <p><foreign xml:lang="grc">εὐθύ, τό</foreign>, the straight 159<!-- XREF: book-1-notes, page 159 (PDF 172) -->: <foreign xml:lang="grc">εὐθεῖα</foreign> (<foreign xml:lang="grc">γραμμή</foreign>), straight line 165<ndash/>9<!-- XREF: book-1-notes, pages 165-169 (PDF 178-182) --></p>
+    <p><foreign xml:lang="grc">εὐθύγραμμος</foreign>, rectilineal 187<!-- XREF: book-1-notes, page 187 (PDF 200) -->: neuter as substantive 346<!-- XREF: book-1-propositions, page 346 (PDF 359) --></p>
+    <p><foreign xml:lang="grc">ἐφάπτεσθαι</foreign>, to <em>touch</em> 57<!-- XREF: ch5, page 57 (PDF 70) --></p>
+    <p><foreign xml:lang="grc">ἐφαρμόζειν</foreign>, to <em>coincide</em>, <foreign xml:lang="grc">ἐφαρμόζεσθαι</foreign>, to <em>be applied to</em> 168<!-- XREF: book-1-notes, page 168 (PDF 181) -->, 224<ndash/>5<!-- XREF: book-1-notes, pages 224-225 (PDF 237-238) -->, 249<!-- XREF: book-1-propositions, page 249 (PDF 262) --></p>
+    <p><foreign xml:lang="grc">ἐφεκτικός</foreign> (of a class of loci) 330<!-- XREF: book-1-propositions, page 330 (PDF 343) --></p>
+    <p><foreign xml:lang="grc">ἐφεξῆς</foreign>, <q>in order</q> 181<!-- XREF: book-1-notes, page 181 (PDF 194) -->: of <em>adjacent</em> angles 181<!-- XREF: book-1-notes, page 181 (PDF 194) -->, 278<!-- XREF: book-1-propositions, page 278 (PDF 291) --></p>
+    <p><foreign xml:lang="grc">θεώρημα</foreign>, theorem <em>q.v.</em><!-- XREF: english-index, Theorem --></p>
+    <p><foreign xml:lang="grc">θυρεός</foreign> (shield) = ellipse 165<!-- XREF: book-1-notes, page 165 (PDF 178) --></p>
+    <p><foreign xml:lang="grc">ἵππου πέδη</foreign> (horse-fetter), name for a certain curve 162<ndash/>3<!-- XREF: book-1-notes, pages 162-163 (PDF 175-176) -->, 176<!-- XREF: book-1-notes, page 176 (PDF 189) --></p>
+    <p><foreign xml:lang="grc">ἰσομέτρων σχημάτων, περί</foreign>, on isometric figures (Zenodorus) 26<!-- XREF: ch3, page 26 (PDF 39) -->, 27<!-- XREF: ch3, page 27 (PDF 40) -->, 333<!-- XREF: book-1-propositions, page 333 (PDF 346) --></p>
+    <p><foreign xml:lang="grc">κάθετος εὐθεῖα γραμμή</foreign>, perpendicular 181<ndash/>2<!-- XREF: book-1-notes, pages 181-182 (PDF 194-195) -->, 271<!-- XREF: book-1-propositions, page 271 (PDF 284) -->: <q>plane</q> and <q>solid</q> 272<!-- XREF: book-1-propositions, page 272 (PDF 285) --></p>
+    <p><foreign xml:lang="grc">καμπύλος</foreign>, curved (of lines) 159<!-- XREF: book-1-notes, page 159 (PDF 172) --></p>
+    <p><foreign xml:lang="grc">κατασκευή</foreign>, <em>construction</em>, or <em>machinery</em>, one of divisions of a proposition 129<!-- XREF: ch9, page 129 (PDF 142) -->: sometimes unnecessary 130<!-- XREF: ch9, page 130 (PDF 143) --></p>
+    <p><foreign xml:lang="grc">κατατομὴ κανόνος</foreign>, <pubtitle>Sectio canonis</pubtitle>, of Euclid 17<!-- XREF: ch2, page 17 (PDF 30) --></p>
+
+    <!-- page 412 (PDF 425) -->
+    <p><foreign xml:lang="grc">κείσθω</foreign>, <q>let it be made</q> 269<!-- XREF: book-1-propositions, page 269 (PDF 282) --></p>
+    <p><foreign xml:lang="grc">κεκαμμένη</foreign>, bent (of lines) 159<!-- XREF: book-1-notes, page 159 (PDF 172) -->, 176<!-- XREF: book-1-notes, page 176 (PDF 189) --></p>
+    <p><foreign xml:lang="grc">κέντρον</foreign>, centre 183<!-- XREF: book-1-notes, page 183 (PDF 196) -->, 184<!-- XREF: book-1-notes, page 184 (PDF 197) -->, 199<!-- XREF: book-1-notes, page 199 (PDF 212) -->: <foreign xml:lang="grc">ἡ ἐκ τοῦ κέντρου</foreign> = radius 199<!-- XREF: book-1-notes, page 199 (PDF 212) --></p>
+    <p><foreign xml:lang="grc">κερατοειδής</foreign> (<foreign xml:lang="grc">γωνία</foreign>), <em>horn-like</em> (angle) 177<!-- XREF: book-1-notes, page 177 (PDF 190) -->, 178<!-- XREF: book-1-notes, page 178 (PDF 191) -->, 182<!-- XREF: book-1-notes, page 182 (PDF 195) --></p>
+    <p><foreign xml:lang="grc">κλᾶν</foreign>, to <em>inflect</em> or <em>deflect</em>, <foreign xml:lang="grc">κεκλάσθαι, κεκλασμένη, κλάσις</foreign> 118<!-- XREF: ch9, page 118 (PDF 131) -->, 150<!-- XREF: ch9, page 150 (PDF 163) -->, 159<!-- XREF: book-1-notes, page 159 (PDF 172) -->, 176<!-- XREF: book-1-notes, page 176 (PDF 189) -->, 178<!-- XREF: book-1-notes, page 178 (PDF 191) --></p>
+    <p><foreign xml:lang="grc">κλίσις</foreign>, <em>inclination</em>, 176<!-- XREF: book-1-notes, page 176 (PDF 189) --></p>
+    <p><foreign xml:lang="grc">κοιλογώνιον</foreign>, <em>hollow-angled</em> figure (Zenodorus) 27<!-- XREF: ch3, page 27 (PDF 40) -->, 188<!-- XREF: book-1-notes, page 188 (PDF 201) --></p>
+    <p><foreign xml:lang="grc">κοιναὶ ἔννοιαι</foreign>, Common Notions (= axioms) 221<ndash/>2<!-- XREF: book-1-notes, pages 221-222 (PDF 234-235) -->: called also <foreign xml:lang="grc">τὰ κοινά, κοιναὶ δόξαι</foreign> (Aristotle) 120<!-- XREF: ch9, page 120 (PDF 133) -->, 221<!-- XREF: book-1-notes, page 221 (PDF 234) --></p>
+    <p><foreign xml:lang="grc">κοινὴ προσκείσθω, ἀφῃρήσθω</foreign> 276<!-- XREF: book-1-propositions, page 276 (PDF 289) --></p>
+    <p><foreign xml:lang="grc">κορυφή</foreign>, vertex: <foreign xml:lang="grc">κατὰ κορυφήν</foreign>, <em>vertical</em> (angles) 278<!-- XREF: book-1-propositions, page 278 (PDF 291) --></p>
+    <p><foreign xml:lang="grc">κρίκος</foreign>, ring (Heron) 163<!-- XREF: book-1-notes, page 163 (PDF 176) --></p>
+    <p><foreign xml:lang="grc">λῆμμα</foreign>, <em>lemma</em> (= something assumed, <foreign xml:lang="grc">λαμβανόμενον</foreign>) 133<ndash/>4<!-- XREF: ch9, pages 133-134 (PDF 146-147) --></p>
+    <p><foreign xml:lang="grc">λοιπός</foreign>: <foreign xml:lang="grc">λοιπὴ ἡ ΑΛ λοιπῇ τῇ ΒΗ ἴση ἐστίν</foreign> 245<!-- XREF: book-1-propositions, page 245 (PDF 258) --></p>
+    <p><foreign xml:lang="grc">μέρη</foreign>, parts (= direction) 190<!-- XREF: book-1-notes, page 190 (PDF 203) -->, 308<!-- XREF: book-1-propositions, page 308 (PDF 321) -->, 323<!-- XREF: book-1-propositions, page 323 (PDF 336) -->: (= side) 271<!-- XREF: book-1-propositions, page 271 (PDF 284) --></p>
+    <p><foreign xml:lang="grc">μῆκος</foreign>, length, 158<ndash/>9<!-- XREF: book-1-notes, pages 158-159 (PDF 171-172) --></p>
+    <p><foreign xml:lang="grc">μηνοειδής</foreign>, <em>lune-like</em> (of angle) 26<!-- XREF: ch3, page 26 (PDF 39) -->, 201<!-- XREF: book-1-notes, page 201 (PDF 214) -->: <foreign xml:lang="grc">τὸ μηνοειδὲς</foreign> (<foreign xml:lang="grc">σχῆμα</foreign>), lune 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">μικτός</foreign>, <q>mixed</q> (of lines or curves) 161<!-- XREF: book-1-notes, page 161 (PDF 174) -->, 162<!-- XREF: book-1-notes, page 162 (PDF 175) -->: (of surfaces) 170<!-- XREF: book-1-notes, page 170 (PDF 183) --></p>
+    <p><foreign xml:lang="grc">μονὰς προσλαβοῦσα θέσιν</foreign>, definition of a <em>point</em> 155<!-- XREF: book-1-notes, probably, page 155 (PDF 168), note on Definition 1 --></p>
+    <p><foreign xml:lang="grc">μονόστροφος ἕλιξ</foreign> <q>single-turn spiral</q> 122<ndash/>3<!-- XREF: ch9, pages 122-123 (PDF 135-136), footnote --> <em>n.</em>, 164<ndash/>5<!-- XREF: book-1-notes, pages 164-165 (PDF 177-178) -->: in Pappus = cylindrical helix 165<!-- XREF: book-1-notes, page 165 (PDF 178) --></p>
+    <p><foreign xml:lang="grc">νεύσεις</foreign>, <em>inclinations</em>, a class of problems 150<ndash/>1<!-- XREF: ch9, pages 150-151 (PDF 163-164) -->: <foreign xml:lang="grc">νεύειν</foreign>, to <em>verge</em> 118<!-- XREF: ch9, page 118 (PDF 131) -->, 150<!-- XREF: ch9, page 150 (PDF 163) --></p>
+    <p><foreign xml:lang="grc">ξυστροειδής</foreign>, <em>scraper-like</em> (of angle) 178<!-- XREF: book-1-notes, page 178 (PDF 191) --></p>
+    <p><foreign xml:lang="grc">ὁμοειδής</foreign>, <q>of the same form</q> 250<!-- XREF: book-1-propositions, page 250 (PDF 263) --></p>
+    <p><foreign xml:lang="grc">ὅμοιος</foreign>, <q>similar</q> (of numbers) 357<!-- XREF: book-1-propositions, page 357 (PDF 370) -->: (of angles) = equal (Thales, Aristotle) 252<!-- XREF: book-1-propositions, page 252 (PDF 265) --></p>
+    <p><foreign xml:lang="grc">ὁμοιομερής</foreign>, <em>uniform</em> (of lines or curves) 40<!-- XREF: ch4, page 40 (PDF 53) -->, 161<ndash/>2<!-- XREF: book-1-notes, pages 161-162 (PDF 174-175) --></p>
+    <p><foreign xml:lang="grc">ὀξεῖα</foreign> (<foreign xml:lang="grc">γωνία</foreign>), acute (angle) 181<!-- XREF: book-1-notes, page 181 (PDF 194) --></p>
+    <p><foreign xml:lang="grc">ὀξυγώνιος</foreign>, acute-angled 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">ὅπερ ἔδει δεῖξαι</foreign> (or <foreign xml:lang="grc">ποιῆσαι</foreign>) Q.E.D. (or F.) 57<!-- XREF: ch5, page 57 (PDF 70) --></p>
+    <p><foreign xml:lang="grc">ὀρθογώνιος</foreign>, right-angled: as used of quadrilaterals = <em>rectangular</em> 188<ndash/>9<!-- XREF: book-1-notes, pages 188-189 (PDF 201-202) --></p>
+    <p><foreign xml:lang="grc">ὅρος</foreign>, <foreign xml:lang="grc">ὁρισμός</foreign><fn xml:id="greek-index-corrected-1">The original prints <q>ὁρισμος</q>, an apparent typo for <q>ὁρισμός</q>.</fn>, definition 143<!-- XREF: ch9, page 143 (PDF 156) -->: original meaning of <foreign xml:lang="grc">ὅρος</foreign> 143<!-- XREF: ch9, page 143 (PDF 156) -->: = boundary, limit 182<!-- XREF: book-1-notes, page 182 (PDF 195) --></p>
+    <p><foreign xml:lang="grc">ὄψις</foreign>, visual ray 166<!-- XREF: book-1-notes, page 166 (PDF 179) --></p>
+    <p><foreign xml:lang="grc">πάντῃ μεταλαμβανόμεναι</foreign>, <q>taken together in any manner</q> 282<!-- XREF: book-1-propositions, page 282 (PDF 295) --></p>
+    <p><foreign xml:lang="grc">παραβολὴ τῶν χωρίων</foreign>, <em>application of areas</em> 36<!-- XREF: ch4, page 36 (PDF 49) -->, 343<ndash/>5<!-- XREF: book-1-propositions, pages 343-345 (PDF 356-358) -->: contrasted with <foreign xml:lang="grc">ὑπερβολή</foreign> (<em>exceeding</em>) and <foreign xml:lang="grc">ἔλλειψις</foreign> (<em>falling-short</em>) 343<!-- XREF: book-1-propositions, page 343 (PDF 356) -->: <foreign xml:lang="grc">παραβολὴ</foreign> contrasted with <foreign xml:lang="grc">σύστασις</foreign> (<em>construction</em>) 343<!-- XREF: book-1-propositions, page 343 (PDF 356) -->: application of terms to conics by Apollonius 344<ndash/>5<!-- XREF: book-1-propositions, pages 344-345 (PDF 357-358) --></p>
+    <p><foreign xml:lang="grc">παράδοξοι τόποι</foreign>, 6<!-- XREF: ch1, page 6 (PDF 19) -->, <q>the Treasury of Paradoxes</q> 329<!-- XREF: book-1-propositions, page 329 (PDF 342) --></p>
+    <p><foreign xml:lang="grc">παραλλάττω</foreign>, <q>fall beside</q> or <q>awry</q> 262<!-- XREF: book-1-propositions, page 262 (PDF 275) --></p>
+    <p><foreign xml:lang="grc">παραπλήρωμα</foreign>, <em>complement</em>, <em>q.v.</em><!-- XREF: english-index, Complement --></p>
+    <p><foreign xml:lang="grc">πέρας</foreign>, extremity 165<!-- XREF: book-1-notes, page 165 (PDF 178) -->, 182<!-- XREF: book-1-notes, page 182 (PDF 195) -->: <foreign xml:lang="grc">πέρας συγκλεῖον</foreign> (Posidonius' definition of <em>figure</em>) 183<!-- XREF: book-1-notes, page 183 (PDF 196) --></p>
+    <p><foreign xml:lang="grc">περιεχομένη</foreign> (of angle), <foreign xml:lang="grc">περιεχόμενον</foreign> (of rectangle), <em>contained</em> 370<!-- XREF: book-2-definitions, page 370 (PDF 383) -->: <foreign xml:lang="grc">τὸ δὶς περιεχόμενον</foreign>, <em>twice</em> the rectangle contained 380<!-- XREF: book-2-propositions, page 380 (PDF 393) -->: (of figure) contained or bounded 182<!-- XREF: book-1-notes, page 182 (PDF 195) -->, 183<!-- XREF: book-1-notes, page 183 (PDF 196) -->, 184<!-- XREF: book-1-notes, page 184 (PDF 197) -->, 186<!-- XREF: book-1-notes, page 186 (PDF 199) -->, 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">περιφέρεια</foreign>, circumference 184<!-- XREF: book-1-notes, page 184 (PDF 197) --></p>
+    <p><foreign xml:lang="grc">περιφερής</foreign>, circular 159<!-- XREF: book-1-notes, page 159 (PDF 172) --></p>
+    <p><foreign xml:lang="grc">περιφερόγραμμος</foreign>, contained by a circumference of a circle or by arcs of circles 182<!-- XREF: book-1-notes, page 182 (PDF 195) -->, 184<!-- XREF: book-1-notes, page 184 (PDF 197) --></p>
+    <p><foreign xml:lang="grc">πλάτος</foreign>, breadth 158<ndash/>9<!-- XREF: book-1-notes, pages 158-159 (PDF 171-172) --></p>
+    <p><foreign xml:lang="grc">πλεονάζον</foreign> (<foreign xml:lang="grc">πρόβλημα</foreign>), <q>(problem) in excess</q> 129<!-- XREF: ch9, page 129 (PDF 142) --></p>
+    <p><foreign xml:lang="grc">πόλος</foreign>, a mathematical instrument 370<!-- XREF: book-2-definitions, page 370 (PDF 383) --></p>
+    <p><foreign xml:lang="grc">πολύπλευρον</foreign>, many-sided figure 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">πορίσασθαι</foreign>, to <q>find</q> or <q>furnish</q> 135<!-- XREF: ch9, page 135 (PDF 148) --></p>
+    <p><foreign xml:lang="grc">πόρισμα</foreign>, porism <em>q.v.</em><!-- XREF: english-index, Porism --></p>
+    <p><foreign xml:lang="grc">πρόβλημα</foreign>, problem <em>q.v.</em><!-- XREF: english-index, Problem --></p>
+    <p><foreign xml:lang="grc">προηγούμενος</foreign>, <em>leading</em>: (of conversion) = complete 256<ndash/>7<!-- XREF: book-1-propositions, pages 256-257 (PDF 269-270) -->: <foreign xml:lang="grc">προηγούμενον</foreign> (<foreign xml:lang="grc">θεώρημα</foreign>) <em>leading</em> (theorem) contrasted with converse 257<!-- XREF: book-1-propositions, page 257 (PDF 270) --></p>
+    <p><foreign xml:lang="grc">πρός</foreign>, in geometry<fn xml:id="greek-index-corrected-2">The original prints <q>geumetry</q>, an apparent typo for <q>geometry</q>.</fn>, various meanings 277<!-- XREF: book-1-propositions, page 277 (PDF 290) --></p>
+    <p><foreign xml:lang="grc">πρότασις</foreign>, <em>enunciation</em> 129<ndash/>30<!-- XREF: ch9, pages 129-130 (PDF 142-143) --></p>
+    <p><foreign xml:lang="grc">προτείνω</foreign>, <q>propound</q> 128<!-- XREF: ch9, page 128 (PDF 141) --></p>
+    <p><foreign xml:lang="grc">πρῶτος</foreign>, prime, two senses of, 146<!-- XREF: ch9, page 146 (PDF 159) --></p>
+    <p><foreign xml:lang="grc">πτῶσις</foreign>, <em>case</em> 134<!-- XREF: ch9, page 134 (PDF 147) --></p>
+    <p><foreign xml:lang="grc">ῥητός</foreign>, rational 137<!-- XREF: ch9, page 137 (PDF 150) -->: <foreign xml:lang="grc">ῥητὴ διάμετρος τῆς πεμπάδος</foreign> (<q>rational diameter of 5</q>) 399<!-- XREF: book-2-propositions, page 399 (PDF 412) --></p>
+    <p><foreign xml:lang="grc">σημεῖον</foreign>, point 155<ndash/>6<!-- XREF: book-1-notes, pages 155-156 (PDF 168-169) --></p>
+    <p><foreign xml:lang="grc">στάθμη</foreign>, a mathematical instrument 371<!-- XREF: book-2-definitions, page 371 (PDF 384) --></p>
+    <p><foreign xml:lang="grc">στιγμή</foreign>, point 156<!-- XREF: book-1-notes, page 156 (PDF 169) --></p>
+    <p><foreign xml:lang="grc">στοιχεῖον</foreign>, <em>element</em> 114<ndash/>6<!-- XREF: ch9, pages 114-116 (PDF 127-129) --></p>
+    <p><foreign xml:lang="grc">στρογγύλον, τό</foreign>, round (circular), in Plato 159<!-- XREF: book-1-notes, page 159 (PDF 172) -->, 184<!-- XREF: book-1-notes, page 184 (PDF 197) -->: <foreign xml:lang="grc">στρογγυλότης</foreign>, roundness 182<!-- XREF: book-1-notes, page 182 (PDF 195) --></p>
+    <p><foreign xml:lang="grc">συμπέρασμα</foreign>, <em>conclusion</em> (of a proposition) 129<!-- XREF: ch9, page 129 (PDF 142) -->, 130<!-- XREF: ch9, page 130 (PDF 143) --></p>
+    <p><foreign xml:lang="grc">σύνθετος</foreign>, composite: (of lines or curves) 160<!-- XREF: book-1-notes, page 160 (PDF 173) -->: (of surfaces) 170<!-- XREF: book-1-notes, page 170 (PDF 183) --></p>
+    <p><foreign xml:lang="grc">σύνευσις</foreign>, convergence 282<!-- XREF: book-1-propositions, page 282 (PDF 295) --></p>
+    <p><foreign xml:lang="grc">συνίστασθαι</foreign>, <em>construct</em>: special connotation 259<!-- XREF: book-1-propositions, page 259 (PDF 272) -->, 289<!-- XREF: book-1-propositions, page 289 (PDF 302) -->: with <foreign xml:lang="grc">ἐντός</foreign> 289<!-- XREF: book-1-propositions, page 289 (PDF 302) -->: contrasted with <foreign xml:lang="grc">παραβάλλειν</foreign> (<em>apply</em>) 343<!-- XREF: book-1-propositions, page 343 (PDF 356) --></p>
+    <p><foreign xml:lang="grc">σχηματογραφεῖν, σχηματογραφία</foreign>, representing (numbers) by figures of like shape 359<!-- XREF: book-1-propositions, page 359 (PDF 372) --></p>
+    <p><foreign xml:lang="grc">σχηματοποιοῦσα</foreign> or <foreign xml:lang="grc">σχῆμα ποιοῦσα</foreign>, forming a figure (of a line or curve) 160<ndash/>1<!-- XREF: book-1-notes, pages 160-161 (PDF 173-174) --></p>
+    <p><foreign xml:lang="grc">τεταγμένον</foreign> (of a problem), <q>ordered</q> 128<!-- XREF: ch9, page 128 (PDF 141) --></p>
+    <p><foreign xml:lang="grc">τετραγωνισμός</foreign>, <em>squaring</em>, definitions of 149<ndash/>50<!-- XREF: ch9, pages 149-150 (PDF 162-163) -->, 410<!-- XREF: book-2-propositions, page 410 (PDF 423) --></p>
+    <p><foreign xml:lang="grc">τετράγωνον</foreign>, square: sometimes (but not in Euclid) any four-angled figure 188<!-- XREF: book-1-notes, page 188 (PDF 201) --></p>
+    <p><foreign xml:lang="grc">τετράπλευρον</foreign>, quadrilateral 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">τομή</foreign>, section, = <em>point of</em> section 170<!-- XREF: book-1-notes, page 170 (PDF 183) -->, 171<!-- XREF: book-1-notes, page 171 (PDF 184) -->, 278<!-- XREF: book-1-propositions, page 278 (PDF 291) --></p>
+    <p><foreign xml:lang="grc">τοπικὸν θεώρημα</foreign>, <em>locus-theorem</em> 329<!-- XREF: book-1-propositions, page 329 (PDF 342) --></p>
+    <p><foreign xml:lang="grc">τόπος</foreign>: <em>locus</em> 329<ndash/>31<!-- XREF: book-1-propositions, pages 329-331 (PDF 342-344) -->: room or space 23<!-- XREF: ch3, page 23 (PDF 36), footnote --> <em>n.</em>: place (where things may be found), thus <foreign xml:lang="grc">τόπος ἀναλυόμενος</foreign> 8<!-- XREF: ch2, page 8 (PDF 21) -->, 10<!-- XREF: ch2, page 10 (PDF 23) -->: <foreign xml:lang="grc">παράδοξος τόπος</foreign> 329<!-- XREF: book-1-propositions, page 329 (PDF 342) --></p>
+    <p><foreign xml:lang="grc">τόρνος</foreign>, instrument for drawing a circle 371<!-- XREF: book-2-definitions, page 371 (PDF 384) --></p>
+    <p><foreign xml:lang="grc">τρίπλευρον</foreign>, three-sided figure 187<!-- XREF: book-1-notes, page 187 (PDF 200) --></p>
+    <p><foreign xml:lang="grc">τυχὸν σημεῖον</foreign>, a point <em>at random</em> 252<!-- XREF: book-1-propositions, page 252 (PDF 265) --></p>
+    <p><foreign xml:lang="grc">ὑπερβολή</foreign>, <em>exceeding</em>, with reference to method of application of areas 36<!-- XREF: ch4, page 36 (PDF 49) -->, 343<ndash/>5<!-- XREF: book-1-propositions, pages 343-345 (PDF 356-358) -->, 386<ndash/>7<!-- XREF: book-2-propositions, pages 386-387 (PDF 399-400) --></p>
+    <p><foreign xml:lang="grc">ὑπό</foreign>, in expressions for an angle (<foreign xml:lang="grc">ἡ ὑπὸ ΒΑΓ γωνία</foreign>) 249<!-- XREF: book-1-propositions, page 249 (PDF 262) -->, and a rectangle 370<!-- XREF: book-2-definitions, page 370 (PDF 383) --></p>
+    <p><foreign xml:lang="grc">ὑπόκειται</foreign>, <q>is by hypothesis</q> 303<!-- XREF: book-1-propositions, page 303 (PDF 316) -->, 312<!-- XREF: book-1-propositions, page 312 (PDF 325) --></p>
+    <p><foreign xml:lang="grc">ὑποτείνειν</foreign>, <em>subtend</em>, with acc. or <foreign xml:lang="grc">ὑπὸ</foreign> and acc. 249<!-- XREF: book-1-propositions, page 249 (PDF 262) -->, 283<!-- XREF: book-1-propositions, page 283 (PDF 296) -->, 350<!-- XREF: book-1-propositions, page 350 (PDF 363) --></p>
+    <p><foreign xml:lang="grc">ὡρισμένη γραμμή</foreign>, <em>determinate</em> line (curve), <q>forming a figure</q> 160<!-- XREF: book-1-notes, page 160 (PDF 173) --></p>
 </appendix>

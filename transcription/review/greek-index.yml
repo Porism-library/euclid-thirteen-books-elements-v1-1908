@@ -1,0 +1,34 @@
+entry: greek-index
+decisions:
+  - pdf_page: 425
+    where: "right column, entry πρός"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"geumetry\": the second vowel is an open u, the same shape as the other u's on the line. The transcription had quietly written \"geometry\". The text now gives the printed word, and decision correction 1 proposes the fix. The shell was denied in this session, so ./scan zoom could not be run; this was read from the 150-dpi page image, which together with the worker's 400/600-dpi notes shows u."
+  - pdf_page: 425
+    where: "right column, entry πρός"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'geumetry'
+    corrected: 'geometry'
+    prints: '"geumetry"'
+    means: '"geometry"'
+    note: "a wrong letter (u for o) in a common word; only one correction works"
+  - pdf_page: 425
+    where: "left column, entry ὅρος"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'ὁρισμος'
+    corrected: 'ὁρισμός'
+    prints: '"ὁρισμος"'
+    means: '"ὁρισμός"'
+    note: "The worker's 600-dpi zoom showed no acute on the last syllable, and the file had an 'As printed' comment; ὁρισμός is the only correct form. That comment is replaced by CORRECTED 2. I could not zoom again this session (shell denied). If the second reviewer finds an accent on the page, drop this decision."
+summary: "The single finding was correct. The page prints \"geumetry\", which the transcription had silently mended. The printed word is restored and marked for correction (1). The missing accent in ὁρισμος, which the transcriber had already flagged as printed, is also marked for correction (2). I could not run ./scan zoom because the shell was denied, so I worked from the 150-dpi page image and the transcriber's zoom notes."
