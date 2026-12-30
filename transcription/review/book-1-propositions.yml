@@ -1,0 +1,101 @@
+entry: book-1-propositions
+decisions:
+  - pdf_page: 262
+    pdf_pages: [262, 275, 317, 322, 341]
+    where: "Heiberg, Paralipomena zu Euklid (PDF 262); Mathematisches zu Aristoteles (PDF 275, 322); Schmidt, Beiträge zur Kenntnis (PDF 317); Amaldi, dell' equivalenza (PDF 341)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["s", "z"]
+    note: "Zoomed to 300 dpi, the letter has the flat top and diagonal of this fount's italic z and differs from the round italic s (as in 'des' on PDF 317). It has the same shape as the z the entry already reads in 'zerlegungsgleich' (PDF 341) and 'zur' (PDF 332). Read z in all five places and removed the 'As printed' comments."
+  - pdf_page: 261
+    pdf_pages: [261, 272, 306, 316]
+    where: "textual notes '1—3.' (I. 4), '1—6.' (I. 7), '2—4.' (I. 22), '2—3.' (I. 26)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints the same long range dash as in 'p. 236, 12—15'. conventions.md: ranges in the small-type notes are <mdash/>."
+  - pdf_page: 276
+    where: "Philo's proof of I. 8, case II, 'the whole angle EGF'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "At 300 dpi the mark after EGF has a tail below the baseline, unlike the round full stop after 'FGD.' two lines above, so it is a comma. Written as printed."
+  - pdf_page: 258
+    pdf_pages: [258, 261, 269, 285, 291, 317, 342, 343]
+    where: "defined terms: cases (PDF 258), base (PDF 261), leading form (PDF 269), gnomon (PDF 285), adjacent/vertical (PDF 291), Seqt (PDF 317), plane loci/solid loci (PDF 342), linear, holding-in, moving along (PDF 343)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "Each sentence says what the word means, so under the skill's defined-terms rule it is <term>, not <em> or plain text. Changed only where the sentence defines the word ('are said to have cases which', 'Proclus explains it as meaning', 'The leading form ... is the complete or simple conversion', 'the gnomon was a staff', 'adjacent ... vertical ... is thus explained', 'By the Seqt ... is meant', 'plane loci were ... solid loci were', 'were linear because', the three kinds of loci). Other uses of these words stay <em>. The reviewer placed 'base' on PDF 255 and 'leading form' on PDF 270; they stand on PDF 261 and 269."
+  - pdf_page: 267
+    where: "Pappus' proof of I. 5, '(for these are the angles subtended by the equal sides AB, AC.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'equal sides <m>AB</m>, <m>AC</m>.'
+    corrected: 'equal sides <m>AB</m>, <m>AC</m>).'
+    prints: '"AC." with no closing parenthesis'
+    means: '"AC)."'
+    reason: 'The parenthesis opened before "for these" is never closed; the parenthetical clause ends the sentence.'
+    note: "The zoom (300 dpi) shows 'AC.' and no ')'. The bracket closes before the full stop."
+  - pdf_page: 287
+    where: "end of the note on I. 12, 'take D on the side of AB away from A'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'the side of <m>AB</m> away from <m>A</m>'
+    corrected: 'the side of <m>AB</m> away from <m>C</m>'
+    prints: '"away from $A$"'
+    means: '"away from $C$"'
+    reason: 'A lies on AB, so no side of AB is away from it; the given point off the line is C, and PDF 285 says "D be taken on the side of AB remote from C".'
+    note: "The zoom shows a clear italic A. Nothing later depends on the letter."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 325
+    where: "Prop. 29, textual note on line 23, last words"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'the sum of which is equal to two right angles.'
+    corrected: 'the sum of which is less than two right angles.'
+    prints: '"is equal to two right angles"'
+    means: '"is less than two right angles"'
+    reason: 'The note explains the phrase "from angles less than two right angles" (Post. 5); lines whose internal angles make two right angles do not meet.'
+    note: "The zoom shows 'is equal to two right angles.' clearly. Removed the 'As printed' comment that stood after the paragraph."
+  - pdf_page: 373
+    where: "Vogt citation, 'Bibliotheca Mathematica, VII3, 1906, pp. 6—23.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: '1906, pp. 6<mdash/>23.'
+    corrected: '1906, pp. 6<mdash/>23).'
+    prints: '"pp. 6—23." with no closing parenthesis'
+    means: '"pp. 6—23)."'
+    reason: 'The parenthesis opened before "Haben die alten Inder" is never closed, unlike the two parallel citations before it.'
+    note: "The zoom confirms that no ')' is printed. Removed the 'As printed' comment. Left as printed: PreTeXt allows no note there."
+  - pdf_page: 382
+    where: "last paragraph, De Morgan quotation 'would make the appeal to I. 7'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints exactly what the transcription has. The clause reads as it stands ('would make the appeal [be] to I. 7'), it is a quotation, and no single completing word is certain, so it is not a correctable slip. The comment in the file is kept."
+  - pdf_page: 371
+    where: "'deduced with equal ease'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'with equal ease', which is the right word here, not 'case'."
+summary: "Ten findings settled on the scan. Fixed: z misread as s in five German/Italian titles, four line ranges changed to mdash, a comma after EGF (PDF 276), and defined terms marked as <term>. Four slips of the print marked for correction: two unclosed parentheses, 'away from A' for C, and 'equal to' for 'less than'. The De Morgan wording and 'ease' were rejected. No questions remain."
