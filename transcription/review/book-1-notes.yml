@@ -66,13 +66,17 @@ decisions:
     where: "Common Notions 2, 3, discussion of axiom (a): 'quoted below (e)' and 'his axiom (e)'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed: the letter is clear and printed twice, so the slip, if it is one, stays with its comment."
     note: "The full-size photograph (zooms p236-e-quoted-below, p236-his-axiom-e) shows italic e in both places: a closed upper eye, like the e of 'equals' and 'are' in axiom (a) (zoom p236-c-label-and-italic-e) and the label (e) on PDF 237 (zoom p237-e-f-labels). It is not the open c of the labels (c) on the same page (zooms p236-c-label-and-italic-e, p236-c-examples), and not the f of (f) on PDF 237, which has an ascender and a descender. So what is printed is settled: (e), twice. Only the sense argues for (f): the axiom 'about equals added to unequals' is (f), while (e) is unequals added to equals. The photograph cannot show that, and because the same letter is printed twice the slip is not certain enough to correct. A person should decide whether both should read (f). The text keeps (e) and the existing 'As printed' comment at the first one."
   - pdf_page: 242
     where: "Hilbert's system, postulate (10), '(bc) = (b'c')' in the text"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed: Heath writes = where the postulate means congruence, an unusual use of the sign rather than a wrong letter. The reader's note stays and no longer points to a question."
     source: page
     printed: "(bc) = (b'c')"
     corrected: "(bc) \\equiv (b'c')"
@@ -86,7 +90,9 @@ decisions:
     where: "Hilbert's system, postulate (10), display (ac) = (a'c')"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed: Heath writes = where the postulate means congruence, an unusual use of the sign rather than a wrong letter. The reader's note stays and no longer points to a question."
     source: page
     printed: "(ac) = (a'c')."
     corrected: "(ac) \\equiv (a'c')."
