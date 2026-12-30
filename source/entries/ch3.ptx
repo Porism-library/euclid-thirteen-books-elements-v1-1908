@@ -1,8 +1,538 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: III. Greek commentators on the Elements other than Proclus -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Greek commentators on the Elements other than Proclus</title>
-    <p>
-        Not yet transcribed (printed pages 19-28).
-    </p>
+    <title>Greek commentators on the <pubtitle>Elements</pubtitle> other than Proclus</title>
+    <!-- page 19 (PDF 32) -->
+    <introduction>
+        <p>
+            That there was no lack of commentaries on the <pubtitle>Elements</pubtitle> before
+            the time of Proclus is evident from the terms in which Proclus refers
+            to them; and he leaves us in equally little doubt as to the value
+            which, in his opinion, the generality of them possessed. Thus he says
+            in one place (at the end of his second prologue)<fn>Proclus, p. 84, 8.</fn>:
+        </p>
+        <p>
+            <lq/>Before making a beginning with the investigation of details,
+            I warn those who may read me not to expect from me the things
+            which have been dinned into our ears <foreign xml:lang="la">ad nauseam</foreign> (<foreign xml:lang="grc">διατεθρύληται</foreign>) by
+            those who have preceded me, viz. lemmas, cases, and so forth. For
+            I am surfeited with these things and shall give little attention to them.
+            But I shall direct my remarks principally to the points which require
+            deeper study and contribute to the sum of philosophy, therein emulating
+            the Pythagoreans who even had this common phrase for what I mean
+            <lsq/>a figure and a platform, but not a platform and sixpence<fn>i.e. we reach a certain height, use the platform so attained as a base on which to build
+            another stage, then use that as a base and so on.</fn>.<rsq/><rq/>
+            <!-- As printed: "but not a platform and sixpence"; the phrase is "not a figure and sixpence". A reader has struck "platform" through in pencil (not transcribed). -->
+            <!-- The first letter of "another" in the footnote is hidden by a reader's pencil line in the margin; the same line touches "commentators", "He" and "important" below. -->
+        </p>
+        <p>
+            In another place<fn>Proclus, p. 200, 10.</fn> he says: <q>Let us now turn to the elucidation
+            of the things proved by the writer of the Elements, selecting the more
+            subtle of the comments made on them by the ancient writers, while
+            cutting down their interminable diffuseness, giving the things which
+            are more systematic and follow scientific methods, attaching more
+            importance to the working-out of the real subject-matter than to the
+            variety of cases and lemmas to which we see recent writers devoting
+            themselves for the most part.</q>
+        </p>
+        <p>
+            At the end of his commentary on Eucl. I. Proclus remarks<fn><em>ibid.</em> p. 432, 15.</fn> that
+            the commentaries then in vogue were full of all sorts of confusion, and
+            contained no account of <em>causes</em>, no dialectical discrimination, and no
+            philosophic thought.
+        </p>
+        <p>
+            These passages and two others in which Proclus refers to <lq/>the
+            commentators<fn><em>ibid.</em> p. 289, 11; p. 328, 16.</fn><rq/> suggest that these commentators were numerous.
+            He does not however give many names; and no doubt the only
+            important commentaries were those of Heron, Porphyry, and Pappus.
+        </p>
+    </introduction>
+
+    <!-- page 20 (PDF 33) -->
+    <!-- Original: I. Heron. (run-in head) -->
+    <section xml:id="ch3-heron">
+        <title>Heron</title>
+        <p>
+            Proclus alludes to Heron twice as Heron <foreign xml:lang="la">mechanicus</foreign><fn>Proclus, p. 305, 24; p. 346, 13.</fn>, in another
+            place<fn><em>ibid.</em> p. 41, 10.</fn> he associates him with Ctesibius, and in the three other
+            passages<fn><em>ibid.</em> p. 196, 16; p. 323, 7; p. 429, 13.</fn> where Heron is mentioned there is no reason to doubt
+            that the same person is meant, namely Heron of Alexandria. The
+            date of Heron is still a vexed question, though the possible limits
+            appear to have been practically narrowed down to the 150 years
+            between (say) 50 B.C. and 100 A.D. Martin<fn>Martin, <pubtitle>Recherches sur la vie et les ouvrages d'Héron d'Alexandrie</pubtitle>, Paris, 1854, p. 27.</fn> concluded that Heron
+            lived till the middle of the first century B.C., Hultsch<fn>Hultsch, <pubtitle>Metrologicorum scriptorum reliquiae</pubtitle>, 1864, I. 9.</fn> placed him at
+            the end of the second century B.C. Cantor in his first two editions
+            took a middle course and gave 100 B.C. as the date when he flourished<fn>Cantor, <pubtitle>Gesch. d. Math.</pubtitle> <m>\text{I}_2</m>, p. 347.</fn>.
+            But it is now certain that in his <pubtitle>Mechanics</pubtitle>, preserved in the Arabic
+            and recently published<fn><pubtitle>Heronis Alexandrini opera quae supersunt omnia</pubtitle> (Teubner, Leipzig), vol. II. edited by
+            L. Nix and W. Schmidt, 1900.</fn>, Heron quotes Posidonius the Stoic (of
+            Apamea, Cicero's teacher) by name as the author of a definition
+            of the centre of gravity. Now Posidonius lived till about the middle
+            of the first century B.C.; and, assuming that his writings dated from
+            not earlier than 90 or 80 B.C., we must put Heron at all events (say)
+            fifty years later than Hultsch placed him. Cantor now, while maintaining
+            that he belonged to the first century B.C., admits that he may
+            have flourished as late as the last third of it<fn>Cantor, <pubtitle>Gesch. d. Math.</pubtitle> <m>\text{I}_3</m>, p. 366.</fn>.
+            <!-- Footnote 7: the last letter of "by" is at the trimmed edge of the page. -->
+        </p>
+        <p>
+            But in the meantime an entirely different view was elaborated by
+            W. Schmidt, the editor of the first volume of the new edition of
+            Heron's complete works, who assigned him to the second half of the
+            first century A.D.<fn>See <pubtitle>Heronis Alexandrini opera</pubtitle>, vol. I., 1899, pp. ix<mdash/>xxv.</fn> The arguments for the <foreign xml:lang="la">terminus post quem</foreign> are
+            mainly these. (1) Vitruvius gives in the preface to Book VII. of his
+            <pubtitle>De Architectura</pubtitle> (brought out apparently 14 B.C.) a list of authorities
+            on <foreign xml:lang="la">machinationes</foreign> from whom he had made extracts. This list contains
+            twelve names and has every appearance of being scrupulously complete;
+            but, while it includes Archytas, Archimedes, Ctesibius, and
+            Philo of Byzantium (who come second, third, fourth, and sixth in
+            order respectively), Heron is not mentioned. Moreover the points
+            of difference between Vitruvius and Heron seem on the whole to be
+            more numerous and important than the resemblances. (2) Diels
+            concluded from the use of Latinisms by Heron that the first century A.D.
+            was the earliest possible date. (3) A definite date was derived by
+            Carra de Vaux from the identification of a small single-screw olive-press
+            described by Heron (<pubtitle>Mechanics</pubtitle>, III. 20) with one mentioned by
+            Pliny (<pubtitle>Nat. Hist.</pubtitle> XVIII. 317) as having been introduced within the
+            last twenty-two years: this gives A.D. 55 as the date before which the
+            <pubtitle>Mechanics</pubtitle> could not have been written. The <foreign xml:lang="la">terminus ante quem</foreign>,
+            100 A.D., was arrived at (1) from internal evidence suggesting that
+            <!-- page 21 (PDF 34) -->
+            Heron was earlier than Claudius Ptolemy (about 100<ndash/>178 A.D.), and
+            (2) from an apparent reference by Plutarch to a proposition about
+            incidence and reflexion taking place at equal angles, proved by
+            Heron in his <pubtitle>Catoptrica</pubtitle>, coupled with the facts that in that work
+            Heron mentions Menelaus of Alexandria (about 100 A.D.) and that
+            Plutarch died at a great age in 120 A.D.
+        </p>
+        <p>
+            Attempts have however been made in two recent tracts to overthrow
+            almost the whole of these arguments<fn>E. Hoppe, <pubtitle>Ein Beitrag zur Zeitbestimmung Herons von Alexandrien</pubtitle>, Hamburg, 1902;
+            Rudolf Meier, <pubtitle>De Heronis aetate</pubtitle>, Leipzig, 1905. See the references to the arguments in
+            Cantor, <pubtitle>Gesch. d. Math.</pubtitle> <m>\text{I}_3</m>, pp. 365, 367, 545<mdash/>7.</fn>. (1) It is asserted that the
+            olive-press of <pubtitle>Mechanics</pubtitle> III. 20 is <em>not</em> the same as that referred to by
+            Pliny. (2) It is pointed out that Heron is mentioned with Archimedes
+            and Ctesibius in a passage of Proclus which is supposed to be drawn
+            from Geminus<fn>Proclus, p. 41, 10.</fn>. But, as Geminus wrote about 70 B.C. and Posidonius
+            not earlier than 90 B.C., while Heron quotes Posidonius and is therefore
+            later, the intervals are all too short to make it probable that Heron
+            would be mentioned in Geminus' historical work; and I think that
+            the name of Heron may well have been inserted after that of Ctesibius
+            by Proclus himself. (3) The view that Vitruvius did not use Heron's
+            work is attacked, and the contrary sought to be proved, on the basis
+            apparently of three passages. (<em>a</em>) Vitruvius' water-organ is held to
+            be decidedly better than Heron's<fn>Vitruvius, X. 13; Heron, vol. I. p. 192 sqq. (<pubtitle>Pneumatics</pubtitle>, I. 42, 43).</fn>: therefore Vitruvius used Heron's
+            in order to improve upon it. (<em>b</em>) Vitruvius, in a passage describing
+            a certain use of the lever, takes a wrong point to be the fulcrum; and
+            it is held that he cannot have made the mistake himself, but must
+            necessarily have copied it from Heron<fn>Vitruvius, X. 3, 3; Heron, vol. II. pp. 114<mdash/>116 (<pubtitle>Mechanics</pubtitle>, II. 8).</fn>. In order, however, to find
+            the same error in Heron, Hoppe arbitrarily alters both the figure and
+            the text. (<em>c</em>) Vitruvius describes the working of a certain crane in
+            language less clear than that of Heron<fn>Vitruvius, X. 2, 10; Heron, vol. II. pp. 202<mdash/>4 (<pubtitle>Mechanics</pubtitle>, III. 2).</fn>; therefore he used Heron but
+            misunderstood him! All would appear to be grist which comes to
+            the mill of such critics: but I doubt whether such arguments will
+            convince those who hold to the second half of the first century as the
+            date that their view is mistaken.
+        </p>
+        <p>
+            That Heron wrote a systematic commentary on the <pubtitle>Elements</pubtitle>
+            might be inferred from Proclus, but it is rendered quite certain by
+            references to the commentary in Arabian writers, and particularly in
+            an-Nairīzī's commentary on the first ten Books of the <pubtitle>Elements</pubtitle>. The
+            <pubtitle>Fihrist</pubtitle> says, under Euclid, that <lq/>Heron wrote a commentary on this
+            book [the <pubtitle>Elements</pubtitle>], endeavouring to solve its difficulties<fn><pubtitle>Das Mathematiker-Verzeichniss im Fihrist</pubtitle> (tr. Suter), p. 16.</fn><rq/>; and
+            under Heron, <lq/>He wrote: the book of explanation of the obscurities
+            in Euclid<fn><em>ibid.</em> p. 22.</fn><ellipsis/>.<rq/> An-Nairīzī's commentary quotes Heron by name very
+            frequently, and often in such a way as to leave no doubt that the
+            author had Heron's work actually before him. Thus the extracts are
+            <!-- page 22 (PDF 35) -->
+            given in the first person introduced by <q>Heron says</q> (<q>Dixit Yrinus</q>
+            or <q>Heron</q>); and in other places we are told that Heron <q>says
+            nothing,</q> or <q>is not found to have said anything,</q> on such and such
+            a proposition. The commentary of an-Nairīzī is being published by
+            Besthorn and Heiberg from a Leiden MS. of the translation of the
+            <pubtitle>Elements</pubtitle> by al-Ḥajjāj with the commentary attached<fn><pubtitle>Codex Leidensis</pubtitle> 399, 1. <pubtitle>Euclidis Elementa ex interpretatione al-Hadschdschadschii
+            cum commentariis al-Narizii</pubtitle>. Two parts carrying the work to the end of Book I. were
+            issued in 1893 and 1897 respectively. Another part came out in 1905.</fn>. But this MS.
+            only contains six Books, and several pages in the first Book are
+            missing, which contain the comments of Simplicius on the first twenty-two
+            definitions of the first Book. Fortunately the commentary of
+            an-Nairīzī has been discovered in a more complete form, in a Latin
+            translation by Gherardus Cremonensis of the twelfth century, which
+            contains the missing comments by Simplicius and an-Nairīzī's comments
+            on the first ten Books. This valuable work has recently been
+            edited by Curtze<fn><pubtitle>Anaritii in decem libros priores elementorum Euclidis commentarii ex interpretatione
+            Gherardi Cremonensis<ellipsis/></pubtitle><em>edidit</em> Maximilianus Curtze (Teubner, Leipzig, 1899).</fn>.
+        </p>
+        <p>
+            Thus from the three sources, Proclus, and the two versions of
+            an-Nairīzī, which supplement one another, we are able to form a very
+            good idea of the character of Heron's commentary. In some cases
+            observations given by Proclus without the name of their author are
+            seen from an-Nairīzī to be Heron's; in a few cases notes attributed
+            by Proclus to Heron are found in an-Nairīzī without Heron's name;
+            and, curiously enough, one alternative proof (of I. 25) given as Heron's
+            by Proclus is introduced by the Arab with the remark that he has
+            not been able to discover who is the author.
+        </p>
+        <p>
+            Speaking generally, the comments of Heron do not seem to have
+            contained much that can be called important. We find
+        </p>
+        <p>
+            (1) A few general notes, e.g. that Heron would not admit more
+            than three axioms.
+        </p>
+        <p>
+            (2) Distinctions of a number of particular <em>cases</em> of Euclid's propositions
+            according as the figure is drawn in one way or in another.
+        </p>
+        <p>
+            Of this class are the different cases of I. 35, 36, III. 7, 8 (where the
+            chords to be compared are drawn on <em>different</em> sides of the diameter
+            instead of on the same side), III. 12 (which is not Euclid's, but Heron's
+            own, adding the case of external contact to that of internal contact in
+            III. 11), VI. 19 (where the triangle in which an additional line is drawn
+            is taken to be the <em>smaller</em> of the two), VII. 19 (where he gives the
+            particular case of <em>three</em> numbers in continued proportion, instead of
+            four proportionals).
+        </p>
+        <p>
+            (3) Alternative proofs. Of these there should be mentioned (<em>a</em>)
+            the proofs of II. 1<mdash/>10 <q>without a figure,</q> being simply the algebraic
+            forms of proof, easy but uninstructive, which are so popular nowadays,
+            the proof of III. 25 (placed after III. 30 and starting from the <em>arc</em>
+            instead of the chord), III. 10 (proved by III. 9), III. 13 (a proof
+            preceded by a lemma to the effect that a straight line cannot meet a
+            circle in more than two points). Another class of alternative proof is
+            <!-- page 23 (PDF 36) -->
+            (<em>b</em>) that which is intended to meet a particular <em>objection</em> (<foreign xml:lang="grc">ἔνστασις</foreign>)
+            which had been or might be raised to Euclid's construction. Thus
+            in certain cases he avoids <em>producing</em> a particular straight line, where
+            Euclid produces it, in order to meet the objection of any one who should
+            deny our right to assume that there is <em>any space available</em><fn>Cf. Proclus, 275, 7 <foreign xml:lang="grc">εἰ δὲ λέγοι τις τόπον μὴ εἰδέναι</foreign><ellipsis/>, 289, 18 <foreign xml:lang="grc">λέγει οὖν τις ὅτι οὐκ ἔστι
+            τόπος</foreign><ellipsis/>.</fn>. Of this
+            class are Heron's proofs of I. 11, I. 20, and his note on I. 16. Similarly
+            on I. 48 he supposes the right-angled triangle which is constructed to
+            be constructed on the <em>same</em> side of the common side as the given
+            triangle is. A third class (<em>c</em>) is that which avoids <foreign xml:lang="la">reductio ad
+            absurdum</foreign>. Thus, instead of indirect proofs, Heron gives direct
+            proofs of I. 19 (for which he requires, and gives, a preliminary
+            lemma), and of I. 25.
+        </p>
+        <p>
+            (4) Heron supplies certain <em>converses</em> of Euclid's propositions,
+            e.g. converses of II. 12, 13, VIII. 27.
+        </p>
+        <p>
+            (5) A few additions to, and extensions of, Euclid's propositions
+            are also found. Some are unimportant, e.g. the construction of isosceles
+            and scalene triangles in a note on I. 1, the construction of <em>two</em> tangents
+            in III. 17, the remark that VII. 3 about finding the greatest common
+            measure of three numbers can be applied to as many numbers as we
+            please (as Euclid tacitly assumes in VII. 31). The most important
+            extension is that of III. 20 to the case where the angle at the
+            circumference is greater than a right angle, and the direct deduction
+            from this extension of the result of III. 22. Interesting also are the
+            notes on I. 37 (on I. 24 in Proclus), where Heron proves that two
+            triangles with two sides of one equal to two sides of the other and
+            with the included angles supplementary are equal, and compares the
+            areas where the sum of the two included angles (one being supposed
+            greater than the other) is less or greater than two right angles, and
+            on I. 47, where there is a proof (depending on preliminary lemmas) of
+            the fact that, in the figure of the proposition, the straight lines <m>AL</m>,
+            <m>BK</m>, <m>CF</m> meet in a point. After IV. 16 there is a proof that, in a
+            regular polygon with an even number of sides, the bisector of one
+            angle also bisects its opposite, and an enunciation of the corresponding
+            proposition for a regular polygon with an odd number of sides.
+        </p>
+        <p>
+            Van Pesch<fn><pubtitle>De Procli fontibus</pubtitle>, Lugduni-Batavorum, 1900.</fn> gives reason for attributing to Heron certain other
+            notes found in Proclus, viz. that they are designed to meet the same
+            sort of points as Heron had in view in other notes undoubtedly written
+            by him. These are (<em>a</em>) alternative proofs of I. 5, I. 17, and I. 32,
+            which avoid the <em>producing</em> of certain straight lines, (<em>b</em>) an alternative
+            proof of I. 9 avoiding the construction of the equilateral triangle on
+            the side of <m>BC</m> opposite to <m>A</m>; (<em>c</em>) partial converses of I. 35<mdash/>38, starting
+            from the equality of the areas and the fact of the parallelograms or
+            triangles being in the same parallels, and proving that the bases are
+            the same or equal, may also be Heron's. Van Pesch further supposes
+            that it was in Heron's commentary that the proof by Menelaus of
+            I. 25 and the proof by Philo of I. 8 were given.
+            <!-- A speck under the i of "in view in other notes" (PDF 36) is not part of the letter. -->
+        </p>
+        <!-- page 24 (PDF 37) -->
+        <p>
+            The last reference to Heron made by an-Nairīzī occurs in the note
+            on VIII. 27, so that the commentary of the former must at least have
+            reached that point.
+        </p>
+    </section>
+
+    <!-- Original: II. Porphyry. (run-in head) -->
+    <section xml:id="ch3-porphyry">
+        <title>Porphyry</title>
+        <p>
+            The Porphyry here mentioned is of course the Neo-Platonist who
+            lived about 232<ndash/>304 A.D. Whether he really wrote a systematic
+            commentary on the <pubtitle>Elements</pubtitle> is uncertain. The passages in Proclus
+            which seem to make this probable are two in which he mentions him
+            (1) as having demonstrated the necessity of the words <q>not on the
+            same side</q> in the enunciation of I. 14<fn>Proclus, pp. 297, 1<mdash/>298, 10.</fn>, and (2) as having pointed out
+            the necessity of understanding correctly the enunciation of I. 26, since,
+            if the particular injunctions as to the sides of the triangles to be taken
+            as equal are not regarded, the student may easily fall into error<fn><em>ibid.</em> p. 352, 13, 14 and the pages preceding.</fn>.
+            These passages, showing that Porphyry carefully analysed Euclid's
+            <em>enunciations</em> in these cases, certainly suggest that his remarks were
+            part of a systematic commentary. Further, the list of mathematicians
+            in the <pubtitle>Fihrist</pubtitle> gives Porphyry as having written <q>a book on the
+            Elements.</q> It is true that Wenrich takes this book to have been a
+            work by Porphyry mentioned by Suidas and Proclus (<pubtitle>Theolog. Platon.</pubtitle>),
+            <pubtitle>περὶ ἀρχῶν</pubtitle> libri II.<fn><pubtitle>Fihrist</pubtitle> (tr. Suter), p. 9, 10 and p. 45 (note 5).</fn>
+        </p>
+        <p>
+            There is nothing of importance in the notes attributed to Potphyry
+            by Proclus.
+            <!-- As printed: "Potphyry" (read at 600 dpi: a crossed t), for "Porphyry". -->
+        </p>
+        <p>
+            (1) Three alternative proofs of I. 20, which avoid <em>producing</em> a side
+            of the triangle, are assigned to Heron and Porphyry without saying
+            which belonged to which. If the first of the three was Heron's, I
+            agree with van Pesch that it is more probable that the two others
+            were both Porphyry's than that the second was Heron's and only the
+            third Porphyry's. For they are similar in character, and the third
+            uses a result obtained in the second<fn>Van Pesch, <pubtitle>De Procli fontibus</pubtitle>, pp. 129, 130. Heiberg assigned them as above in his
+            <pubtitle>Euklid-Studien</pubtitle> (p. 160), but seems to have changed his view later. (See Besthorn-Heiberg,
+            <pubtitle>Codex Leidensis</pubtitle>, p. 93, note 2.)</fn>.
+        </p>
+        <p>
+            (2) Porphyry gave an alternative proof of I. 18 to meet a childish
+            objection which is supposed to require the part of <m>AC</m> equal to <m>AB</m> to
+            be cut off from <m>CA</m> and not from <m>AC</m>.
+        </p>
+        <p>
+            Proclus gives a precisely similar alternative proof of I. 6 to meet a
+            similar supposed objection; and it may well be that, though Proclus
+            mentions no name, this proof was also Porphyry's, as van Pesch
+            suggests<fn>Van Pesch, <em>op. cit.</em> pp. 130<mdash/>1.</fn>.
+        </p>
+        <p>
+            Two other references to Porphyry found in Proclus cannot have
+            anything to do with commentaries on the <pubtitle>Elements</pubtitle>. In the first a
+            work called the <pubtitle>Συμμικτά</pubtitle> is quoted, while in the second a philosophical
+            question is raised.
+            <!-- The h of "Porphyry" in this paragraph is filled in with ink and looks like a b (PDF 37); read as h. -->
+        </p>
+    </section>
+
+    <!-- Original: III. Pappus. (run-in head) -->
+    <section xml:id="ch3-pappus">
+        <title>Pappus</title>
+        <p>
+            The references to Pappus in Proclus are not numerous; but we
+            have other evidence that he wrote a commentary on the <pubtitle>Elements</pubtitle>.
+            Thus a scholiast on the definitions of the <pubtitle>Data</pubtitle> uses the phrase <lq/>as
+            <!-- page 25 (PDF 38) -->
+            Pappus says at the beginning of his (commentary) on the 10th (book)
+            of Euclid<fn>Euclid's <pubtitle>Data</pubtitle>, ed. Menge, p. 262.</fn>.<rq/> Again in the <pubtitle>Fihrist</pubtitle> we are told that Pappus wrote a
+            commentary to the tenth book of Euclid in two parts<fn><pubtitle>Fihrist</pubtitle> (tr. Suter), p. 22.</fn>. Fragments
+            of this still survive in a MS. described by Woepcke<fn><pubtitle>Mémoires présentés à l'académie des sciences</pubtitle>, 1856, XIV. pp. 658<mdash/>719.</fn>, Paris. No. 952. 2
+            (supplément arabe de la Bibliothèque impériale), which contains a
+            translation by Abū ʿUthmān (beginning of 10th century) of a Greek
+            commentary on Book X. It is in two books, and there can now be
+            no doubt that the author of the Greek commentary was Pappus<fn>Woepcke read the name of the author, in the title of the first book as <em>B.los</em> (the dot
+            representing a missing vowel). He quotes also from other MSS. (e.g. of the <pubtitle>Ta'rīkh al-Ḥukamā</pubtitle>
+            and of the <pubtitle>Fihrist</pubtitle>) where he reads the name of the commentator as <em>B.lis</em>, <em>B.n.s</em>
+            or <em>B.l.s</em>. Woepcke takes this author to be Valens, and thinks it possible that he may be
+            the same as the astrologer Vettius Valens. This Heiberg (<pubtitle>Euklid-Studien</pubtitle>, pp. 169, 170)
+            proves to be impossible, because, while one of the MSS. quoted by Woepcke says that
+            <q><em>B.n.s</em>, le <em>Roûmi</em></q> (late-Greek) was later than Claudius Ptolemy and the <pubtitle>Fihrist</pubtitle> says
+            <q><em>B.l.s</em>, le <em>Roûmi</em></q> wrote a commentary on Ptolemy's <pubtitle>Planisphaerium</pubtitle>, Vettius Valens
+            seems to have lived under Hadrian, and must therefore have been an <em>elder</em> contemporary of
+            Ptolemy. But Suter shows (<pubtitle>Fihrist</pubtitle>, p. 22 and p. 54, note 92) that <em>Banos</em> is only distinguished
+            from <em>Babos</em> by the position of a certain dot, and <em>Balos</em> may also easily have arisen
+            from an original <em>Babos</em> (there is no P in Arabic), so that Pappus must be the person meant.
+            This is further confirmed by the fact that the <pubtitle>Fihrist</pubtitle> gives this author and Valens as the
+            subjects of two separate paragraphs, attributing to the latter astrological works only.</fn>.
+            Again Eutocius, in his note on Archimedes, <pubtitle>On the Sphere and
+            Cylinder</pubtitle> I. 13, says that Pappus explained in his commentary on the
+            <pubtitle>Elements</pubtitle> how to inscribe in a circle a polygon similar to a polygon
+            inscribed in another circle; and this would presumably come in his
+            commentary on Book XII., just as the problem is solved in the second
+            scholium on Eucl. XII. 1. Thus Pappus' commentary on the <pubtitle>Elements</pubtitle>
+            must have been pretty complete, an additional confirmation of this
+            supposition being forthcoming in the reference of Marinus (a pupil
+            and follower of Proclus) in his preface to the <pubtitle>Data</pubtitle> to <lq/>the commentaries
+            of Pappus on the book<fn>Heiberg, <pubtitle>Euklid-Studien</pubtitle>, p. 173; Euclid's <pubtitle>Data</pubtitle>, ed. Menge, pp. 256, lii.</fn>.<rq/>
+        </p>
+        <p>
+            The actual references to Pappus in Proclus are as follows:
+        </p>
+        <p>
+            (1) On the Postulate (4) that all right angles are equal, Pappus is
+            quoted as saying that the converse, viz. that all angles equal to a
+            right angle are right, is not true<fn>Proclus, pp. 189, 190.</fn>, since the angle included between
+            the arcs of two semicircles which are equal, and have their diameters
+            at right angles and terminating at one point, is equal to a right angle,
+            but is not a right angle.
+        </p>
+        <p>
+            (2) On the axioms Pappus is quoted as saying that, in addition to
+            Euclid's axioms, others are on record as well (<foreign xml:lang="grc">συναναγράφεσθαι</foreign>) about
+            unequals added to equals and equals added to unequals<fn><em>ibid.</em> p. 197, 6<mdash/>10.</fn>; these, says
+            Proclus, follow from the Euclidean axioms, while others given by
+            Pappus are involved by the definitions, namely those which assert
+            that <q>all parts of the plane and of the straight line coincide with one
+            another,</q> that <q>a point divides a straight line, a line a surface, and a
+            surface a solid,</q> and that <lq/>the infinite is (obtained) in magnitudes
+            both by addition and diminution<fn><em>ibid.</em> p. 198, 3<mdash/>15.</fn>.<rq/>
+        </p>
+        <!-- page 26 (PDF 39) -->
+        <p>
+            (3) Pappus gave a pretty proof of I. 5. This proof has, I think,
+            been wrongly understood; on this point see my note on the
+            proposition<!-- XREF: book-1-propositions, I. 5, the note on Pappus' proof -->.
+        </p>
+        <p>
+            (4) On I. 47 Proclus says<fn>Proclus, p. 429, 9<mdash/>15.</fn>: <q>As the proof of the writer of the
+            Elements is manifest, I think that it is not necessary to add anything
+            further, but that what has been said is sufficient, since indeed those
+            who have added more, like Heron and Pappus, were obliged to make
+            use of what is proved in the sixth book, without attaining any
+            important result.</q> We shall see what Heron's addition consisted of;
+            what Pappus may have added we do not know, unless it was something
+            on the lines of his extension of I. 47 found in the <pubtitle>Synagoge</pubtitle>
+            (IV. p. 176, ed. Hultsch).
+        </p>
+        <p>
+            We may fairly conclude, with van Pesch<fn>Van Pesch, <pubtitle>De Procli fontibus</pubtitle>, p. 134 sqq.</fn>, that Pappus is drawn
+            upon in various other passages of Proclus where he quotes no
+            authority, but where the subject-matter reminds us of other notes
+            expressly assigned to Pappus or of what we otherwise know to have
+            been favourite questions with him. Thus:
+        </p>
+        <p>
+            1. We are reminded of the curvilineal angle which is equal to but
+            not a right angle by the note on I. 32 to the effect that the converse
+            (that a figure with its interior angles together equal to two right
+            angles is a triangle) is not true unless we confine ourselves to
+            rectilineal figures. This statement is supported by reference to a
+            figure formed by four semicircles whose diameters form a square, and
+            one of which is turned inwards while the others are turned outwards.
+            The figure forms two angles <q>equal to</q> right angles in the sense
+            described by Pappus on Post. 4, while the other curvilineal angles are
+            not considered to be angles at all, and are left out in summing the
+            internal angles. Similarly the allusions in the notes on I. 4, 23 to
+            curvilineal angles of which certain moon-shaped angles (<foreign xml:lang="grc">μηνοειδεῖς</foreign>)
+            are shown to be <q>equal to</q> rectilineal angles savour of Pappus.
+        </p>
+        <p>
+            2. On I. 9 Proclus says<fn>Proclus, p. 272, 10.</fn> that <q>Others, starting from the Archimedean
+            spirals, divided any given rectilineal angle in any given ratio.</q>
+            We cannot but compare this with Pappus IV. p. 286, where the spiral
+            is so used; hence this note, including remarks immediately preceding
+            about the conchoid and the quadratrix, which were used for the same
+            purpose, may very well be due to Pappus.
+        </p>
+        <p>
+            3. The subject of isoperimetric figures was a favourite one with
+            Pappus, who wrote a recension of Zenodorus' treatise on the subject<fn>Pappus, V. pp. 304<mdash/>350; for Zenodorus' own treatise see Hultsch's Appendix, pp. 1189
+            <mdash/>1211.</fn>.
+            Now on I. 35 Proclus speaks<fn>Proclus, pp. 396<mdash/>8.</fn> about the paradox of parallelograms
+            having equal area (between the same parallels) though the two sides
+            between the parallels may be of any length, adding that of parallelograms
+            with equal perimeter the rectangle is greatest if the base be
+            given, and the square greatest if the base be not given etc. He
+            returns to the subject on I. 37 about triangles<fn><em>ibid.</em> pp. 403<mdash/>4.</fn>. Compare<fn><em>ibid.</em> pp. 236<mdash/>7.</fn> also his
+            note on I. 4. These notes may have been taken from Pappus.
+        </p>
+        <!-- page 27 (PDF 40) -->
+        <p>
+            4. Again, on I. 21, Proclus remarks on the paradox that straight
+            lines may be drawn from the base to a point within a triangle which
+            are (1) together greater than the two sides, and (2) include a less
+            angle provided that the straight lines may be drawn from points in
+            the base other than its extremities. The subject of straight lines
+            satisfying condition (1) was treated at length, with reference to a
+            variety of cases, by Pappus<fn>Pappus III. pp. 104<mdash/>130.</fn>, after a collection of <q>paradoxes</q> by
+            Erycinus, of whom nothing more is known. Proclus gives Pappus'
+            first case, and adds a rather useless proof of the possibility of drawing
+            straight lines satisfying condition (2) <em>alone</em>, adding that <lq/>the proposition
+            stated has been proved by me without using the parallels of
+            the commentators<fn>Proclus, p. 328, 15.</fn>.<rq/> By <q>the commentators</q> Pappus is doubtless
+            meant.
+        </p>
+        <p>
+            5. Lastly, the <q><term>four-sided triangle</term>,</q> called by Zenodorus the
+            <q><term>hollow-angled</term>,</q><fn>Proclus, p. 165, 24; cf. pp. 328, 329.</fn> is mentioned in the notes on I. Def. 24<mdash/>29 and
+            I. 21. As Pappus wrote on Zenodorus' work in which the term
+            occurred<fn>See Pappus, ed. Hultsch, pp. 1154, 1206.</fn>, Pappus may be responsible for these notes.
+        </p>
+    </section>
+
+    <!-- Original: IV. Simplicius. (run-in head) -->
+    <section xml:id="ch3-simplicius">
+        <title>Simplicius</title>
+        <p>
+            According to the <pubtitle>Fihrist</pubtitle><fn><pubtitle>Fihrist</pubtitle> (tr. Suter), p. 21.</fn>, Simplicius the Greek wrote <q>a commentary
+            to the beginning of Euclid's book, which forms an introduction
+            to geometry.</q> And in fact this commentary on the definitions,
+            postulates and axioms (including the postulate known as the <term>Parallel-Axiom</term>)
+            is preserved in the Arabic commentary of an-Nairīzī<fn>An-Nairīzī, ed. Besthorn-Heiberg, pp. 9<mdash/>41, 119<mdash/>133, ed. Curtze, pp. 1<mdash/>37, 65<mdash/>73.
+            The <pubtitle>Codex Leidensis</pubtitle>, from which Besthorn and Heiberg are editing the work, has unfortunately
+            lost some leaves so that there is a gap from Def. 1 to Def. 35 (parallels). The
+            loss is, however, made good by Curtze's edition of the translation by Gherard of Cremona.</fn>. On
+            two subjects this commentary of Simplicius quotes a certain <q>Aganis,</q>
+            the first subject being the definition of an angle, and the second the
+            definition of parallels and the parallel-postulate. Simplicius gives
+            word for word, in a long passage placed by an-Nairīzī after I. 29, an
+            attempt by <q>Aganis</q> to prove the parallel-postulate. It starts from
+            a definition of parallels which agrees with Geminus' view of them as
+            given by Proclus<fn>Proclus, p. 177, 21.</fn>, and is closely connected with the definition given
+            by Posidonius<fn><em>ibid.</em> p. 176, 7.</fn>. Hence it has been assumed that <q>Aganis</q> is none
+            other than Geminus, and the historical importance of the commentary
+            of Simplicius has been judged accordingly. But it has been recently
+            shown by Tannery that the identification of <q>Aganis</q> with Geminus
+            is practically impossible<fn><pubtitle>Bibliotheca Mathematica</pubtitle>, <m>\text{II}_3</m>, 1900, pp. 9<mdash/>11.</fn>. In the translation of Besthorn-Heiberg
+            Aganis is called by Simplicius in one place <q>philosophus Aganis,</q> in
+            another <q>magister noster Aganis,</q> in Gherard's version he is <q>socius
+            Aganis</q> and <q>socius noster Aganis.</q> These expressions seem to
+            leave no doubt that Aganis was a contemporary and friend, if not
+            master, of Simplicius; and it is impossible to suppose that Simplicius
+            (fl. about 500 A.D.) could have used them of a man who lived four and
+            <!-- page 28 (PDF 41) -->
+            a half centuries before his time. A phrase in Simplicius' word-for-word
+            quotation from Aganis leads to the same conclusion. He speaks
+            of people who objected <q>even in ancient times</q> (iam antiquitus) to
+            the use by geometers of this postulate. This would not have been an
+            appropriate phrase had Geminus been the writer. I do not think
+            that this difficulty can be got over by Suter's suggestion<fn><pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XLIV., hist.-litt. Abth. p. 61.</fn> that the
+            passages in question may have been taken out of <em>Heron's</em> commentary,
+            and that an-Nairīzī may have forgotten to name the author; it seems
+            clear that Simplicius is the person who described <q>Aganis.</q> Hence
+            we are driven to suppose that Aganis was not Geminus, but some
+            unknown contemporary of Simplicius<fn>The above argument seems to me quite insuperable. The other arguments of Tannery
+            do not, however, carry conviction to my mind. I do not follow the reasoning based on
+            Aganis' definition of an angle. It appears to me a pure assumption that Geminus would have
+            seen that Posidonius' definition of parallels was not admissible. Nor does it seem to me to
+            count for much that Proclus, while telling us that Geminus held that the postulate ought to be
+            proved and warned the unwary against hastily concluding that two straight lines approaching
+            one another must necessarily meet (cf. a curve and its asymptote), gives no hint that
+            Geminus did try to prove the postulate. It may well be that Proclus omitted Geminus'
+            <q>proof</q> (if he wrote one) because he preferred Ptolemy's attempt which he gives
+            (pp. 365<mdash/>7).</fn>. Considerable interest will
+            however continue to attach to the comments of Simplicius so
+            fortunately preserved.
+        </p>
+    </section>
+
+    <!-- The closing paragraph is set off from section IV by extra space on the page (PDF 41). -->
+    <conclusion>
+        <p>
+            Proclus tells us that one Aegaeas (? Aenaeas) of Hierapolis wrote an
+            epitome of the <pubtitle>Elements</pubtitle><fn>Proclus, p. 361, 21.</fn>; but we know nothing more of him or of it.
+        </p>
+    </conclusion>
 </chapter>
