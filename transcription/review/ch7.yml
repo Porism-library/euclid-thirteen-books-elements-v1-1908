@@ -1,0 +1,15 @@
+entry: ch7
+decisions:
+  - pdf_page: 91
+    where: "footnote 6 (Curtze's Sonderabdruck)"
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Alterthumswissenschfat'
+    corrected: 'Alterthumswissenschaft'
+    prints: '"Alterthumswissenschfat"'
+    means: '"Alterthumswissenschaft"'
+    note: "The page image clearly prints 'Alterthums-wissenschfat' (split across the line), with the f and a swapped. The transcriber's notes flagged it. Only one correction works. The old 'As printed' comment has been taken out."
+summary: "The single reviewer found nothing. One slip of the original is passed on for correction: 'Alterthumswissenschfat' in fn. 6 on PDF 91. The other 'as printed' spellings are left as printed, with their comments, and get no decision: 'Ubersetzungen' (a capital printed without its umlaut, as old typesetting often did), Nazīf on PDF 90 and Mansūr on PDF 103 (Arabic names transliterated inconsistently)."
