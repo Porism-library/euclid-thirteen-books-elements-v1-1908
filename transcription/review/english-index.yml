@@ -1,0 +1,44 @@
+entry: english-index
+decisions:
+  - pdf_page: 430
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "an index page in two columns of headwords and page numbers; the page sets no formula on a line of its own (the check took OCR noise for displays)"
+  - pdf_page: 431
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "index page; no displayed formulas, only headwords and page numbers"
+  - pdf_page: 432
+    where: "right column, entry 'Muḥammad (b. ʿAbdalbāqī) al-Baġdādī'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "zoom shows the hooked end of the blue mark exactly where a raised ʿ would stand, so neither its presence nor its absence can be seen; the ʿ is kept (it does not change the sense) and a comment now records the hidden reading, as for al-Ḥajjāj on PDF 430"
+  - pdf_page: 433
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "index page; no displayed formulas"
+  - pdf_page: 435
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "index page; no displayed formulas"
+  - pdf_page: 436
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "index page; no displayed formulas"
+summary: "The five 'missing display' checks are rejected: these are index pages with no displayed mathematics. The one reviewer finding (an ʿayn hidden under a blue mark on PDF 432) is kept as read, and a comment now records it; no other changes."
