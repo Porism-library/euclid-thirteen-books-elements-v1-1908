@@ -286,7 +286,7 @@
         This fragment contains the enunciation of Eucl. II. 5<!-- XREF: book-2-propositions, Proposition 5 --> (with figure,
         apparently without letters, immediately following, and not, as usual in
         our MSS., at the end of the proof) and before it the part of a word
-        <foreign xml:lang="grc">περιεχομε</foreign> belonging to II. 4<!-- XREF: book-2-propositions, Proposition 4 --> (with room for <foreign xml:lang="grc">-νῳ ὀρθογωνίῳ· ὅπερ ἔδει
+        <foreign xml:lang="grc">περιεχομε</foreign> belonging to II. 4<!-- XREF: book-2-propositions, Proposition 4 --> (with room for <foreign xml:lang="grc"><ndash/>νῳ ὀρθογωνίῳ· ὅπερ ἔδει
         <!-- page 51 (PDF 64) -->
         δεῖξαι</foreign> and a stroke to mark the end), showing that the fragment <em>had
         not</em> the Porism which appears in all the Theonine MSS. and (in a later
@@ -418,7 +418,7 @@
     </p>
     <!-- The four cases (a), (β), (γ), (δ) are set as an indented block on the page. -->
     <p>
-        (<em>a</em>)<!-- As printed: "(a)", an italic Latin a (the same glyph as "(a)" on PDF 62), though the cases that follow are (β), (γ), (δ); probably (α) is meant. --> The common reading is due to an error which cannot be
+        (<em>a</em>) The common reading is due to an error which cannot be
         imputed to Theon (though it may have escaped him when putting
         together the archetype of his edition); such error may either have
         arisen accidentally in all alike, or (more frequently) may be
