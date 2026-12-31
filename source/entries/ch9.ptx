@@ -2,7 +2,2135 @@
 <!-- Original: IX. Chapter IX -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Chapter IX</title>
+    <!-- The chapter prints no title of its own: only "CHAPTER IX." and then its numbered sections. -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="ch9-section-1">
+    <title>On the nature of <em>elements</em></title>
+    <!-- page 114 (PDF 127) -->
     <p>
-        Not yet transcribed (printed pages 114-151).
+        It would not be easy to find a more lucid explanation of the terms
+        <em>element</em> and <em>elementary</em>, and of the distinction between them, than
+        is found in Proclus<fn>Proclus, <pubtitle>Comm. on Eucl.</pubtitle> I., ed. Friedlein, pp. 72 sqq.</fn>, who is doubtless, here as so often, quoting
+        from Geminus. There are, says Proclus, in the whole of geometry
+        certain leading theorems, bearing to those which follow the relation of
+        a principle, all-pervading, and furnishing proofs of many properties.
+        Such theorems are called by the name of <term>elements</term>; and their function
+        may be compared to that of the letters of the alphabet in relation to
+        language, letters being indeed called by the same name in Greek
+        (<foreign xml:lang="grc">στοιχεῖα</foreign>).
     </p>
+    <p>
+        The term <term>elementary</term>, on the other hand, has a wider application:
+        it is applicable to things <q>which extend to greater multiplicity, and,
+        though possessing simplicity and elegance, have no longer the same
+        dignity as the <em>elements</em>, because their investigation is not of general
+        use in the whole of the science, e.g. the proposition that in triangles
+        the perpendiculars from the angles to the transverse sides meet in a
+        point.</q>
+    </p>
+    <p>
+        <lq/>Again, the term <em>element</em> is used in two senses, as Menaechmus
+        says. For that which is the means of obtaining is an element of that
+        which is obtained, as the first proposition in Euclid is of the second,
+        and the fourth of the fifth. In this sense many things may even be
+        said to be elements of each other, for they are obtained from one
+        another<!-- The h of "another" has lost its ascender on the page (PDF 127) and looks like an n ("anotner"): a broken letter, read as h. -->. Thus from the fact that the exterior angles of rectilineal
+        figures are (together) equal to four right angles we deduce the number
+        of right angles equal to the internal angles (taken together)<fn><foreign xml:lang="grc">τὸ πλῆθος τῶν ἐντὸς ὀρθαῖς ἴσων</foreign>. If the text is right, we must apparently take it as <q>the
+        number of the angles equal to right angles that there are inside,</q> i.e. that are made up by
+        the internal angles.</fn>, and
+        <foreign xml:lang="la">vice versa</foreign>. Such an element is like a <em>lemma</em>. But the term <em>element</em> is
+        otherwise used of that into which, being more simple, the composite is
+        divided; and in this sense we can no longer say that everything is an
+        element of everything, but only that things which are more of the
+        nature of principles are elements of those which stand to them in the
+        relation of results, as postulates are elements of theorems. It is
+        <!-- page 115 (PDF 128) -->
+        according to this signification of the term <em>element</em> that the elements
+        found in Euclid were compiled, being partly those of plane geometry,
+        and partly those of stereometry. In like manner many writers have
+        drawn up elementary treatises in arithmetic and astronomy.<!-- No closing quotation mark is printed here or at the end of the next paragraph: the quotation runs on to "(elements)." -->
+    </p>
+    <p>
+        <lq/>Now it is difficult, in each science, both to select and arrange in
+        due order the elements from which all the rest proceeds, and into
+        which all the rest is resolved. And of those who have made the
+        attempt some were able to put together more and some less; some
+        used shorter proofs, some extended their investigation to an indefinite
+        length; some avoided the method of <foreign xml:lang="la">reductio ad absurdum</foreign>, some
+        avoided <em>proportion</em>; some contrived preliminary steps directed against
+        those who reject the principles; and, in a word, many different
+        methods have been invented by various writers of elements.
+    </p>
+    <p>
+        <lq/>It is essential that such a treatise should be rid of everything
+        superfluous (for this is an obstacle to the acquisition of knowledge);
+        it should select everything that embraces the subject and brings it to
+        a point (for this is of supreme service to science); it must have great
+        regard at once to clearness and conciseness (for their opposites trouble
+        our understanding); it must aim at the embracing of theorems in
+        general terms (for the piecemeal division of instruction into the more
+        partial makes knowledge difficult to grasp). In all these ways
+        Euclid's system of elements will be found to be superior to the rest;
+        for its utility avails towards the investigation of the primordial
+        figures<fn><foreign xml:lang="grc">τῶν ἀρχικῶν σχημάτων</foreign>, by which Proclus probably means the regular polyhedra
+        (Tannery, p. 143 <foreign xml:lang="la">n.</foreign>).</fn>, its clearness and organic perfection are secured by the
+        progression from the more simple to the more complex and by the
+        foundation of the investigation upon common notions, while generality
+        of demonstration is secured by the progression through the theorems
+        which are primary and of the nature of principles to the things sought.
+        As for the things which seem to be wanting, they are partly to be
+        discovered by the same methods, like the construction of the scalene
+        and isosceles (triangle), partly alien to the character of a selection of
+        elements as introducing hopeless and boundless complexity, like the
+        subject of <em>unordered irrationals</em> which Apollonius worked out at
+        length<fn>We have no more than the most obscure indications of the character of this work in an
+        Arabic MS. analysed by Woepcke, <pubtitle>Essai d'une restitution de travaux perdus d'Apollonius
+        sur les quantités irrationelles d'après des indications tirées d'un manuscrit arabe</pubtitle> in <pubtitle>Mémoires
+        présentés à l'académie des sciences</pubtitle>, XIV. 658<mdash/>720, Paris, 1856. Cf. Cantor, <pubtitle>Gesch. d. Math.</pubtitle>
+        <m>\text{I}_3</m>, pp. 348<mdash/>9: details are also given in my notes to Book X.</fn><!-- The subscript after Cantor's "I" is too worn to read (PDF 128); read as 3, as in Heath's other references to Cantor's third edition (see ch8). -->, and partly developed from things handed down (in the
+        elements) as causes, like the many species of angles and of lines.
+        These things then have been omitted in Euclid, though they have
+        received full discussion in other works; but the knowledge of them is
+        derived from the simple (elements).<rq/>
+    </p>
+    <p>
+        Proclus, speaking apparently on his own behalf, in another place
+        distinguishes two objects aimed at in Euclid's <pubtitle>Elements</pubtitle>. The first
+        has reference to the <em>matter</em> of the investigation, and here, like a good
+        Platonist, he takes the whole subject of geometry to be concerned
+        with the <q>cosmic figures,</q> the five regular solids, which in Book XIII.
+        <!-- page 116 (PDF 129) -->
+        are constructed, inscribed in a sphere and compared with one another.
+        The second object is relative to the learner; and, from this standpoint,
+        the elements may be described as <lq/>a means of perfecting the learner's
+        understanding with reference to the whole of geometry. For, starting
+        from these (elements), we shall be able to acquire knowledge of the
+        other parts of this science as well, while without them it is impossible
+        for us to get a grasp of so complex a subject, and knowledge of the
+        rest is unattainable. As it is, the theorems which are most of the
+        nature of principles, most simple, and most akin to the first hypotheses
+        are here collected, in their appropriate order; and the proofs of all
+        other propositions use these theorems as thoroughly well known, and
+        start from them. Thus Archimedes in the books on the sphere and
+        cylinder, Apollonius, and all other geometers, clearly use the theorems
+        proved in this very treatise as constituting admitted principles<fn>Proclus, pp. 70, 19<mdash/>71, 21.</fn>.<rq/>
+    </p>
+    <p>
+        Aristotle too speaks of <em>elements</em> of geometry in the same sense.
+        Thus: <lq/>in geometry it is well to be thoroughly versed in the
+        elements<fn><pubtitle>Topics</pubtitle> VIII. 14, 163 b 23.</fn><rq/>; <lq/>in general the first of the elements are, given the
+        definitions, e.g. of a straight line and of a circle, most easy to prove,
+        although of course there are not many data that can be used to
+        establish each of them because there are not many middle terms<fn><pubtitle>Topics</pubtitle> VIII. 3, 158 b 35.</fn><rq/>;
+        <lq/>among geometrical propositions we call those <sq>elements</sq> the proofs of
+        which are contained in the proofs of all or most of such propositions<fn><pubtitle>Metaph.</pubtitle> 998 a 25.</fn><rq/>;
+        <lq/>(as in the case of bodies), so in like manner we speak of the elements
+        of geometrical propositions and, generally, of demonstrations; for the
+        demonstrations which come first and are contained in a variety of
+        other demonstrations are called elements of those demonstrations...
+        the term element is applied by analogy to that which, being one and
+        small, is useful for many purposes<fn><pubtitle>Metaph.</pubtitle> 1014 a 35<mdash/>b 5.</fn>.<rq/>
+    </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="ch9-section-2">
+    <title><em>Elements</em> anterior to Euclid's</title>
+    <p>
+        The early part of the famous summary of Proclus was no doubt
+        drawn, at least indirectly, from the history of geometry by Eudemus;
+        this is generally inferred from the remark, made just after the mention
+        of Philippus of Mende, a disciple of Plato, that <q>those who have
+        written histories bring the development of this science up to this
+        point.</q> We have therefore the best authority for the list of writers of
+        <em>elements</em> given in the summary. Hippocrates of Chios (fl. in second
+        half of 5th c.) is the first; then Leon, who also discovered <em>diorismi</em>,
+        put together a more careful collection, the propositions proved in it
+        being more numerous as well as more serviceable<fn>Proclus, p. 66, 20 <foreign xml:lang="grc">ὥστε τὸν Λέοντα καὶ τὰ στοιχεῖα συνθεῖναι τῷ τε πλήθει καὶ τῇ χρείᾳ
+        τῶν δεικνυμένων ἐπιμελέστερον</foreign>.</fn>. Leon was a little
+        older than Eudoxus (about 390<ndash/>337 B.C.) and a little younger than
+        Plato (429<ndash/>348 B.C.), but did not belong to the latter's school. The
+        <!-- page 117 (PDF 130) -->
+        geometrical text-book of the Academy was written by Theudius of
+        Magnesia, who, with Amyclas of Heraclea, Menaechmus the pupil of
+        Eudoxus, Menaechmus' brother Dinostratus and Athenaeus of Cyzicus
+        consorted together in the Academy and carried on their investigations
+        in common. Theudius <lq/>put together the elements admirably, making
+        many partial (or limited) propositions more general<fn>Proclus, p. 67. 14 <foreign xml:lang="grc">καὶ γὰρ τὰ στοιχεῖα καλῶς συνέταξεν καὶ πολλὰ τῶν μερικῶν</foreign> [<foreign xml:lang="grc">ὁρικῶν</foreign> (?)
+        Friedlein] <foreign xml:lang="grc">καθολικώτερα ἐποίησεν</foreign>.</fn>.<rq/> Eudemus
+        mentions no text-book after that of Theudius, only adding that Hermotimus
+        of Colophon <lq/>discovered many of the elements<fn>Proclus, p. 67, 22 <foreign xml:lang="grc">τῶν στοιχείων πολλὰ ἀνεῦρε</foreign>.</fn>.<rq/> Theudius
+        then must be taken to be the immediate precursor of Euclid, and no
+        doubt Euclid made full use of Theudius as well as of the discoveries of
+        Hermotimus and all other available material. Naturally it is not in
+        Euclid's <pubtitle>Elements</pubtitle> that we can find much light upon the state of the
+        subject when he took it up; but we have another source of information
+        in Aristotle. Fortunately for the historian of mathematics,
+        Aristotle was fond of mathematical illustrations; he refers to a considerable
+        number of geometrical propositions, definitions etc., in a
+        way which shows that his pupils must have had at hand some text-book
+        where they could find the things he mentions; and this text-book
+        must have been that of Theudius. Heiberg has made a most valuable
+        collection of mathematical extracts from Aristotle<fn><articletitle>Mathematisches zu Aristoteles</articletitle> in <pubtitle>Abhandlungen zur Gesch. d. math. Wissenschaften</pubtitle>,
+        XVIII. Heft (1904), pp. 1<mdash/>49.</fn>, from which much
+        is to be gathered as to the changes which Euclid made in the methods
+        of his predecessors; and these passages, as well as others not included
+        in Heiberg's selection, will often be referred to in the sequel.
+    </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ch9-section-3">
+    <title>First principles: definitions, postulates, and axioms</title>
+    <p>
+        On no part of the subject does Aristotle give more valuable
+        information than on that of the first principles as, doubtless, generally
+        accepted at the time when he wrote. One long passage in the
+        <pubtitle>Posterior Analytics</pubtitle> is particularly full and lucid, and is worth quoting
+        <foreign xml:lang="la">in extenso</foreign>. After laying it down that every demonstrative science
+        starts from necessary principles<fn><pubtitle>Anal. post.</pubtitle> I. 6, 74 b 5.</fn>, he proceeds<fn><foreign xml:lang="la">ibid.</foreign> I. 10, 76 a 31<mdash/>77 a 4.</fn>:
+    </p>
+    <p xml:id="ch9-p-first-principles-passage">
+        <lq/>By first principles in each genus I mean those the truth of which
+        it is not possible to prove. What is <em>denoted</em> by the first (terms) and
+        those derived from them is assumed; but, as regards their <em>existence</em>,
+        this must be assumed for the principles but proved for the rest. Thus
+        what a unit is, what the straight (line) is, or what a triangle is (must
+        be assumed); and the existence of the unit and of magnitude must
+        also be assumed, but the rest must be proved. Now of the premisses
+        used in demonstrative sciences some are peculiar to each science and
+        others common (to all), the latter being common by analogy, for of
+        course they are actually useful in so far as they are applied to the subject-matter
+        included under the particular science. Instances of first
+        <!-- page 118 (PDF 131) -->
+        principles peculiar to a science are the assumptions that a line is of
+        such and such a character, and similarly for the straight (line); whereas
+        it is a common principle, for instance, that, if equals be subtracted
+        from equals, the remainders are equal. But it is enough that each of
+        the common principles is true so far as regards the particular genus
+        (subject-matter); for (in geometry) the effect will be the same even if
+        the common principle be assumed to be true, not of everything, but
+        only of magnitudes, and, in arithmetic, of numbers.<!-- No closing quotation mark is printed here or at the end of the next paragraph: the quotation runs on to "definitions are neither". -->
+    </p>
+    <p>
+        <lq/>Now the things peculiar to the science, the existence of which
+        must be assumed, are the things with reference to which the science
+        investigates the essential attributes, e.g. arithmetic with reference to
+        units, and geometry with reference to points and lines. With these
+        things it is assumed that they exist and that they are of such and
+        such a nature. But, with regard to their essential properties, what is
+        assumed is only the meaning of each term employed: thus arithmetic
+        assumes the answer to the question what is (meant by) <sq>odd</sq> or
+        <sq>even,</sq> <sq>a square</sq> or <sq>a cube,</sq> and geometry to the question
+        what is (meant by) <sq>the irrational</sq> or <sq>deflection</sq> or (the so-called)
+        <sq>verging</sq> (to a point); but that there are such things is proved by
+        means of the common principles and of what has already been
+        demonstrated. Similarly with astronomy. For every demonstrative
+        science has to do with three things, (1) the things which are assumed
+        to exist, namely the genus (subject-matter) in each case, the essential
+        properties of which the science investigates, (2) the common axioms
+        so-called, which are the primary source of demonstration, and (3) the
+        properties with regard to which all that is assumed is the meaning of
+        the respective terms used. There is, however, no reason why some
+        sciences should not omit to speak of one or other of these things.
+        Thus there need not be any supposition as to the existence of the
+        genus, if it is manifest that it exists (for it is not equally clear that
+        number exists and that cold and hot exist); and, with regard to the
+        properties, there need be no assumption as to the meaning of terms if
+        it is clear: just as in the common (axioms) there is no assumption as
+        to what is the meaning of subtracting equals from equals, because it is
+        well known. But none the less is it true that there are three things
+        naturally distinct, the subject-matter of the proof, the things proved,
+        and the (axioms) from which (the proof starts).
+    </p>
+    <p xml:id="ch9-p-postulate-hypothesis">
+        <lq/>Now that which is <foreign xml:lang="la">per se</foreign> necessarily true, and must necessarily be
+        thought so, is not a hypothesis nor yet a postulate. For demonstration
+        has not to do with reasoning from outside but with the
+        reason dwelling in the soul, just as is the case with the syllogism.
+        It is always possible to raise objection to reasoning from outside,
+        but to contradict the reason within us is not always possible. Now
+        anything that the teacher assumes, though it is matter of proof,
+        without proving it himself, is a hypothesis if the thing assumed is
+        believed by the learner, and it is moreover a hypothesis, not absolutely,
+        but relatively to the particular pupil; but, if the same thing
+        is assumed when the learner either has no opinion on the subject
+        or is of a contrary opinion, it is a postulate. This is the difference
+        <!-- page 119 (PDF 132) -->
+        between a hypothesis and a postulate; for a postulate is that which
+        is rather contrary than otherwise to the opinion of the learner, or
+        whatever is assumed and used without being proved, although matter
+        for demonstration. Now definitions are not hypotheses, for they do
+        not assert the existence or non-existence of anything, while hypotheses
+        are among propositions. Definitions only require to be understood:
+        a definition is therefore not a hypothesis, unless indeed it be asserted
+        that any audible speech is a hypothesis. A hypothesis is that from
+        the truth of which, if assumed, a conclusion can be established. Nor
+        are the geometer's hypotheses false, as some have said: I mean those
+        who say that <sq>you should not make use of what is false, and yet the
+        geometer falsely calls the line which he has drawn a foot long when
+        it is not, or straight when it is not straight.</sq> The geometer bases no
+        conclusion on the particular line which he has drawn being that which
+        he has described, but (he refers to) what is <em>illustrated</em> by the figures.
+        Further, the postulate and every hypothesis are either universal or
+        particular statements; definitions are neither<rq/> (because the subject
+        is of equal extent with what is predicated of it).
+    </p>
+    <p>
+        Every demonstrative science, says Aristotle, must start from indemonstrable
+        principles: otherwise, the steps of demonstration would
+        be endless. Of these indemonstrable principles some are (<em>a</em>) common
+        to all sciences, others are (<em>b</em>) particular, or peculiar to the particular
+        science; (<em>a</em>) the common principles are the <term>axioms</term>, most commonly
+        illustrated by the axiom that, if equals be subtracted from equals, the
+        remainders are equal. Coming now to (<em>b</em>) the principles peculiar to
+        the particular science which must be assumed, we have first the <em>genus</em>
+        or subject-matter, the <em>existence</em> of which must be assumed, viz. magnitude
+        in the case of geometry, the unit in the case of arithmetic. Under
+        this we must assume <em>definitions</em> of manifestations or attributes of the
+        genus, e.g. straight lines, triangles, deflection etc. The definition in
+        itself says nothing as to the existence of the thing defined: it only
+        requires to be understood. But in geometry, in addition to the <em>genus</em>
+        and the <em>definitions</em>, we have to assume the <em>existence</em> of a few <em>primary</em>
+        things which are defined, viz. points and lines only: the existence
+        of everything else, e.g. the various figures made up of these, as
+        triangles, squares, tangents, and their properties, e.g. incommensurability
+        etc., has to be proved (as it is proved by construction and
+        demonstration). In arithmetic we assume the <em>existence</em> of the <em>unit</em>:
+        but, as regards the rest, only the <em>definitions</em>, e.g. those of odd, even,
+        square, cube, are assumed, and <em>existence</em> has to be <em>proved</em>. We have then
+        clearly distinguished, among the indemonstrable principles, <em>axioms</em>
+        and <em>definitions</em>. A <em>postulate</em> is also distinguished from a <em>hypothesis</em>,
+        the latter being made with the assent of the learner, the former
+        without such assent or even in opposition to his opinion (though,
+        strangely enough, immediately after saying this, Aristotle gives a
+        wider meaning to <q>postulate</q> which would cover <q>hypothesis</q> as well,
+        namely whatever is assumed, though it is matter for proof, and used
+        without being proved). Heiberg remarks that there is no trace in
+        Aristotle of Euclid's Postulates, and that <q>postulate</q> in Aristotle has
+        <!-- page 120 (PDF 133) -->
+        a different meaning. He seems to base this on the alternative
+        description of postulate, indistinguishable from a hypothesis; but,
+        if we take the other description in which it is distinguished from a
+        hypothesis as being an assumption of something which is a proper
+        subject of demonstration without the assent or against the opinion of
+        the learner, it seems to fit Euclid's Postulates fairly well, not only the
+        first three (postulating three constructions), but eminently also the other
+        two, that all right angles are equal, and that two straight lines meeting
+        a third and making the internal angles on the same side of it less than
+        two right angles will meet on that side. Aristotle's description also
+        seems to me to suit the <q>postulates</q> with which Archimedes begins
+        his book <pubtitle>On the equilibrium of planes</pubtitle>, namely that equal weights balance
+        at equal distances, and that equal weights at unequal distances do not
+        balance but that the weight at the longer distance will prevail.
+    </p>
+    <p>
+        Aristotle's distinction also between <em>hypothesis</em> and <em>definition</em>, and
+        between <em>hypothesis</em> and <em>axiom</em>, is clear from the following passage:
+        <lq/>Among immediate syllogistic principles, I call that a <term>thesis</term> which
+        it is neither possible to prove nor essential for any one to hold who
+        is to learn anything; but that which it is necessary for any one to
+        hold who is to learn anything whatever is an <term>axiom</term>: for there are
+        some principles of this kind, and that is the most usual name by
+        which we speak of them. But, of <em>theses</em>, one kind is that which
+        assumes one or other side of a predication, as, for instance, that
+        something exists or does not exist, and this is a <term>hypothesis</term>; the other,
+        which makes no such assumption, is a <term>definition</term>. For a definition is
+        a thesis: thus the arithmetician posits (<foreign xml:lang="grc">τίθεται</foreign>) that a unit is that
+        which is indivisible in respect of quantity; but this is not a hypothesis,
+        since what is meant by a unit and the fact that a unit exists
+        are different things<fn><pubtitle>Anal. post.</pubtitle> I. 2, 72 a 14<mdash/>24.</fn>.<rq/>
+    </p>
+    <p>
+        Aristotle uses as an alternative term for axioms <q>common (things),</q>
+        <foreign xml:lang="grc">τὰ κοινά</foreign>, or <q>common opinions</q> (<foreign xml:lang="grc">κοιναὶ δόξαι</foreign>), as in the following
+        passages. <lq/>That, when equals are taken from equals, the remainders
+        are equal is (a) common (principle) in the case of all quantities, but
+        mathematics takes a separate department (<foreign xml:lang="grc">ἀπολαβοῦσα</foreign>) and directs its
+        investigation to some portion of its proper subject-matter, as e.g. lines
+        or angles, numbers, or any of the other quantities<fn><pubtitle>Anal. post.</pubtitle> I. 11, 77 a 30.</fn>.<rq/> <lq/>The common
+        (principles), e.g. that one of two contradictories must be true, that
+        equals taken from equals etc., and the like<fn><pubtitle>Metaph.</pubtitle> 1061 b 19<mdash/>24.</fn>....<rq/> <lq/>With regard to the
+        principles of demonstration, it is questionable whether they belong to
+        one science or to several. By principles of demonstration I mean the
+        <em>common opinions</em> from which all demonstration proceeds, e.g. that one
+        of two contradictories must be true, and that it is impossible for the
+        same thing to be and not be<fn><pubtitle>Metaph.</pubtitle> 996 b 26<mdash/>30.</fn>.<rq/> Similarly <lq/>every demonstrative
+        (science) investigates, with regard to some subject-matter, the essential
+        attributes, starting from the <em>common opinions</em><fn><pubtitle>Metaph.</pubtitle> 997 a 20<mdash/>22.</fn>.<rq/> We have then here,
+        as Heiberg says, a sufficient explanation of Euclid's term for axioms,
+        <!-- page 121 (PDF 134) -->
+        viz. <term>common notions</term> (<foreign xml:lang="grc">κοιναὶ ἔννοιαι</foreign>), and there is no reason to suppose
+        it to be a substitution for the original term due to the Stoics: cf.
+        Proclus' remark that, according to Aristotle and the geometers, axiom
+        and common notion are the same thing<fn>Proclus, p. 194, 8.</fn>.
+    </p>
+    <p>
+        Aristotle discusses the <em>indemonstrable</em> character of the axioms
+        in the <pubtitle>Metaphysics</pubtitle>. Since <lq/>all the demonstrative sciences use the
+        axioms<fn><pubtitle>Metaph.</pubtitle> 997 a 10.</fn>,<rq/> the question arises, to what science does their discussion
+        belong<fn><foreign xml:lang="la">ibid.</foreign> 996 b 26.</fn>? The answer is that, like that of Being (<foreign xml:lang="grc">οὐσία</foreign>), it is the
+        province of the (first) philosopher<fn><foreign xml:lang="la">ibid.</foreign> 1005 a 21<mdash/>b 11.</fn>. It is impossible that there should
+        be demonstration of everything, as there would be an infinite series of
+        demonstrations: if the axioms were the subject of a demonstrative
+        science, there would have to be here too, as in other demonstrative
+        sciences, a <em>subject-genus</em>, its <em>attributes</em> and corresponding <em>axioms</em><fn><foreign xml:lang="la">ibid.</foreign> 997 a 5<mdash/>8.</fn>; thus
+        there would be axioms behind axioms, and so on continually. The
+        axiom is the most firmly established of all principles<fn><foreign xml:lang="la">ibid.</foreign> 1005 b 11<mdash/>17.</fn>. It is ignorance
+        alone that could lead any one to try to prove the axioms<fn><foreign xml:lang="la">ibid.</foreign> 1006 a 5.</fn>; the supposed
+        proof would be a <foreign xml:lang="la">petitio principii</foreign><fn><foreign xml:lang="la">ibid.</foreign> 1006 a 17.</fn>. If it is admitted that not everything
+        can be proved, no one can point to any principle more truly
+        indemonstrable<fn><foreign xml:lang="la">ibid.</foreign> 1006 a 10.</fn>. If any one thought he could prove them, he could
+        at once be refuted; if he did not attempt to say anything, it would
+        be ridiculous to argue with him: he would be no better than a
+        vegetable<fn><foreign xml:lang="la">ibid.</foreign> 1006 a 11<mdash/>15.</fn>. The first condition of the possibility of any argument
+        whatever is that words should signify something both to the speaker
+        and to the hearer: without this there can be no reasoning with any one.
+        And, if any one admits that words can mean anything to both hearer
+        and speaker, he admits that something can be true without demonstration.
+        And so on<fn><foreign xml:lang="la">ibid.</foreign> 1006 a 18 sqq.</fn>.
+    </p>
+    <p>
+        It was necessary to give some sketch of Aristotle's view of the
+        first principles, if only in connexion with Proclus' account, which is
+        as follows. As in the case of other sciences, so <lq/>the compiler of
+        elements in geometry must give separately the principles of the
+        science, and after that the conclusions from those principles, not
+        giving any account of the principles but only of their consequences.
+        No science proves its own principles, or even discourses about them:
+        they are treated as self-evident....Thus the first essential was to distinguish
+        the principles from their consequences. Euclid carries out
+        this plan practically in every book and, as a preliminary to the whole
+        enquiry, sets out the common principles of this science. Then he
+        divides the common principles themselves into <em>hypotheses</em>, <em>postulates</em>,
+        and <em>axioms</em>. For all these are different from one another: an axiom,
+        a postulate and a hypothesis are not the same thing, as the inspired
+        Aristotle somewhere says. But, whenever that which is assumed and
+        ranked as a principle is both known to the learner and convincing in
+        itself, such a thing is an <term>axiom</term>, e.g. the statement that things which
+        are equal to the same thing are also equal to one another. When, on
+        <!-- page 122 (PDF 135) -->
+        the other hand, the pupil has not the notion of what is told him
+        which carries conviction in itself, but nevertheless lays it down and
+        assents to its being assumed, such an assumption is a <term>hypothesis</term>.
+        Thus we do not preconceive by virtue of a common notion, and
+        without being taught, that the circle is such and such a figure, but,
+        when we are told so, we assent without demonstration. When again
+        what is asserted is both unknown and assumed even without the
+        assent of the learner, then, he says, we call this a <term>postulate</term>, e.g. that
+        all right angles are equal. This view of a postulate is clearly implied
+        by those who have made a special and systematic attempt to show,
+        with regard to one of the postulates, that it cannot be assented to by
+        any one straight off. According then to the teaching of Aristotle, an
+        axiom, a postulate and a hypothesis are thus distinguished<fn>Proclus, pp. 75, 10<mdash/>77, 2.</fn>.<rq/>
+    </p>
+    <p>
+        We observe, first, that Proclus in this passage confuses <em>hypotheses</em>
+        and <em>definitions</em>, although Aristotle had made the distinction quite
+        plain. The confusion may be due to his having in his mind a passage
+        of Plato from which he evidently got the phrase about <q>not giving
+        an account of</q> the principles. The passage is<fn><pubtitle>Republic</pubtitle>, VI. 510 C. Cf. Aristotle, <pubtitle>Nic. Eth</pubtitle>, 1151 a 17.<!-- The page seems to print "Nic. Eth," with a comma and no point (PDF 135); the type is too worn to be sure. --></fn>: <q>I think you know
+        that those who treat of geometries and calculations (arithmetic) and
+        such things take for granted (<foreign xml:lang="grc">ὑποθέμενοι</foreign>) odd and even, figures,
+        angles of three kinds, and other things akin to these in each subject,
+        implying that they know these things, and, though using them as
+        hypotheses, do not even condescend to give any account of them
+        either to themselves or to others, but begin from these things and
+        then go through everything else in order, arriving ultimately, by
+        recognised methods, at the conclusion which they started in search
+        of.</q> But the hypothesis is here the assumption, e.g. <lsq/>that <em>there may
+        be such a thing</em> as length without breadth, henceforward called a line<fn>H. Jackson, <pubtitle>Journal of Philology</pubtitle>, vol. X. p. 144.</fn>,<rsq/>
+        and so on, without any attempt to show that there is such a thing;
+        it is mentioned in connexion with the distinction between Plato's
+        <sq>superior</sq> and <sq>inferior</sq> intellectual method, the former of which
+        uses successive hypotheses as stepping-stones by which it mounts
+        upwards to the idea of Good.
+    </p>
+    <p>
+        We pass now to Proclus' account of the difference between <em>postulates</em>
+        and <em>axioms</em>. He begins with the view of Geminus, according
+        to which <lq/>they differ from one another in the same way as theorems
+        are also distinguished from problems. For, as in theorems we propose
+        to see and determine what follows on the premisses, while in problems
+        we are told to find and do something, in like manner in the <em>axioms</em>
+        such things are assumed as are manifest of themselves and easily
+        apprehended by our untaught notions, while in the <em>postulates</em> we
+        assume such things as are easy to find and effect (our understanding
+        suffering no strain in their assumption), and we require no complication
+        of machinery<fn>Proclus, pp. 178, 12<mdash/>179, 8. In illustration Proclus contrasts the drawing of a straight
+        line or a circle with the drawing of a <q>single-turn spiral</q> or of an equilateral triangle, the
+        <!-- page 123 (PDF 136) -->
+        spiral requiring more complex machinery and even the equilateral triangle needing a certain
+        method. <q>For the geometrical intelligence will say that by conceiving a straight line fixed
+        at one end but, as regards the other end, moving round the fixed end, and a point moving
+        along the straight line from the fixed end, I have described the single-turn spiral; for the
+        end of the straight line describing a circle, and the point moving on the straight line simultaneously,
+        when they arrive and meet at the same point, complete such a spiral. And again,
+        if I draw equal circles, join their common point to the centres of the circles and draw a
+        straight line from one of the centres to the other, I shall have the equilateral triangle.
+        These things then are far from being completed by means of a single act or of a moment's
+        thought</q> (p. 180, 8<mdash/>21).</fn>.<rq/>...<lq/>Both must have the characteristic of being simple
+        and readily grasped, I mean both the postulate and the axiom; but
+        the postulate bids us contrive and find some subject-matter (<foreign xml:lang="grc">ὕλη</foreign>) to
+        exhibit a property simple and easily grasped, while the axiom bids us
+        assert some essential attribute which is self-evident to the learner,
+        just as is the fact that fire is hot, or any of the most obvious things<fn>Proclus, p. 181, 4<mdash/>11.</fn>.<rq/>
+    </p>
+    <p>
+        Again, says Proclus, <lq/>some claim that all these things are alike
+        postulates, in the same way as some maintain that all things that are
+        sought are problems. For Archimedes begins his first book on <pubtitle>Inequilibrium</pubtitle><fn>It is necessary to coin a word to render <foreign xml:lang="grc">ἀνισορροπιῶν</foreign>, which is moreover in the plural.
+        The title of the treatise as we have it is <pubtitle>Equilibria of planes or centres of gravity of planes</pubtitle> in
+        Book I and <pubtitle>Equilibria of planes</pubtitle> in Book II.</fn><!-- "In-equilibrium" is divided at the line end (PDF 136); joined, as the word is not printed elsewhere in the entry. -->
+        with the remark <sq>I postulate that equal weights at equal
+        distances are in equilibrium,</sq> though one would rather call this an
+        axiom. Others call them all axioms in the same way as some regard
+        as theorems everything that requires demonstration<fn>Proclus, p. 181, 16<mdash/>23.</fn>.<rq/>
+    </p>
+    <p>
+        <lq/>Others again will say that postulates are peculiar to geometrical
+        subject-matter, while axioms are common to all investigation which
+        is concerned with quantity and magnitude. Thus it is the geometer
+        who knows that all right angles are equal and how to produce in
+        a straight line any limited straight line, whereas it is a common notion
+        that things which are equal to the same thing are also equal to one
+        another, and it is employed by the arithmetician and any scientific
+        person who adapts the general statement to his own subject<fn><foreign xml:lang="la">ibid.</foreign> p. 182, 6<mdash/>14.</fn>.<rq/>
+    </p>
+    <p>
+        The third view of the distinction between a postulate and an axiom
+        is that of Aristotle above described<fn><xref ref="ch9-p-postulate-hypothesis" text="custom">Pp. 118, 119</xref>.</fn>.
+    </p>
+    <p>
+        The difficulties in the way of reconciling Euclid's classification
+        of postulates and axioms with any one of the three alternative views
+        are next dwelt upon. If we accept the first view according to which
+        an axiom has reference to something known, and a postulate to
+        something done, then the 4th postulate (that all right angles are
+        equal) is not a postulate; neither is the 5th which states that, if a
+        straight line falling on two straight lines makes the interior angles
+        on the same side less than two right angles, the straight lines, if
+        produced indefinitely, will meet on that side on which are the angles
+        less than two right angles. On the second view, the assumption that
+        two straight lines cannot enclose a space, <q>which even now,</q> says
+        Proclus, <q>some add as an axiom,</q> and which is peculiar to the
+        subject-matter of geometry, like the fact that all right angles are
+        equal, is not an axiom. According to the third (Aristotelian) view,
+        <lq/>everything which is confirmed (<foreign xml:lang="grc">πιστοῦται</foreign>) by a sort of demonstration
+        <!-- page 124 (PDF 137) -->
+        will be a postulate, and what is incapable of proof will be an axiom<fn>Proclus, pp. 182, 21<mdash/>183, 13.</fn>.<rq/>
+        This last statement of Proclus is loose, as regards the axiom, because
+        it omits Aristotle's requirement that the axiom should be a self-evident
+        truth, and one that must be admitted by any one who is to
+        learn anything at all, and, as regards the postulate, because Aristotle
+        calls a postulate something assumed without proof though it is
+        <q>matter of demonstration</q> (<foreign xml:lang="grc">ἀποδεικτὸν ὄν</foreign>), but says nothing of a
+        <em><foreign xml:lang="la">quasi</foreign></em>-demonstration of the postulates. On the whole I think it is
+        from Aristotle that we get the best idea of what Euclid understood
+        by a postulate and an axiom or common notion. Thus Aristotle's
+        account of an axiom as a principle<!-- The l of "principle" is broken on the page (PDF 137) and looks like an i. --> common to all sciences, which is
+        self-evident, though incapable of proof, agrees sufficiently with the
+        contents of Euclid's <em>common notions</em> as reduced to five in the most
+        recent text (not omitting the fourth, that <q>things which coincide are
+        equal to one another</q>). As regards the <em>postulates</em>, it must be borne
+        in mind that Aristotle says elsewhere<fn><pubtitle>Anal. post.</pubtitle> I. 25, 86 a 33<mdash/>35.</fn> that, <q>other things being equal,
+        that proof is the better which proceeds from the fewer postulates or
+        hypotheses or propositions.</q> If then we say that a geometer must
+        lay down as principles, first certain axioms or common notions, and
+        then an <em>irreducible minimum</em> of postulates in the Aristotelian sense
+        concerned only with the subject-matter of geometry, we are not far
+        from describing what Euclid in fact does. As regards the postulates
+        we may imagine him saying: <q>Besides the common notions there are
+        a few other things which I must assume without proof, but which
+        differ from the common notions in that they are not self-evident.
+        The learner may or may not be disposed to agree to them; but he
+        must accept them at the outset on the superior authority of his
+        teacher, and must be left to convince himself of their truth in the
+        course of the investigation which follows. In the first place certain
+        simple constructions, the drawing and producing of a straight line,
+        and the drawing of a circle, must be assumed to be possible, and with
+        the constructions the existence of such things as straight lines and
+        circles; and besides this we must lay down some postulate to form
+        the basis of the theory of parallels.</q> It is true that the admission of
+        the 4th postulate that all right angles are equal still presents a
+        difficulty to which we shall have to recur.
+    </p>
+    <p>
+        There is of course no foundation for the idea, which has found
+        its way into many text-books, that <lq/>the object of the postulates is to
+        declare that the only instruments the use of which is permitted in
+        geometry are the <em>rule</em> and <em>compass</em><fn>Cf. Lardner's Euclid: also Todhunter.</fn>.<rq/>
+    </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ch9-section-4">
+    <title>Theorems and problems</title>
+    <p>
+        <q>Again the deductions from the first principles,</q> says Proclus,
+        <lq/>are divided into <term>problems</term> and <term>theorems</term>, the former embracing the
+        <!-- page 125 (PDF 138) -->
+        generation, division, subtraction or addition of figures, and generally
+        the changes which are brought about in them, the latter exhibiting
+        the essential attributes of each<fn>Proclus, p. 77, 7<mdash/>12.</fn>.<rq/>
+    </p>
+    <!-- "problems and theorems" are printed in a heavier type than the rest of the line (PDF 137). -->
+    <p>
+        <lq/>Now, of the ancients, some, like Speusippus and Amphinomus,
+        thought proper to call them all theorems, regarding the name of
+        theorems as more appropriate than that of problems to theoretic
+        sciences, especially as these deal with eternal objects. For there is
+        no becoming in things eternal, so that neither could the problem
+        have any place with them, since it promises the generation and
+        making of what has not before existed, e.g. the construction of an
+        equilateral triangle, or the describing of a square on a given straight
+        line, or the placing of a straight line at a given point. Hence they
+        say it is better to assert that all (propositions) are of the same kind,
+        and that we regard the generation that takes place in them as
+        referring not to actual <em>making</em> but to <em>knowledge</em>, when we treat things
+        existing eternally as if they were subject to becoming: in other words,
+        we may say that everything is treated by way of theorem and not
+        by way of problem<fn><foreign xml:lang="la">ibid.</foreign> pp. 77, 15<mdash/>78, 8.</fn> (<foreign xml:lang="grc">πάντα θεωρηματικῶς ἀλλ' οὐ προβληματικῶς
+        λαμβάνεσθαι</foreign>).
+    </p>
+    <p>
+        <lq/>Others on the contrary, like the mathematicians of the school
+        of Menaechmus, thought it right to call them all problems, describing
+        their purpose as twofold, namely in some cases to furnish (<foreign xml:lang="grc">πορίσασθαι</foreign>)
+        the thing sought, in others to take a determinate object
+        and see either what it is, or of what nature, or what is its property,
+        or in what relations it stands to something else.<!-- No closing quotation mark is printed (PDF 138); nor at the end of the preceding paragraph. -->
+    </p>
+    <p>
+        <lq/>In reality both assertions are correct. Speusippus is right
+        because the problems of geometry are not like those of mechanics,
+        the latter being matters of sense and exhibiting becoming and change
+        of every sort. The school of Menaechmus are right also because the
+        discoveries even of theorems do not arise without an issuing-forth
+        into matter, by which I mean intelligible matter. Thus forms going
+        out into matter and giving it shape may fairly be said to be like
+        processes of becoming. For we say that the motion of our thought
+        and the throwing-out of the forms in it is what produces the figures
+        in the imagination and the conditions subsisting in them. It is in
+        the imagination that constructions, divisions, placings, applications,
+        additions and subtractions (take place), but everything in the mind is
+        fixed and immune from becoming and from every sort of change<fn><foreign xml:lang="la">ibid.</foreign> pp. 78, 8<mdash/>79, 2.</fn>.<rq/>
+    </p>
+    <p>
+        <lq/>Now those who distinguish the theorem from the problem say
+        that every problem implies the possibility, not only of that which is
+        predicated of its subject-matter, but also of its opposite, whereas
+        every theorem implies the possibility of the thing predicated but not
+        of its opposite as well. By the subject-matter I mean the genus
+        which is the subject of inquiry, for example, a triangle or a square
+        or a circle, and by the property predicated the essential attribute,
+        as equality, section, position, and the like. When then any one
+        <!-- page 126 (PDF 139) -->
+        enunciates thus, <em>To inscribe an equilateral triangle in a circle</em>, he states
+        a <em>problem</em>; for it is also possible to inscribe in it a triangle which
+        is not equilateral. Again, if we take the enunciation <em>On a given
+        limited straight line to construct an equilateral triangle</em>, this is a
+        <em>problem</em>; for it is possible also to construct one which is not equilateral.
+        But, when any one enunciates that <em>In isosceles triangles the
+        angles at the base are equal</em>, we must say that he enunciates a <em>theorem</em>;
+        for it is not also possible that the angles at the base of isosceles
+        triangles should be unequal. It follows that, if any one were to use
+        the form of a problem and say <em>In a semicircle to describe a right angle</em>,
+        he would be set down as no geometer. For every angle in a semicircle
+        is right<fn>Proclus, pp. 79, 11<mdash/>80, 5.</fn>.<rq/>
+    </p>
+    <p>
+        <lq/>Zenodotus, who belonged to the succession of Oenopides, but
+        was a disciple of Andron, distinguished the theorem from the problem
+        by the fact that the theorem inquires what is the property predicated
+        of the subject-matter in it, but the problem what is the cause of what
+        effect (<foreign xml:lang="grc">τίνος ὄντος τί ἐστιν</foreign>). Hence too Posidonius defined the one
+        (the problem) as a proposition in which it is inquired whether a thing
+        exists or not (<foreign xml:lang="grc">εἰ ἔστιν ἢ μή</foreign>), the other (the theorem<fn>In the text we have <foreign xml:lang="grc">τὸ δὲ πρόβλημα</foreign> answering to <foreign xml:lang="grc">τὸ μὲν</foreign> without substantive: <foreign xml:lang="grc">πρόβλημα</foreign>
+        was obviously inserted in error.</fn>) as a proposition
+        in which it is inquired what (a thing) is or of what nature (<foreign xml:lang="grc">τί ἐστιν ἢ
+        ποῖόν τι</foreign>); and he said that the theoretic proposition must be put in a
+        declaratory form, e.g., <em>Any triangle has two sides</em> (<em>together</em>) <em>greater than
+        the remaining side</em> and <em>In any isosceles triangle the angles at the base
+        are equal</em>, but that we should state the problematic proposition as if
+        inquiring whether it is possible to construct an equilateral triangle
+        upon such and such a straight line. For there is a difference between
+        inquiring absolutely and indeterminately (<foreign xml:lang="grc">ἁπλῶς τε καὶ ἀορίστως</foreign>)
+        whether there exists a straight line from such and such a point at
+        right angles to such and such a straight line and investigating which
+        is the straight line at right angles<fn>Proclus, pp. 80, 15<mdash/>81, 4.</fn>.<rq/>
+    </p>
+    <p>
+        <lq/>That there is a certain difference between the problem and the
+        theorem is clear from what has been said; and that the Elements of
+        Euclid contain partly problems and partly theorems will be made
+        manifest by the individual propositions, where Euclid himself adds at
+        the end of what is proved in them, in some cases, <sq>that which it was
+        required to do,</sq> and in others, <sq>that which it was required to prove,</sq>
+        the latter expression being regarded as characteristic of theorems, in
+        spite of the fact that, as we have said, demonstration is found in
+        problems also. In problems, however, even the demonstration is for
+        the purpose of (confirming) the construction: for we bring in the
+        demonstration in order to show that what was enjoined has been
+        done; whereas in theorems the demonstration is worthy of study for
+        its own sake as being capable of putting before us the nature of the
+        thing sought. And you will find that Euclid sometimes interweaves
+        theorems with problems and employs them in turn, as in the first
+        <!-- page 127 (PDF 140) -->
+        book, while at other times he makes one or other preponderate.
+        For the fourth book consists wholly of problems, and the fifth of
+        theorems<fn>Proclus, p. 81, 5<mdash/>22.</fn>.<rq/>
+    </p>
+    <p>
+        Again, in his note on <xref ref="book-1-propositions-proposition-4" text="custom">Eucl. I. 4</xref>, Proclus says that Carpus, the
+        writer on mechanics, raised the question of theorems and problems in
+        his treatise on astronomy. Carpus, we are told, <lq/>says that the class
+        of problems is in order prior to theorems. For the subjects, the
+        properties of which are sought, are discovered by means of problems.
+        Moreover in a problem the enunciation is simple and requires no
+        skilled intelligence; it orders you plainly to do such and such a
+        thing, <em>to construct an equilateral triangle</em>, or, <em>given two straight lines, to
+        cut off from the greater</em> (<em>a straight line</em>) <em>equal to the lesser</em>, and what is
+        there obscure or elaborate in these things? But the enunciation of a
+        theorem is a matter of labour and requires much exactness and
+        scientific judgment in order that it may not turn out to exceed or
+        fall short of the truth; an example is found even in this proposition
+        (<xref ref="book-1-propositions-proposition-4" text="custom">I. 4</xref>), the first of the theorems. Again, in the case of problems, one
+        general way has been discovered, that of <em>analysis</em>, by following which
+        we can always hope to succeed; it is this method by which the more
+        obscure problems are investigated. But, in the case of theorems, the
+        method of setting about them is hard to get hold of since <sq>up to our
+        time,</sq> says Carpus, <lsq/>no one has been able to hand down a general
+        method for their discovery. Hence, by reason of their easiness, the
+        class of problems would naturally be more simple.<rsq/> After these
+        distinctions, he proceeds: <lsq/>Hence it is that in the Elements too
+        problems precede theorems, and the Elements begin from them; the
+        first theorem is fourth in order, not because the fifth<fn><foreign xml:lang="grc">τὸ πέμπτον</foreign>. This should apparently be the <em>fourth</em> because in the next words it is
+        implied that none of the first three propositions are required in proving it.</fn> is proved from
+        the problems, but because, even if it needs for its demonstration none
+        of the propositions which precede it, it was necessary that they should
+        be first because they are problems, while it is a theorem. In fact, in
+        this theorem he uses the common notions exclusively, and in some
+        sort takes the same triangle placed in different positions; the
+        coincidence and the equality proved thereby depend entirely upon
+        sensible and distinct apprehension. Nevertheless, though the demonstration
+        of the first theorem is of this character, the problems properly
+        preceded it, because in general problems are allotted the order of
+        precedence<fn>Proclus, pp. 241, 19<mdash/>243, 11.</fn>.<rsq/><rq/>
+    </p>
+    <p>
+        Proclus himself explains the position of <xref ref="book-1-propositions-proposition-4" text="custom">Prop. 4</xref> after <xref ref="book-1-propositions-proposition-1" text="custom">Props. 1<mdash/>3</xref>
+        as due to the fact that a theorem about the essential properties of
+        triangles ought not to be introduced before we know that such a
+        thing as a triangle can be constructed, nor a theorem about the
+        equality of sides or straight lines until we have shown, by constructing
+        them, that there can be two straight lines which are equal to one
+        another<fn><foreign xml:lang="la">ibid.</foreign> pp. 233, 21<mdash/>234, 6.</fn>. It is plausible enough to argue in this way that <xref ref="book-1-propositions-proposition-2" text="custom">Props. 2</xref>
+        and <xref ref="book-1-propositions-proposition-3" text="custom">3</xref> at all events should precede <xref ref="book-1-propositions-proposition-4" text="custom">Prop. 4</xref>. And <xref ref="book-1-propositions-proposition-1" text="custom">Prop. 1</xref> is used in
+        <!-- page 128 (PDF 141) -->
+        <xref ref="book-1-propositions-proposition-2" text="custom">Prop. 2</xref>, and must therefore precede it. But <xref ref="book-1-propositions-proposition-1" text="custom">Prop. 1</xref> showing how to
+        construct an <em>equilateral</em> triangle on a given base is not important, in
+        relation to <xref ref="book-1-propositions-proposition-4" text="custom">Prop. 4</xref>, as dealing with the <q>production of triangles</q> in
+        general: for it is of no use to say, as Proclus does, that the construction
+        of the equilateral triangle is <lq/>common to the three species (of
+        triangles)<fn>Proclus, p. 234, 21.</fn>,<rq/> as we are not in a position to know this at such an early
+        stage. The <em>existence</em> of triangles in general was doubtless assumed as
+        following from the existence of straight lines and points in one plane
+        and from the possibility of drawing a straight line from one point to
+        another.
+    </p>
+    <p>
+        Proclus does not however seem to reject definitely the view of
+        Carpus, for he goes on<fn><foreign xml:lang="la">ibid.</foreign> p. 243, 12<mdash/>25.</fn>: <q>And perhaps problems are in order before
+        theorems, and especially for those who need to ascend from the arts
+        which are concerned with things of sense to theoretical investigation.
+        But in dignity theorems are prior to problems....It is then foolish to
+        blame Geminus for saying that the theorem is more perfect than the
+        problem. For Carpus himself gave the priority to problems in respect
+        of <em>order</em>, and Geminus to theorems in point of more perfect <em>dignity</em>,</q>
+        so that there was no real inconsistency between the two.
+    </p>
+    <p>
+        Problems were classified according to the number of their possible
+        solutions. Amphinomus said that those which had a unique solution
+        (<foreign xml:lang="grc">μοναχῶς</foreign>) were called <q><term>ordered</term></q> (the word has dropped out in
+        Proclus, but it must be <foreign xml:lang="grc">τεταγμένα</foreign>, in contrast to the third kind,
+        <foreign xml:lang="grc">ἄτακτα</foreign>); those which had a definite number of solutions <q><term>intermediate</term></q>
+        (<foreign xml:lang="grc">μέσα</foreign>); and those with an infinite variety of solutions <q><term>unordered</term></q>
+        (<foreign xml:lang="grc">ἄτακτα</foreign>)<fn><foreign xml:lang="la">ibid.</foreign> p. 220, 7<mdash/>12.</fn>. Proclus gives as an example of the last the
+        problem <em>To divide a given straight line into three parts in continued
+        proportion</em><fn><foreign xml:lang="la">ibid.</foreign> pp. 220, 16<mdash/>221, 6.</fn>. This is the same thing as solving the equations <m>x+y+z=a</m>,
+        <m>xz=y^2</m>. Proclus' remarks upon the problem show that it was solved,
+        like all quadratic equations, by the method of <q>application of areas.</q>
+        The straight line <m>a</m> was first divided into any two parts, <m>(x+z)</m> and <m>y</m>,
+        subject to the sole limitation that <m>(x+z)</m> must not be less than <m>2y</m>,
+        which limitation is the <foreign xml:lang="grc">διορισμός</foreign>, or condition of possibility. Then
+        an area was applied to <m>(x+z)</m>, or <m>(a-y)</m>, <q><em>falling short by a square
+        figure</em></q> (<foreign xml:lang="grc">ἐλλεῖπον εἴδει τετραγώνῳ</foreign>) and equal to the square on <m>y</m>. This
+        determines <m>x</m> and <m>z</m> separately in terms of <m>a</m> and <m>y</m>. For, if <m>z</m> be the
+        side of the square by which the area (i.e. rectangle) <q>falls short,</q> we
+        have <m>\{(a-y)-z\}z=y^2</m>, whence <m>2z=(a-y)\pm\sqrt{\{(a-y)^2-4y^2\}}</m>. And
+        <m>y</m> may be chosen arbitrarily, provided that it is not greater than <m>a/3</m>.
+        Hence there are an infinite number of solutions. If <m>y=a/3</m>, then, as
+        Proclus remarks, the three parts are equal.
+    </p>
+    <p>
+        Other distinctions between different kinds of problems are added
+        by Proclus. The word <q>problem,</q> he says, is used in several senses.
+        In its widest sense it may mean anything <q>propounded</q> (<foreign xml:lang="grc">προτεινόμενον</foreign>),
+        whether for the purpose of instruction (<foreign xml:lang="grc">μαθήσεως</foreign>) or construction
+        (<foreign xml:lang="grc">ποιήσεως</foreign>). (In this sense, therefore, it would include a theorem.)
+        <!-- page 129 (PDF 142) -->
+        But its special sense in mathematics is that of something <lq/>propounded
+        with a view to a theoretic construction<fn>Proclus, p. 221, 7<mdash/>11.</fn>.<rq/>
+    </p>
+    <p>
+        Again you may apply the term (in this restricted sense) even to
+        something which is <em>impossible</em>, although it is more appropriately used
+        of what is <em>possible</em> and neither asks too much nor contains too little in
+        the shape of data. According as a problem has one or other of these
+        defects respectively, it is called (1) a problem <term>in excess</term> (<foreign xml:lang="grc">πλεονάζον</foreign>) or
+        (2) a <term>deficient</term> problem (<foreign xml:lang="grc">ἐλλιπὲς πρόβλημα</foreign>). The problem <em>in excess</em>
+        (1) is of two kinds, (<em>a</em>) a problem in which the properties of the
+        figure to be found are either <em>inconsistent</em> (<foreign xml:lang="grc">ἀσύμβατα</foreign>) or <em>non-existent</em>
+        (<foreign xml:lang="grc">ἀνύπαρκτα</foreign>), in which case the problem is called <term>impossible</term>, or (<em>b</em>) a
+        problem in which the enunciation is merely redundant: an example
+        of this would be a problem requiring us to construct an equilateral
+        triangle with its vertical angle equal to two-thirds of a right angle;
+        such a problem is possible and is called <q><term>more than a problem</term></q> (<foreign xml:lang="grc">μεῖζον
+        ἢ πρόβλημα</foreign>). The <em>deficient</em> problem (2) is similarly called <q><term>less than
+        a problem</term></q> (<foreign xml:lang="grc">ἔλασσον ἢ πρόβλημα</foreign>), its characteristic being that
+        something has to be added to the enunciation in order to convert it
+        from indeterminateness (<foreign xml:lang="grc">ἀοριστία</foreign>) to order (<foreign xml:lang="grc">τάξις</foreign>) and scientific determinateness
+        (<foreign xml:lang="grc">ὅρος ἐπιστημονικός</foreign>): such would be a problem bidding
+        you <q>to construct an isosceles triangle,</q> for the varieties of isosceles
+        triangles are unlimited. Such <q>problems</q> are not problems in the
+        proper sense (<foreign xml:lang="grc">κυρίως λεγόμενα προβλήματα</foreign>), but only equivocally<fn><foreign xml:lang="la">ibid.</foreign> pp. 221, 13<mdash/>222, 14.</fn>.
+    </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="ch9-section-5">
+    <title>The formal divisions of a proposition</title>
+    <!-- The six names of the divisions are printed in a heavier type than the text (PDF 142). -->
+    <p>
+        <q>Every problem,</q> says Proclus<fn><foreign xml:lang="la">ibid.</foreign> pp. 203, 1<mdash/>204, 13; 204, 23<mdash/>205, 8.</fn>, <lq/>and every theorem which is
+        complete with all its parts perfect purports to contain in itself all of
+        the following elements: <term>enunciation</term> (<foreign xml:lang="grc">πρότασις</foreign>), <term>setting-out</term> (<foreign xml:lang="grc">ἔκθεσις</foreign>),
+        <term>definition</term> or <term>specification</term> (<foreign xml:lang="grc">διορισμός</foreign>), <term>construction</term> or <term>machinery</term>
+        (<foreign xml:lang="grc">κατασκευή</foreign>), <term>proof</term> (<foreign xml:lang="grc">ἀπόδειξις</foreign>), <term>conclusion</term> (<foreign xml:lang="grc">συμπέρασμα</foreign>). Now of
+        these the <em>enunciation</em> states what is given and what is that which is
+        sought, the perfect <em>enunciation</em> consisting of both these parts. The
+        <em>setting-out</em> marks off what is given, by itself, and adapts it beforehand
+        for use in the investigation. The <em>definition</em> or <em>specification</em>
+        states separately and makes clear what the particular thing is which
+        is sought. The <em>construction</em> or <em>machinery</em> adds what is wanting to the
+        datum for the purpose of finding what is sought. The <em>proof</em> draws
+        the required inference by reasoning scientifically from acknowledged
+        facts. The <em>conclusion</em> reverts again to the <em>enunciation</em>, confirming
+        what has been demonstrated. These are all the parts of problems
+        and theorems, but the most essential and those which are found in all
+        are <em>enunciation</em>, <em>proof</em>, <em>conclusion</em>. For it is equally necessary to know
+        beforehand what is sought, to prove this by means of the intermediate
+        steps, and to state the proved fact as a conclusion; it is impossible
+        to dispense with any of these three things. The remaining parts
+        are often brought in, but are often left out as serving no purpose.
+        <!-- page 130 (PDF 143) -->
+        Thus there is neither <em>setting-out</em> nor <em>definition</em> in the problem of
+        constructing an isosceles triangle having each of the angles at the
+        base double of the remaining angle, and in most theorems there
+        is no <em>construction</em> because the <em>setting-out</em> suffices without any addition
+        for proving the required property from the data. When then do
+        we say that the <em>setting-out</em> is wanting? The answer is, when there
+        is nothing <em>given</em> in the <em>enunciation</em>; for, though the enunciation is
+        in general divided into what is given and what is sought, this
+        is not always the case, but sometimes it states only what is sought,
+        i.e. what must be known or found, as in the case of the problem
+        just mentioned. That problem does not, in fact, state beforehand
+        with what datum we are to construct the isosceles triangle having
+        each of the equal angles double of the remaining angle, but (simply)
+        that we are to find such a triangle.... When, then, the enunciation
+        contains both (what is given and what is sought), in that case
+        we find both <em>definition</em> and <em>setting-out</em>, but, whenever the datum
+        is wanting, they too are wanting. For not only is the <em>setting-out</em>
+        concerned with the datum, but so is the <em>definition</em> also, as, in the
+        absence of the datum, the <em>definition</em> will be identical with the
+        enunciation. In fact, what could you say in defining the object of
+        the aforesaid problem except that it is required to find an isosceles
+        triangle of the kind referred to? But that is what the <em>enunciation</em>
+        stated. If then the <em>enunciation</em> does not include, on the one hand,
+        what is given and, on the other, what is sought, there is no <em>setting-out</em>
+        in virtue of there being no datum, and the <em>definition</em> is left out in
+        order to avoid a mere repetition of the <em>enunciation</em>.<rq/>
+    </p>
+    <p>
+        The constituent parts of an Euclidean proposition will be readily
+        identified by means of the above description. As regards the <em>definition</em>
+        or <em>specification</em> (<foreign xml:lang="grc">διορισμός</foreign>) it is to be observed that we have
+        here only one of its uses. Here it means a closer definition or description
+        of the object aimed at, by means of the concrete lines or figures
+        set out in the <foreign xml:lang="grc">ἔκθεσις</foreign> instead of the general terms used in the enunciation;
+        and its purpose is to rivet the attention better, as Proclus
+        indicates in a later passage (<foreign xml:lang="grc">τρόπον τινὰ προσεχείας ἐστὶν αἴτιος ὁ
+        διορισμός</foreign>)<fn>Proclus, p. 208, 21.</fn>.
+    </p>
+    <p>
+        The other technical use of the word to signify the limitations to
+        which the possible solutions of a problem are subject is also described
+        by Proclus, who speaks of <foreign xml:lang="grc">διορισμοί</foreign> determining <lq/>whether what is
+        sought is impossible or possible, and how far it is practicable and in
+        how many ways<fn><foreign xml:lang="la">ibid.</foreign> p. 202, 3.</fn><rq/>; and the <foreign xml:lang="grc">διορισμός</foreign> in this sense appears in Euclid
+        as well as in Archimedes and Apollonius. Thus we have in <xref ref="book-1-propositions-proposition-22" text="custom">Eucl. I.
+        22</xref> the <em>enunciation</em> <q>From three straight lines which are equal to
+        three given straight lines to construct a triangle,</q> followed immediately
+        by the <em>limiting condition</em> (<foreign xml:lang="grc">διορισμός</foreign>). <q>Thus two of the
+        straight lines taken together in any manner must be greater than the
+        remaining one.</q> Similarly in VI. 28<!-- XREF: Volume II, Book VI, Proposition 28, not in this book --> the <em>enunciation</em> <q>To a given
+        straight line to apply a parallelogram equal to a given rectilineal
+        <!-- page 131 (PDF 144) -->
+        figure and falling short by a parallelogrammic figure similar to a
+        given one</q> is at once followed by the necessary condition of possibility:
+        <q>Thus the given rectilineal figure must not be greater than
+        that described on half the line and similar to the defect.</q>
+    </p>
+    <p>
+        Tannery supposed that, in giving the other description of the
+        <foreign xml:lang="grc">διορισμός</foreign> as quoted above, Proclus, or rather his guide, was using the
+        term incorrectly. The <foreign xml:lang="grc">διορισμός</foreign> in the better known sense of the
+        determination of limits or conditions of possibility was, we are told,
+        invented by Leon. Pappus uses the word in this sense only. The
+        other use of the term might, Tannery thought, be due to a confusion
+        occasioned by the use of the same words (<foreign xml:lang="grc">δεῖ δή</foreign>) in introducing the
+        parts of a proposition corresponding to the two meanings of the word
+        <foreign xml:lang="grc">διορισμός</foreign><fn><pubtitle>La Géométrie grecque</pubtitle>, p. 149 note. Where <foreign xml:lang="grc">δεῖ δὴ</foreign> introduces the closer description of
+        the problem we may translate, <q>it is then required</q> or <q>thus it is required</q> (to construct etc.):
+        when it introduces the condition of possibility we may translate <q>thus it is necessary etc.</q>
+        Heiberg originally wrote <foreign xml:lang="grc">δεῖ δὲ</foreign> in the latter sense in <xref ref="book-1-propositions-proposition-22" text="custom">I. 22</xref> on the authority of Proclus and
+        Eutocius, and against that of the MSS. Later, on the occasion of XI. 23<!-- XREF: Volume III, Book XI, Proposition 23, not in this book -->, he observed that he
+        should have followed the MSS. and written <foreign xml:lang="grc">δεῖ δὴ</foreign> which he found to be, after all, the right
+        reading in Eutocius (Apollonius, ed. Heiberg, II. p. 178). <foreign xml:lang="grc">δεῖ δὴ</foreign> is also the expression used
+        by Diophantus for introducing conditions of possibility.</fn>. On the other hand it is to be observed that Eutocius
+        distinguishes clearly between the two uses and implies that the difference
+        was well known<fn>See the passage of Eutocius referred to in last note.</fn>. The <foreign xml:lang="grc">διορισμός</foreign> in the sense of condition of
+        possibility follows immediately on the enunciation, is even part of it;
+        the <foreign xml:lang="grc">διορισμός</foreign> in the other sense of course comes immediately after the
+        <em>setting-out</em>.
+    </p>
+    <p>
+        Proclus has a useful observation respecting the <em>conclusion</em> of a
+        proposition<fn>Proclus, p. 207, 4<mdash/>25.</fn>. <q>The conclusion they are accustomed to make double
+        in a certain way: I mean, by proving it in the given case and then
+        drawing a general inference, passing, that is, from the partial conclusion
+        to the general. For, inasmuch as they do not make use of
+        the <em>individuality</em> of the subjects taken, but only draw an angle or a
+        straight line with a view to placing the datum before our eyes, they
+        consider that this same fact which is established in the case of the
+        particular figure constitutes a conclusion true of every other figure of
+        the same kind. They pass accordingly to the general in order that
+        we may not conceive the conclusion to be partial. And they are
+        justified in so passing, since they use for the demonstration the particular
+        things set out, not <foreign xml:lang="la">quâ</foreign> particulars, but <foreign xml:lang="la">quâ</foreign> typical of the rest.
+        For it is not in virtue of such and such a size attaching to the angle
+        which is set out that I effect the bisection of it, but in virtue of its
+        being rectilineal and nothing more. Such and such size is peculiar to
+        the angle set out, but its quality of being rectilineal is common to all
+        rectilineal angles. Suppose, for example, that the given angle is a
+        right angle. If then I had employed in the proof the fact of its being
+        right, I should not have been able to pass to every species of rectilineal
+        angle; but, if I make no use of its being right, and only consider
+        it as rectilineal, the argument will equally apply to rectilineal angles
+        in general.</q>
+    </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="ch9-section-6">
+    <title>Other technical terms</title>
+    <!-- page 132 (PDF 145) -->
+
+    <!-- Original: 1. -->
+    <subsection xml:id="ch9-section-6-given">
+    <title>Things said to be given</title>
+    <p>
+        Proclus attaches to his description of the formal divisions of a
+        proposition an explanation of the different senses in which the word
+        <em>given</em> or <em>datum</em> (<foreign xml:lang="grc">δεδομένον</foreign>) is used in geometry. <lq/>Everything that is
+        given is given in one or other of the following ways, <em>in position</em>, <em>in
+        ratio</em>, <em>in magnitude</em>, or <em>in species</em>. The point is given <em>in position</em> only,
+        but a line and the rest may be given in all the senses<fn>Proclus, p. 205, 13<mdash/>15.</fn>.<rq/>
+    </p>
+    <p>
+        The illustrations which Proclus gives of the four senses in which a
+        thing may be <em>given</em> are not altogether happy, and, as regards things
+        which are given <em>in position</em>, <em>in magnitude</em>, and <em>in species</em>, it is best, I
+        think, to follow the definitions given by Euclid himself in his book of
+        <pubtitle>Data</pubtitle>. Euclid does not mention the fourth class, things given <em>in ratio</em>,
+        nor apparently do any of the great geometers.
+    </p>
+    <p>
+        (1) <em>Given in position</em> really needs no definition; and, when Euclid
+        says (<pubtitle>Data</pubtitle>, Def. 4) that <q>Points, lines and angles are said to be <term>given
+        in position</term> which always occupy the same place,</q><!-- The quotation marks on PDF 145 are partly covered by a reader's pencil brackets; read as double quotes. --> we are not really
+        the wiser.
+    </p>
+    <p>
+        (2) <em>Given in magnitude</em> is defined thus (<pubtitle>Data</pubtitle>, Def. 1): <q>Areas,
+        lines and angles are called <term>given in magnitude</term> to which we can find
+        equals.</q> Proclus' illustration is in this case the following: when, he
+        says, two unequal straight lines are given from the greater of which
+        we have to cut off a straight line equal to the lesser, the straight lines
+        are obviously <em>given in magnitude</em>, <q>for greater and less, and finite
+        and infinite are predications peculiar to magnitude.</q> But he does not
+        explain that part of the implication of the term is that a thing is given
+        in magnitude <em>only</em>, and that, for example, its position is not given and
+        is a matter of indifference.
+    </p>
+    <p>
+        (3) <em>Given in species</em>. Euclid's definition (<pubtitle>Data</pubtitle>, Def. 3) is:
+        <q>Rectilineal figures are said to be <term>given in species</term> in which the angles
+        are severally given and the ratios of the sides to one another are
+        given.</q> And this is the recognised use of the term (cf. Pappus,
+        <foreign xml:lang="la">passim</foreign>). Proclus uses the term in a much wider sense for which I am
+        not aware of any authority. Thus, he says, when we speak of (bisecting)
+        a given rectilineal angle, the angle is given in species by the word
+        <em>rectilineal</em>, which prevents our attempting, by the same method, to
+        bisect a curvilineal angle! On <xref ref="book-1-propositions-proposition-9" text="custom">Eucl. I. 9</xref>, to which he here refers, he
+        says that an angle is given in species when e.g. we say that it is right
+        or acute or obtuse or rectilineal or <q>mixed,</q> but that the actual angle
+        in the proposition is given in species only. As a matter of fact, we
+        should say that the actual angle in the figure of the proposition is
+        given <em>in magnitude</em> and not <em>in species</em>, part of the implication of <em>given
+        in species</em> being that the actual magnitude of the thing <em>given in species</em>
+        is indifferent; an angle cannot be <em>given in species</em> in this sense at all.
+        The confusion in Proclus' mind is shown when, after saying that a
+        right angle is given <em>in species</em>, he describes a third of a right angle as
+        given <em>in magnitude</em>.
+    </p>
+    <p>
+        <!-- page 133 (PDF 146) -->
+        No better example of what is meant by <em>given in species</em>, in its
+        proper sense, as limited to rectilineal figures, can be quoted than the
+        given parallelogram in Eucl. VI. 28<!-- XREF: Volume II, Book VI, Proposition 28, not in this book -->, to which the required parallelogram
+        has to be made similar; the former parallelogram is in fact
+        <em>given in species</em>, though its actual size, or scale, is indifferent.
+    </p>
+    <p>
+        (4) <em>Given in ratio</em> presumably means something which is given
+        by means of its ratio to some other given thing. This we gather from
+        Proclus' remark (in his note on <xref ref="book-1-propositions-proposition-9" text="custom">I. 9</xref>) that an angle may be given in
+        ratio <q>as when we say that it is double and treble of such and such an
+        angle or, generally, greater and less.</q> The term, however, appears to
+        have no authority and to serve no purpose. Proclus may have
+        derived it from such expressions as <q>in a given ratio</q> which are
+        common enough.
+    </p>
+    </subsection>
+
+    <!-- Original: 2. -->
+    <subsection xml:id="ch9-section-6-lemma">
+    <title>Lemma</title>
+    <p>
+        <q>The term <term>lemma</term>,</q> says Proclus<fn>Proclus, pp. 211, 1<mdash/>212, 4.</fn>, <lq/>is often used of any proposition
+        which is assumed for the construction of something else: thus it is a
+        common remark that a proof has been made out of such and such
+        lemmas. But the special meaning of <em>lemma</em> in geometry is a
+        proposition requiring confirmation. For when, in either construction
+        or demonstration, we assume anything which has not been proved but
+        requires argument, then, because we regard what has been assumed as
+        doubtful in itself and therefore worthy of investigation, we call it a
+        <term>lemma</term><fn>It would appear, says Tannery (p. 151 <foreign xml:lang="la">n.</foreign>), that Geminus understood a lemma as being
+        simply <foreign xml:lang="grc">λαμβανόμενον</foreign>, something assumed (cf. the passage of Proclus, p. 73, 4, relating to
+        Menaechmus' view of <em>elements</em>): hence we cannot consider ourselves authorised in attributing
+        to Geminus the more technical definition of the term here given by Proclus, according to
+        which it is only used of propositions not proved beforehand. This view of a lemma must
+        be considered as relatively modern. It seems to have had its origin in an imperfection of
+        method. In the course of a demonstration it was necessary to assume a proposition which
+        required proof, but the proof of which would, if inserted in the particular place, break the
+        thread of the demonstration: hence it was necessary either to prove it beforehand as a
+        preliminary proposition or to postpone it to be proved afterwards (<foreign xml:lang="grc">ὡς ἑξῆς δειχθήσεται</foreign>).
+        When, after the time of Geminus, the progress of original discovery in geometry was arrested,
+        geometers occupied themselves with the study and elucidation of the works of the great
+        mathematicians who had preceded them. This involved the investigation of propositions
+        explicitly quoted or tacitly assumed in the great classical treatises; and naturally it was found
+        that several such remained to be demonstrated, either because the authors had omitted
+        them as being easy enough to be left to the reader himself to prove, or because books in
+        which they were proved had been lost in the meantime. Hence arose a class of complementary
+        or auxiliary propositions which were called <em>lemmas</em>. Thus Pappus gives in his Book VII a
+        collection of lemmas in elucidation of the treatises of Euclid and Apollonius included in the
+        so-called <q>Treasury of Analysis</q> (<foreign xml:lang="grc">τόπος ἀναλυόμενος</foreign>). When Proclus goes on to distinguish
+        three methods of discovering lemmas, <em>analysis</em>, <em>division</em>, and <foreign xml:lang="la">reductio ad absurdum</foreign>, he seems
+        to imply that the principal business of contemporary geometers was the investigation of these
+        auxiliary propositions.</fn>, differing as it does from the postulate and the axiom in being
+        matter of demonstration, whereas they are immediately taken for
+        granted, without demonstration, for the purpose of confirming other
+        things. Now in the discovery of lemmas the best aid is a mental
+        aptitude for it. For we may see many who are quick at solutions and
+        yet do not work by method; thus Cratistus in our time was able to
+        obtain the required result from first principles, and those the fewest
+        possible, but it was his natural gift which helped him to the discovery.
+        <!-- page 134 (PDF 147) -->
+        Nevertheless certain methods have been handed down. The finest is
+        the method which by means of <em>analysis</em> carries the thing sought up to
+        an acknowledged principle, a method which Plato, as they say, communicated
+        to Leodamas<fn>This passage and another from Diogenes Laertius (III. 24, p. 74 ed. Cobet) to the effect
+        that <q>He [Plato] explained (<foreign xml:lang="grc">εἰσηγήσατο</foreign>) to Leodamas of Thasos the method of inquiry by
+        analysis</q> have been commonly understood as ascribing to Plato the <em>invention</em> of the method
+        of analysis; but Tannery points out forcibly (pp. 112, 113) how difficult it is to explain in
+        what Plato's discovery could have consisted if <em>analysis</em> be taken in the sense attributed to it
+        in Pappus, where we can see no more than a series of successive <em>reductions</em> of a problem
+        until it is finally reduced to a known problem. On the other hand, Proclus' words about
+        carrying up the thing sought to <q>an acknowledged principle</q> suggest that what he had in
+        mind was the process described at the end of Book VI of the <pubtitle>Republic</pubtitle> by which the dialectician
+        (unlike the mathematician) uses hypotheses as stepping-stones up to a principle which
+        is not hypothetical, and then is able to descend step by step verifying every one of the
+        hypotheses by which he ascended. This description does not of course refer to mathematical
+        analysis, but it may have given rise to the idea that analysis was Plato's discovery, since
+        <em>analysis</em> and <em>synthesis</em> following each other are related in the same way as the upward and
+        the downward progression in the dialectician's intellectual method. And it may be that
+        Plato's achievement was to observe the importance, from the point of view of logical rigour,
+        of the confirmatory synthesis following analysis, and to regularise in this way and elevate
+        into a completely irrefragable method the partial and uncertain analysis upon which the
+        works of his predecessors depended.</fn>, and by which the latter, too, is said to have
+        discovered many things in geometry. The second is the method of
+        <em>division</em><fn>Here again the successive bipartitions of genera into species such as we find in the
+        <pubtitle>Sophist</pubtitle> and <pubtitle>Republic</pubtitle> have very little to say to geometry, and the very fact that they are here
+        mentioned side by side with analysis suggests that Proclus confused the latter with the
+        philosophical method of <pubtitle>Rep.</pubtitle> VI.</fn>, which divides into its parts the genus proposed for consideration
+        and gives a starting-point for the demonstration by means
+        of the elimination of the other elements in the construction of what is
+        proposed, which method also Plato extolled as being of assistance to
+        all sciences. The third is that by means of the <foreign xml:lang="la">reductio ad absurdum</foreign>,
+        which does not show what is sought directly, but refutes its opposite
+        and discovers the truth incidentally.<rq/>
+    </p>
+    </subsection>
+
+    <!-- Original: 3. -->
+    <subsection xml:id="ch9-section-6-case">
+    <title>Case</title>
+    <p>
+        <lq/>The <term>case</term><fn>Tannery rightly remarks (p. 152) that the subdivision of a theorem or problem into
+        several cases is foreign to the really classic form; the ancients preferred, where necessary, to
+        multiply enunciations. As, however, some omissions necessarily occurred, the writers of
+        lemmas naturally added separate <em>cases</em>, which in some instances found their way into the text.
+        A good example is <xref ref="book-1-propositions-proposition-7" text="custom">Euclid I. 7</xref>, the second case of which, as it appears in our text-books,
+        was interpolated. On the commentary of Proclus on this proposition Th. Taylor rightly
+        remarks that <q>Euclid everywhere avoids a multitude of cases.</q></fn> (<foreign xml:lang="grc">πτῶσις</foreign>),<rq/> Proclus proceeds<fn>Proclus, p. 212, 5<mdash/>11.</fn>, <q>announces different ways
+        of construction and alteration of positions due to the transposition of
+        points or lines or planes or solids. And, in general, all its varieties
+        are seen in the figure, and this is why it is called <em>case</em>, being a transposition
+        in the construction.</q>
+    </p>
+    </subsection>
+
+    <!-- Original: 4. -->
+    <subsection xml:id="ch9-section-6-porism">
+    <title>Porism</title>
+    <p>
+        <lq/>The term <em>porism</em> is used also of certain problems such as the
+        Porisms written by Euclid. But it is specially used when from what
+        has been demonstrated some other theorem is revealed at the same
+        time without our propounding it, which theorem has on this very
+        account been called a <term>porism</term> (corollary) as being a sort of incidental
+        gain arising from the scientific demonstration<fn>Tannery notes however that, so far from distinguishing his corollaries from the conclusions
+        <!-- page 135 (PDF 148) -->
+        of his propositions, Euclid inserts them before the closing words <q>(being) what it
+        was required to do</q> or <q>to prove.</q> In fact the porism-corollary is with Euclid rather a
+        modified form of the regular conclusion than a separate proposition.</fn>.<rq/> Cf. the note on <xref ref="book-1-propositions-proposition-15" text="custom">I. 15</xref>.
+    </p>
+    </subsection>
+
+    <!-- Original: 5. -->
+    <subsection xml:id="ch9-section-6-objection">
+    <title>Objection</title>
+    <p>
+        <lq/>The <term>objection</term> (<foreign xml:lang="grc">ἔνστασις</foreign>) obstructs the whole course of the argument
+        by appearing as an obstacle (or crying <sq>halt,</sq> <foreign xml:lang="grc">ἀπαντῶσα</foreign>) either
+        to the construction or to the demonstration. There is this difference
+        between the <em>objection</em> and the <em>case</em>, that, whereas he who propounds
+        the case has to prove the proposition to be true of it, he who makes
+        the objection does not need to prove anything: on the contrary it is
+        necessary to destroy the objection and to show that its author is
+        saying what is false<fn>Proclus, p. 212, 18<mdash/>23.</fn>.<rq/>
+    </p>
+    <p>
+        That is, in general the <em>objection</em> endeavours to make it appear that
+        the demonstration is not true in every case; and it is then necessary
+        to prove, in refutation of the objection, either that the supposed case
+        is impossible, or that the demonstration <em>is</em> true even for that case. A
+        good instance is afforded by <xref ref="book-1-propositions-proposition-7" text="custom">Eucl. I. 7</xref>. The text-books give a second
+        case which is not in the original text of Euclid. Proclus remarks on
+        the proposition as given by Euclid that the objection may conceivably
+        be raised that what Euclid declares to be impossible may after all be
+        possible in the event of one pair of straight lines falling completely
+        within the other pair. Proclus then refutes the objection by proving
+        the impossibility in that case also. His proof then came to be given
+        in the text-books as part of Euclid's proposition.
+    </p>
+    <p>
+        The <em>objection</em> is one of the technical terms in Aristotle's logic and
+        its nature is explained in the <pubtitle>Prior Analytics</pubtitle><fn><pubtitle>Anal. prior.</pubtitle> II. 26, 69 a 37.</fn>. <q>An <term>objection</term> is a
+        proposition contrary to a proposition.... Objections are of two sorts,
+        general or partial.... For when it is maintained that an attribute
+        belongs to every (member of a class), we object either that it belongs
+        to none (of the class) or that there is some one (member of the class)
+        to which it does not belong.</q>
+    </p>
+    </subsection>
+
+    <!-- Original: 6. -->
+    <subsection xml:id="ch9-section-6-reduction">
+    <title>Reduction</title>
+    <p>
+        This is again an Aristotelian term, explained in the <pubtitle>Prior
+        Analytics</pubtitle><fn><foreign xml:lang="la">ibid.</foreign> II. 25, 69 a 20.</fn>. It is well described by Proclus in the following passage:
+    </p>
+    <p>
+        <lq/><term>Reduction</term> (<foreign xml:lang="grc">ἀπαγωγή</foreign>) is a transition from one problem or theorem
+        to another, the solution or proof of which makes that which is propounded
+        manifest also. For example, after the doubling of the cube
+        had been investigated, they transformed the investigation into another
+        upon which it follows, namely the finding of the two means; and from
+        that time forward they inquired how between two given straight lines
+        two mean proportionals could be discovered. And they say that the
+        first to effect the reduction of difficult constructions was Hippocrates of
+        Chios, who also squared a lune and discovered many other things in
+        geometry, being second to none in ingenuity as regards constructions<fn>Proclus, pp. 212, 24<mdash/>213, 11. This passage has frequently been taken as crediting
+        Hippocrates with the discovery of the method of geometrical reduction: cf. Taylor (Translation
+        of Proclus, II. p. 26), Allman (p. 41 <foreign xml:lang="la">n.</foreign>, 59), Gow (pp. 169, 170). As Tannery remarks
+        (p. 110), if the particular reduction of the duplication problem to that of the two means is
+        <!-- page 136 (PDF 149) -->
+        the first noted in history, it is difficult to suppose that it was really the first; for Hippocrates
+        must have found instances of it in the Pythagorean geometry. Bretschneider, I think, comes
+        nearer the truth when he boldly (p. 99) translates: <q>This reduction <em>of the aforesaid construction</em>
+        is said to have been first given by Hippocrates.</q> The words are <foreign xml:lang="grc">πρῶτον δέ φασι
+        τῶν ἀπορουμένων διαγραμμάτων τὴν ἀπαγωγὴν ποιήσασθαι</foreign>, which must, literally, be translated
+        as in the text above; but, when Proclus speaks vaguely of <q>difficult constructions,</q> he
+        probably means to say simply that <q>this first recorded instance of a reduction of a difficult
+        construction is attributed to Hippocrates.</q></fn>.<rq/>
+    </p>
+    </subsection>
+
+    <!-- Original: 7. -->
+    <subsection xml:id="ch9-section-6-reductio">
+    <title>Reductio ad absurdum</title>
+    <p>
+        This is variously called by Aristotle <lq/><term><foreign xml:lang="la">reductio ad absurdum</foreign></term><rq/> (<foreign xml:lang="grc">ἡ εἰς
+        τὸ ἀδύνατον ἀπαγωγή</foreign>)<fn>Aristotle, <pubtitle>Anal. prior.</pubtitle> I. 7, 29 b 5; I. 44, 50 a 30.</fn>, <lq/><term>proof <foreign xml:lang="la">per impossibile</foreign></term><rq/> (<foreign xml:lang="grc">ἡ διὰ τοῦ ἀδυνάτου
+        δεῖξις</foreign> or <foreign xml:lang="grc">ἀπόδειξις</foreign>)<fn><foreign xml:lang="la">ibid.</foreign> I. 21, 39 b 32; I. 29, 45 a 35.</fn>, <lq/><term>proof leading to the impossible</term><rq/> (<foreign xml:lang="grc">ἡ εἰς τὸ
+        ἀδύνατον ἄγουσα ἀπόδειξις</foreign>)<fn><pubtitle>Anal. post.</pubtitle> I. 24, 85 a 16 etc.</fn>. It is part of <lq/>proof (starting) from a
+        hypothesis<fn><pubtitle>Anal. prior.</pubtitle> I. 13, 40 b 25.</fn><rq/> (<foreign xml:lang="grc">ἐξ ὑποθέσεως</foreign>). <lq/>All (syllogisms) which reach the
+        conclusion <foreign xml:lang="la">per impossibile</foreign> reason out a conclusion which is false, and
+        they prove the original contention (by the method starting) from a
+        hypothesis, when something impossible results from assuming the
+        contradictory of the original contention, as, for example, when it is
+        proved that the diagonal (of a square) is incommensurable because,
+        if it be assumed commensurable, it will follow that odd (numbers)
+        are equal to even (numbers)<fn><pubtitle>Anal. prior.</pubtitle> I. 23, 41 a 24.</fn>.<rq/> Or again, <lq/>proof (leading) to the
+        impossible differs from the direct (<foreign xml:lang="grc">δεικτικῆς</foreign>) in that it assumes what
+        it desires to destroy [namely the hypothesis of the falsity of the
+        conclusion] and then reduces it to something admittedly false, whereas
+        the direct proof starts from premisses admittedly true<fn><foreign xml:lang="la">ibid.</foreign> II. 14, 62 b 29.</fn>.<rq/>
+    </p>
+    <p>
+        Proclus has the following description of the <foreign xml:lang="la">reductio ad absurdum</foreign>.
+        <lq/>Proofs by <foreign xml:lang="la">reductio ad absurdum</foreign> in every case reach a conclusion
+        manifestly impossible, a conclusion the contradictory of which is
+        admitted. In some cases the conclusions are found to conflict with
+        the common notions, or the postulates, or the hypotheses (from which
+        we started); in others they contradict propositions previously established<fn>Proclus, p. 254, 22<mdash/>27.</fn><rq/>...<lq/>Every
+        <foreign xml:lang="la">reductio ad absurdum</foreign> assumes what conflicts with
+        the desired result, then, using that as a basis, proceeds until it arrives
+        at an admitted absurdity, and, by thus destroying the hypothesis,
+        establishes the result originally desired. For it is necessary to understand
+        generally that all mathematical arguments either proceed from
+        the first principles or lead back to them, as Porphyry somewhere says.
+        And those which proceed from the first principles are again of two
+        kinds, for they start either from common notions and the clearness of
+        the self-evident alone, or from results previously proved; while those
+        which lead back to the principles are either by way of assuming the
+        principles or by way of destroying them. Those which assume the
+        principles are called <term>analyses</term>, and the opposite of these are <term>syntheses</term><mdash/>for
+        it is possible to start from the said principles and to proceed in
+        the regular order to the desired conclusion, and this process is <em>synthesis</em><mdash/>while
+        the arguments which would destroy the principles are
+        <!-- page 137 (PDF 150) -->
+        called <term><foreign xml:lang="la">reductiones ad absurdum</foreign></term>. For it is the function of this method
+        to upset something admitted as clear<fn>Proclus, p. 255, 8<mdash/>26.</fn>.<rq/>
+    </p>
+    </subsection>
+
+    <!-- Original: 8. -->
+    <subsection xml:id="ch9-section-6-analysis">
+    <title>Analysis and Synthesis</title>
+    <introduction>
+    <p>
+        It will be seen from the note on Eucl. XIII. 1<!-- XREF: Volume III, note on Book XIII, Proposition 1, not in this book --> that the MSS. of the
+        <pubtitle>Elements</pubtitle> contain definitions of <em>Analysis</em> and <em>Synthesis</em> followed by
+        alternative proofs of XIII. 1<mdash/>5<!-- XREF: Volume III, Book XIII, Propositions 1-5, not in this book --> after that method. The definitions and
+        alternative proofs are interpolated, but they have great historical
+        interest because of the possibility that they represent an ancient
+        method of dealing with these propositions, anterior to Euclid. The
+        propositions give properties of a line cut <q>in extreme and mean ratio,</q>
+        and they are preliminary to the construction and comparison of the
+        five regular solids. Now Pappus, in the section of his <pubtitle>Collection</pubtitle> dealing
+        with the latter subject<fn>Pappus, V. p. 410 sqq.</fn>, says that he will give the comparisons between
+        the five figures, the pyramid, cube, octahedron, dodecahedron and
+        icosahedron, which have equal surfaces, <lq/>not by means of the so-called
+        <em>analytical</em> inquiry, by which some of the ancients worked out the proofs,
+        but by the synthetical method<fn><foreign xml:lang="la">ibid.</foreign> pp. 410, 27<mdash/>412, 2.</fn>....<rq/> The conjecture of Bretschneider
+        that the matter interpolated in Eucl. XIII. is a survival of investigations
+        due to Eudoxus has at first sight much to commend it<fn>Bretschneider, p. 168. See however Heiberg's recent suggestion (<articletitle>Paralipomena zu
+        Euklid</articletitle> in <pubtitle>Hermes</pubtitle>, XXXVIII., 1903) that the author was Heron. The suggestion is based
+        on a comparison with the remarks on analysis and synthesis quoted from Heron by an-Nairīzī<!-- The marks over the i's are too faint to see on the page (PDF 150); written as elsewhere in the book. -->
+        (ed. Curtze, p. 89) at the beginning of his commentary on Eucl. Book II. On the whole,
+        this suggestion commends itself to me more than that of Bretschneider.</fn>. In the
+        first place, we are told by Proclus that Eudoxus <lq/>greatly added to
+        the number of the theorems which Plato originated regarding <em>the
+        section</em>, and employed in them the method of analysis<fn>Proclus, p. 67, 6.</fn>.<rq/> It is obvious
+        that <q><em>the section</em></q> was some particular section which by the time of
+        Plato had assumed great importance; and the one section of which
+        this can safely be said is that which was called the <q><term>golden section</term>,</q>
+        namely, the division of a straight line in extreme and mean ratio
+        which appears in <xref ref="book-2-propositions-proposition-11" text="custom">Eucl. II. 11</xref> and is therefore most probably Pythagorean.
+        Secondly, as Cantor points out<fn>Cantor, <pubtitle>Gesch. d. Math.</pubtitle> <m>\text{I}_3</m>, p. 241.</fn>, Eudoxus was the founder
+        of the theory of proportions in the form in which we find it in Euclid
+        V., VI.<!-- XREF: Volume II, Books V and VI, not in this book -->, and it was no doubt through meeting, in the course of his
+        investigations, with proportions not expressible by whole numbers
+        that he came to realise the necessity for a new theory of proportions
+        which should be applicable to incommensurable as well as commensurable
+        magnitudes. The <q>golden section</q> would furnish such a case.
+        And it is even mentioned by Proclus in this connexion. He is
+        explaining<fn>Proclus, p. 60, 7<mdash/>9.</fn> that it is only in arithmetic that all quantities bear
+        <q>rational</q> ratios (<foreign xml:lang="grc">ῥητὸς λόγος</foreign>) to one another, while in geometry there
+        are <q>irrational</q> ones (<foreign xml:lang="grc">ἄρρητος</foreign>) as well. <lq/>Theorems about sections
+        like those in Euclid's second Book are common to both [arithmetic
+        and geometry] <em>except that in which the straight line is cut in extreme
+        and mean ratio</em><fn><foreign xml:lang="la">ibid.</foreign> p. 60, 16<mdash/>19.</fn>.<rq/>
+    </p>
+    <p>
+        <!-- page 138 (PDF 151) -->
+        The definitions of <em>Analysis</em> and <em>Synthesis</em> interpolated in Eucl.
+        XIII.<!-- XREF: Volume III, Book XIII, not in this book --> are as follows (I adopt the reading of B and V, the only intelligible
+        one, for the second).
+    </p>
+    <!-- The words "Analysis" and "Synthesis" in the two definitions, and "Analysis" and "synthesis" at the start of Pappus' second and third paragraphs, are printed in a heavier type (PDF 151). -->
+    <p>
+        <lq/><term>Analysis</term> is an assumption of that which is sought as if it were
+        admitted <angles>and the passage</angles> through its consequences to something
+        admitted (to be) true.
+    </p>
+    <p>
+        <lq/><term>Synthesis</term> is an assumption of that which is admitted <angles>and the
+        passage</angles> through its consequences to the finishing or attainment of
+        what is sought.<rq/>
+    </p>
+    <p>
+        The language is by no means clear and has, at the best, to be
+        filled out.
+    </p>
+    <p>
+        Pappus has a fuller account<fn>Pappus, VII. pp. 634<mdash/>6.</fn>:
+    </p>
+    <p>
+        <lq/>The so-called <foreign xml:lang="grc">ἀναλυόμενος</foreign> (<sq>Treasury of Analysis</sq>) is, to put it
+        shortly, a special body of doctrine provided for the use of those who,
+        after finishing the ordinary Elements, are desirous of acquiring the
+        power of solving problems which may be set them involving (the
+        construction of) lines, and it is useful for this alone. It is the work
+        of three men, Euclid the author of the Elements, Apollonius of Perga,
+        and Aristaeus the elder, and proceeds by way of analysis and synthesis.
+    </p>
+    <p>
+        <lq/><term>Analysis</term> then takes that which is sought as if it were admitted
+        and passes from it through its successive consequences to something
+        which is admitted as the result of synthesis: for in analysis we assume
+        that which is sought as if it were (already) done (<foreign xml:lang="grc">γεγονός</foreign>), and we
+        inquire what it is from which this results, and again what is the antecedent
+        cause of the latter, and so on, until by so retracing our steps
+        we come upon something already known or belonging to the class of
+        first principles, and such a method we call analysis as being solution
+        backwards (<foreign xml:lang="grc">ἀνάπαλιν λύσιν</foreign>).
+    </p>
+    <p>
+        <lq/>But in <term>synthesis</term>, reversing the process, we take as already done
+        that which was last arrived at in the analysis and, by arranging in
+        their natural order as consequences what were before antecedents,
+        and successively connecting them one with another, we arrive finally
+        at the construction of what was sought; and this we call synthesis.
+    </p>
+    <p>
+        <lq/>Now analysis is of two kinds, the one directed to searching for
+        the truth and called <term>theoretical</term>, the other directed to finding what we
+        are told to find and called <term>problematical</term>. (1) In the <em>theoretical</em> kind
+        we assume what is sought as if it were existent and true, after which
+        we pass through its successive consequences, as if they too were true
+        and established by virtue of our hypothesis, to something admitted:
+        then (<em>a</em>), if that something admitted is true, that which is sought will
+        also be true and the proof will correspond in the reverse order to the
+        analysis, but (<em>b</em>), if we come upon something admittedly false, that
+        which is sought will also be false. (2) In the <em>problematical</em> kind we
+        assume that which is propounded as if it were known, after which we
+        pass through its successive consequences, taking them as true, up to
+        something admitted: if then (<em>a</em>) what is admitted is possible and
+        obtainable, that is, what mathematicians call <em>given</em>, what was originally
+        proposed will also be possible, and the proof will again correspond in
+        <!-- page 139 (PDF 152) -->
+        reverse order to the analysis, but if (<em>b</em>) we come upon something
+        admittedly impossible, the problem will also be impossible.<rq/>
+    </p>
+    <p>
+        The ancient Analysis has been made the subject of careful studies
+        by several writers during the last half-century, the most complete
+        being those of Hankel, Duhamel and Zeuthen; others by Ofterdinger
+        and Cantor should also be mentioned<fn>Hankel, <pubtitle>Zur Geschichte der Mathematik in Alterthum und Mittelalter</pubtitle>, 1874, pp. 137<mdash/>150;
+        Duhamel, <pubtitle>Des méthodes dans les sciences de raisonnement</pubtitle>, Part I., 3 ed., Paris, 1885, pp. 39<mdash/>68;
+        Zeuthen, <pubtitle>Geschichte der Mathematik im Altertum und Mittelalter</pubtitle>, 1896, pp. 92<mdash/>104<!-- The second figure of "92" is worn (PDF 152); it may be 1. -->;
+        Ofterdinger, <pubtitle>Beiträge zur Geschichte der griechischen Mathematik</pubtitle>, Ulm, 1860; Cantor,
+        <pubtitle>Geschichte der Mathematik</pubtitle>, <m>\text{I}_3</m>, pp. 220<mdash/>2.<!-- The subscript after Cantor's "I" is worn (PDF 152); read as 3, as in Heath's other references to Cantor's third edition. --></fn>.
+    </p>
+    <p>
+        The method is as follows. It is required, let us say, to prove that
+        a certain proposition A is true. We assume as a hypothesis that A
+        is true and, starting from this we find that, if A is true, a certain
+        other proposition B is true; if B is true, then C; and so on until
+        we arrive at a proposition K which is <em>admittedly</em> true. The object
+        of the method is to enable us to infer, in the reverse order, that, since
+        K is true, the proposition A originally assumed is true. Now
+        Aristotle had already made it clear that false hypotheses might lead
+        to a conclusion which is true. There is therefore a possibility of error
+        unless a certain precaution is taken. While, for example, B may be a
+        necessary consequence of A, it may happen that A is not a necessary
+        consequence of B. Thus, in order that the reverse inference from the
+        truth of K that A is true may be logically justified, it is necessary
+        that each step in the chain of inferences should be unconditionally
+        convertible. As a matter of fact, a very large number of theorems in
+        elementary geometry are unconditionally convertible, so that in practice
+        the difficulty in securing that the successive steps shall be convertible
+        is not so great as might be supposed. But care is always necessary.
+        For example, as Hankel says<fn>Hankel, p. 139.</fn>, a proposition may not be unconditionally
+        convertible in the form in which it is generally quoted.
+        Thus the proposition <q>The vertices of all triangles having a common
+        base and constant vertical angle lie on a circle</q> cannot be converted
+        into the proposition that <q>All triangles with common base and vertices
+        lying on a circle have a constant vertical angle</q>; for this is only true
+        if the further conditions are satisfied (1) that the circle passes through
+        the extremities of the common base and (2) that only that part of the
+        circle is taken as the locus of the vertices which lies on <em>one</em> side of the
+        base. If these conditions are added, the proposition is unconditionally
+        convertible. Or again, as Zeuthen remarks<fn>Zeuthen, p. 103.</fn>, K may be obtained by
+        a series of inferences in which A or some other proposition in the
+        series is only <em>apparently</em> used; this would be the case e.g. when the
+        method of modern algebra is being employed and the expressions on
+        each side of the sign of equality have been inadvertently multiplied
+        by some composite magnitude which is in reality equal to zero.
+    </p>
+    <p>
+        Although the above extract from Pappus does not make it clear
+        that each step in the chain of argument must be convertible in the
+        case taken, he almost implies this in the second part of the definition
+        of Analysis where, instead of speaking of the consequences B, C...
+        <!-- page 140 (PDF 153) -->
+        successively following from A, he suddenly changes the expression
+        and says that we inquire <em>what it is</em> (B) <em>from which</em> A <em>follows</em> (A being
+        thus the consequence of B, instead of the reverse), and then what
+        (viz. C) is the antecedent cause of B; and in practice the Greeks
+        secured what was wanted by always insisting on the <em>analysis</em> being
+        confirmed by subsequent <em>synthesis</em>, that is, they laboriously worked
+        backwards the whole way from K to A, reversing the order of the
+        analysis, which process would undoubtedly bring to light any flaw
+        which had crept into the argument through the accidental neglect of
+        the necessary precautions.
+    </p>
+    </introduction>
+
+    <!-- Original: unnumbered italic run-in heading, page 140 (PDF 153) -->
+    <subsubsection xml:id="ch9-section-6-analysis-reductio">
+    <title><foreign xml:lang="la">Reductio ad absurdum</foreign> a variety of analysis</title>
+    <p>
+        In the process of analysis starting from the hypothesis that a
+        proposition A is true and passing through B, C... as successive consequences
+        we may arrive at a proposition K which, instead of being
+        admittedly true, is either admittedly false or the contradictory of the
+        original hypothesis A or of some one or more of the propositions B, C...
+        intermediate between A and K. Now correct inference from a true
+        proposition cannot lead to a false proposition; and in this case therefore
+        we may at once conclude, without any inquiry whether the
+        various steps in the argument are convertible or not, that the hypothesis
+        A is false, for, if it were true, all the consequences correctly
+        inferred from it would be true and no incompatibility could arise.
+        This method of proving that a given hypothesis is <em>false</em> furnishes an
+        indirect method of proving that a given hypothesis A is <em>true</em>, since we
+        have only to take the <em>contradictory</em> of A and to prove that it is false.
+        This is the method of <foreign xml:lang="la">reductio ad absurdum</foreign>, which is therefore a variety
+        of analysis. The contradictory of A, or not-A, will generally include
+        more than one case and, in order to prove its falsity, each of the cases
+        must be separately disposed of: e.g., if it is desired to prove that a
+        certain part of a figure is <em>equal</em> to some other part, we take separately
+        the hypotheses (1) that it is <em>greater</em>, (2) that it is <em>less</em>, and prove
+        that each of these hypotheses leads to a conclusion either admittedly
+        false or contradictory to the hypothesis itself or to some one of its
+        consequences.
+    </p>
+    </subsubsection>
+
+    <!-- Original: unnumbered bold run-in heading, page 140 (PDF 153) -->
+    <subsubsection xml:id="ch9-section-6-analysis-problems">
+    <title>Analysis as applied to problems</title>
+    <p>
+        It is in relation to problems that the ancient analysis has the
+        greatest significance, because it was the one general method which
+        the Greeks used for solving all <q>the more abstruse problems</q> (<foreign xml:lang="grc">τὰ
+        ἀσαφέστερα τῶν προβλημάτων</foreign>)<fn>Proclus, p. 242, 16, 17.</fn>.
+    </p>
+    <p>
+        We have, let us suppose, to construct a figure satisfying a certain
+        set of conditions. If we are to proceed at all methodically and not
+        by mere guesswork, it is first necessary to <q>analyse</q> those conditions.
+        To enable this to be done we must get them clearly in our minds,
+        which is only possible by assuming all the conditions to be actually
+        fulfilled, in other words, by supposing the problem solved. Then we
+        have to transform those conditions, by all the means which practice in
+        such cases has taught us to employ, into other conditions which are
+        necessarily fulfilled if the original conditions are, and to continue this
+        <!-- page 141 (PDF 154) -->
+        transformation until we at length arrive at conditions which we
+        are in a position to satisfy<fn>Zeuthen, p. 93.</fn>. In other words, we must arrive at
+        some relation which enables us to <em>construct</em> a particular part of
+        the figure which, it is true, has been hypothetically assumed and
+        even drawn, but which nevertheless really requires to be <em>found</em> in
+        order that the problem may be solved. From that moment the
+        particular part of the figure becomes one of the <em>data</em>, and a fresh
+        relation has to be found which enables a fresh part of the figure
+        to be determined by means of the original data and the new one
+        together. When this is done, the second new part of the figure also
+        belongs to the data; and we proceed in this way until all the parts
+        of the required figure are found<fn>Hankel, p. 141.</fn>. The first part of the analysis
+        down to the point of discovery of a relation which enables
+        us to say that a certain new part of the figure not belonging
+        to the original data is <em>given</em>, Hankel calls the <term>transformation</term>; the
+        second part, in which it is proved that all the remaining parts of
+        the figure are <q>given,</q> he calls the <term>resolution</term>. Then follows the
+        <em>synthesis</em>, which also consists of two parts, (1) the <term>construction</term>, in
+        the order in which it has to be actually carried out, and in general
+        following the course of the second part of the analysis, the <em>resolution</em>;
+        (2) the <term>demonstration</term> that the figure obtained does satisfy all the given
+        conditions, which follows the steps of the first part of the analysis,
+        the <em>transformation</em>, but in the reverse order. The second part of
+        the analysis, the <em>resolution</em>, would be much facilitated and shortened
+        by the existence of a systematic collection of <em>Data</em> such as Euclid's
+        book bearing that title, consisting of propositions proving that, if
+        in a figure certain parts or relations are <em>given</em>, other parts or relations
+        are also <em>given</em>. As regards the first part of the analysis, the <em>transformation</em>,
+        the usual rule applies that every step in the chain must
+        be unconditionally convertible; and any failure to observe this
+        condition will be brought to light by the subsequent synthesis.
+        The second part, the <em>resolution</em>, can be directly turned into the
+        <em>construction</em> since that only is <em>given</em> which can be constructed by
+        the means provided in the <pubtitle>Elements</pubtitle>.
+    </p>
+    <p>
+        It would be difficult to find a better illustration of the above than
+        the example chosen by Hankel from Pappus<fn>Pappus, VII. pp. 830<mdash/>2.</fn>.
+    </p>
+    <p>
+        <em>Given a circle</em> ABC <em>and two points</em> D, E <em>external to it, to draw
+        straight lines</em> DB, EB <em>from</em> D, E <em>to a point</em> B <em>on the circle such that,
+        if</em> DB, EB <em>produced meet the circle again in</em> C, A, AC <em>shall be parallel
+        to</em> DE.
+    </p>
+    <!-- In the statement of the problem the letters are upright capitals, as in the prose of this section; in the analysis and synthesis that follow they are italic, and are written as mathematics. -->
+    <paragraphs xml:id="ch9-section-6-analysis-example-analysis">
+    <title>Analysis</title>
+    <p>
+        Suppose the problem solved and the tangent at <m>A</m> drawn, meeting
+        <m>ED</m> produced in <m>F</m>.
+    </p>
+    <p>
+        (Part I. <em>Transformation</em>.)
+    </p>
+    <p>
+        Then, since <m>AC</m> is parallel to <m>DE</m>, the angle at <m>C</m> is equal to the
+        angle <m>CDE</m>.
+    </p>
+    <p>
+        But, since <m>FA</m> is a tangent, the angle at <m>C</m> is equal to the angle <m>FAE</m>.
+    </p>
+    <p>
+        Therefore the angle <m>FAE</m> is equal to the angle <m>CDE</m>, whence <m>A</m>,
+        <m>B</m>, <m>D</m>, <m>F</m> are concyclic.
+    </p>
+    <!-- page 142 (PDF 155) -->
+    <figure xml:id="ch9-figure-analysis-example">
+        <caption/>
+        <image source="ch9-figure-1" width="40%">
+            <description><p>A circle through points A, C at the top and B lower right. The chord AC is horizontal. A horizontal line below the circle carries the points F, D, E from left to right. F is joined to A, which is the tangent at A; A is joined through B to E; D is joined through B to C.</p></description>
+        </image>
+    </figure>
+    <p>
+        Therefore the rectangle <m>AE, EB</m> is equal to the rectangle <m>FE,
+        ED</m>.
+    </p>
+    <p>
+        (Part II. <em>Resolution</em>.)
+    </p>
+    <p>
+        But the rectangle <m>AE, EB</m> is given,
+        because it is equal to the square on the
+        tangent from <m>E</m>.
+    </p>
+    <p>
+        Therefore the rectangle <m>FE, ED</m> is
+        given;
+        and, since <m>ED</m> is given, <m>FE</m> is given (in
+        length). [<pubtitle>Data</pubtitle>, 57.]
+    </p>
+    <p>
+        But <m>FE</m> is given in position also, so
+        that <m>F</m> is also given. [<pubtitle>Data</pubtitle>, 27.]
+    </p>
+    <p>
+        Now <m>FA</m> is the tangent from a given point <m>F</m> to a circle <m>ABC</m>
+        given in position;
+        therefore <m>FA</m> is given in position and magnitude. [<pubtitle>Data</pubtitle>, 90.]
+    </p>
+    <p>
+        And <m>F</m> is given; therefore <m>A</m> is given.
+    </p>
+    <p>
+        But <m>E</m> is also given; therefore the straight line <m>AE</m> is given in
+        position. [<pubtitle>Data</pubtitle>, 26.]
+    </p>
+    <p>
+        And the circle <m>ABC</m> is given in position;
+        therefore the point <m>B</m> is also given. [<pubtitle>Data</pubtitle>, 25.]
+    </p>
+    <p>
+        But the points <m>D</m>, <m>E</m> are also given;
+        therefore the straight lines <m>DB</m>, <m>BE</m> are also given in position.
+    </p>
+    </paragraphs>
+    <paragraphs xml:id="ch9-section-6-analysis-example-synthesis">
+    <title>Synthesis</title>
+    <p>
+        (Part I. <em>Construction</em>.)
+    </p>
+    <p>
+        Suppose the circle <m>ABC</m> and the points <m>D</m>, <m>E</m> given.
+    </p>
+    <p>
+        Take a rectangle contained by <m>ED</m> and by a certain straight
+        line <m>EF</m> equal to the square on the tangent to the circle from <m>E</m>.
+    </p>
+    <p>
+        From <m>F</m> draw <m>FA</m> touching the circle in <m>A</m>; join <m>ABE</m> and then
+        <m>DB</m>, producing <m>DB</m> to meet the circle at <m>C</m>. Join <m>AC</m>.
+    </p>
+    <p>
+        I say then that <m>AC</m> is parallel to <m>DE</m>.
+    </p>
+    <p>
+        (Part II. <em>Demonstration</em>.)
+    </p>
+    <p>
+        Since, by hypothesis, the rectangle <m>FE, ED</m> is equal to the square
+        on the tangent from <m>E</m>, which again is equal to the rectangle <m>AE, EB</m>,
+        the rectangle <m>AE, EB</m> is equal to the rectangle <m>FE, ED</m>.
+    </p>
+    <p>
+        Therefore <m>A</m>, <m>B</m>, <m>D</m>, <m>F</m> are concyclic,
+        whence the angle <m>FAE</m> is equal to the angle <m>BDE</m>.
+    </p>
+    <p>
+        But the angle <m>FAE</m> is equal to the angle <m>ACB</m> in the alternate
+        segment;
+        therefore the angle <m>ACB</m> is equal to the angle <m>BDE</m>.
+    </p>
+    <p>
+        Therefore <m>AC</m> is parallel to <m>DE</m>.
+    </p>
+    <p>
+        In cases where a <foreign xml:lang="grc">διορισμός</foreign> is necessary, i.e. where a solution is
+        only possible under certain conditions, the analysis will enable those
+        conditions to be ascertained. Sometimes the <foreign xml:lang="grc">διορισμός</foreign> is stated and
+        proved at the end of the analysis, e.g. in Archimedes, <pubtitle>On the Sphere
+        and Cylinder</pubtitle>, II. 7; sometimes it is stated in that place and the proof
+        postponed till after the end of the synthesis, e.g. in the solution of
+        the problem subsidiary to <pubtitle>On the Sphere and Cylinder</pubtitle>, II. 4, preserved
+        in Eutocius' commentary on that proposition. The analysis should
+        also enable us to determine the number of solutions of which the
+        problem is susceptible.
+    </p>
+    </paragraphs>
+    </subsubsection>
+    </subsection>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="ch9-section-7">
+    <title>The definitions</title>
+    <!-- page 143 (PDF 156) -->
+    <!-- Original: unnumbered bold run-in heading, page 143 (PDF 156) -->
+    <paragraphs xml:id="ch9-section-7-general">
+    <title>General. <q>Real</q> and <q>Nominal</q> Definitions</title>
+    <p>
+        It is necessary, says Aristotle, whenever any one treats of any
+        whole subject, to divide the genus into its primary constituents, those
+        which are indivisible in species respectively: e.g. number must be
+        divided into triad and dyad; then an attempt must be made in this
+        way to obtain definitions, e.g. of a straight line, of a circle, and of
+        a right angle<fn><pubtitle>Anal. post.</pubtitle> II. 13, 96 b 15.</fn>.
+    </p>
+    <p>
+        The word for definition is <foreign xml:lang="grc">ὅρος</foreign>. The original meaning of this
+        word seems to have been <q>boundary,</q> <q>landmark.</q> Then we have
+        it in Plato and Aristotle in the sense of standard or determining
+        principle (<q><foreign xml:lang="la">id quo alicuius rei natura constituitur vel definitur</foreign>,</q>
+        <pubtitle>Index Aristotelicus</pubtitle>)<fn>Cf. <pubtitle>De anima</pubtitle>, I. 2, 404 a 9, where <q>breathing</q> is spoken of as the <foreign xml:lang="grc">ὅρος</foreign> of <q>life,</q> and
+        the many passages in the <pubtitle>Politics</pubtitle> where the word is used to denote that which gives its
+        <em>special character</em> to the several forms of government (virtue being the <foreign xml:lang="grc">ὅρος</foreign> of aristocracy,
+        wealth of oligarchy, liberty of democracy, 1294 a 10); Plato, <pubtitle>Republic</pubtitle>, VIII. 551 C.</fn>; and closely connected with this is the sense of
+        <em>definition</em>. Aristotle uses both <foreign xml:lang="grc">ὅρος</foreign> and <foreign xml:lang="grc">ὁρισμός</foreign> for definition, the
+        former occurring more frequently in the <pubtitle>Topics</pubtitle>, the latter in the
+        <pubtitle>Metaphysics</pubtitle>.
+    </p>
+    <p>
+        Let us now first be clear as to what a definition does <em>not</em> do.
+        There is nothing in connexion with definitions which Aristotle takes
+        more pains to emphasise than that a definition asserts nothing as to
+        the <em>existence</em> or <em>non-existence</em> of the thing defined. It is an answer
+        to the question <em>what</em> a thing is (<foreign xml:lang="grc">τί ἐστι</foreign>), and does not say <em>that</em> it
+        is (<foreign xml:lang="grc">ὅτι ἔστι</foreign>). The <em>existence</em> of the various things defined has to be
+        <em>proved</em>, except in the case of a few primary things in each science,
+        the existence of which is indemonstrable and must be <em>assumed</em> among
+        the first principles of each science; e.g. points and lines in geometry
+        must be <em>assumed</em> to exist, but the existence of everything else must
+        be <em>proved</em>. This is stated clearly in the long passage quoted above
+        under <xref ref="ch9-p-first-principles-passage" text="custom">First Principles</xref><fn><pubtitle>Anal. post.</pubtitle> I. 10, 76 a 31 sqq.</fn>. It is reasserted in such passages as the
+        following. <lq/>The (answer to the question) <em>what is a man</em> and <em>the
+        fact that a man exists</em> are different things<fn><foreign xml:lang="la">ibid.</foreign> II. 7, 92 b 10.</fn>.<rq/> <lq/>It is clear that, even
+        according to the view of definitions now current, those who define
+        things do not prove that they exist<fn><foreign xml:lang="la">ibid.</foreign> 92 b 19.</fn>.<rq/> <lq/>We say that it is by
+        <em>demonstration</em> that we must show that everything exists, except
+        essence (<foreign xml:lang="grc">εἰ μὴ οὐσία εἴη</foreign>). But the <em>existence</em> of a thing is never
+        essence; for the <em>existent</em> is not a genus. Therefore there must be
+        demonstration that a thing exists. Thus, <em>what is meant by triangle</em>
+        the geometer assumes, but that it exists he has to prove<fn><foreign xml:lang="la">ibid.</foreign> 92 b 12 sqq.</fn>.<rq/> <lq/>Anterior
+        knowledge of two sorts is necessary: for it is necessary to presuppose,
+        with regard to some things, that they <em>exist</em>; in other cases it is
+        necessary to understand <em>what</em> the thing described is, and in other
+        cases it is necessary to do both. Thus, with the fact that one of two
+        contradictories must be true, we must know that it exists (is true);
+        <!-- page 144 (PDF 157) -->
+        of the triangle we must know that it means such and such a thing; of
+        the unit we must know both what it means and that it exists<fn><pubtitle>Anal. post.</pubtitle> I. 1, 71 a 11 sqq.</fn>.<rq/> What
+        is here so much insisted on is the very fact which Mill pointed out
+        in his discussion of earlier views of Definitions, where he says that
+        the so-called <term>real</term> definitions or definitions of <em>things</em> do not constitute
+        a different kind of definition from <term>nominal</term> definitions, or definitions
+        of <em>names</em>; the former is simply the latter <em>plus</em> something else, namely
+        a covert assertion that the thing defined exists. <lq/>This covert assertion
+        is not a definition but a postulate. The definition is a mere identical
+        proposition which gives information only about the use of language,
+        and from which no conclusion affecting matters of fact can possibly
+        be drawn. The accompanying postulate, on the other hand, affirms
+        a fact which may lead to consequences of every degree of importance.
+        It affirms the actual or possible existence of Things possessing the
+        combination of attributes set forth in the definition: and this, if true,
+        may be foundation sufficient on which to build a whole fabric of
+        scientific truth<fn>Mill's <pubtitle>System of Logic</pubtitle>, Bk. I. ch. viii.</fn>.<rq/> This statement really adds nothing to Aristotle's
+        doctrine<fn>It is true that it was in opposition to <q>the ideas of most of the <em>Aristotelian logicians</em></q>
+        (rather than of Aristotle himself) that Mill laid such stress on his point of view. Cf. his
+        observation: <q>We have already made, and shall often have to repeat, the remark, that the
+        philosophers who overthrew Realism by no means got rid of the consequences of Realism,
+        but retained long afterwards, in their own philosophy, numerous propositions which could
+        only have a rational meaning as part of a Realistic system. It had been handed down from
+        Aristotle, and probably from earlier times, as an obvious truth, that the science of geometry
+        is deduced from definitions. This, so long as a definition was considered to be a proposition
+        <sq>unfolding the nature of the thing,</sq> did well enough. But Hobbes followed and rejected
+        utterly the notion that a definition declares the nature of the thing, or does anything but
+        state the meaning of a name; yet he continued to affirm as broadly as any of his predecessors
+        that the <foreign xml:lang="grc">ἀρχαί</foreign>, <foreign xml:lang="la">principia</foreign>, or original premisses of mathematics, and even of all science, are
+        definitions; producing the singular paradox that systems of scientific truth, nay, all truths
+        whatever at which we arrive by reasoning, are deduced from the arbitrary conventions of
+        mankind concerning the signification of words.</q> Aristotle was guilty of no such paradox;
+        on the contrary, he exposed it as plainly as did Mill.</fn>: it has even the slight disadvantage, due to the use of
+        the word <q>postulate</q> to describe <q>the covert assertion</q> in all cases,
+        of not definitely pointing out that there are cases where existence
+        has to be <em>proved</em> as distinct from those where it must be <em>assumed</em>.
+        It is true that the existence of a definiend may have to be taken
+        for granted provisionally until the time comes for proving it; but,
+        so far as regards any case where existence must be proved sooner
+        or later, the provisional assumption would be for Aristotle, not a
+        <em>postulate</em>, but a <em>hypothesis</em>. In modern times, too, Mill's account of
+        the true distinction between <em>real</em> and <em>nominal</em> definitions had been
+        fully anticipated by Saccheri<fn>This has been fully brought out in two papers by G. Vailati, <articletitle>La teoria Aristotelica della
+        definizione</articletitle> (<pubtitle>Rivista di Filosofia e scienze affini</pubtitle>, 1903), and <articletitle>Di un' opera dimenticata del
+        P. Gerolamo Saccheri</articletitle> (<q>Logica Demonstrativa,</q> 1697) (in <pubtitle>Rivista Filosofica</pubtitle>, 1903).</fn>, the editor of <pubtitle>Euclides ab omni naevo
+        vindicatus</pubtitle> (1733), famous in the history of non-Euclidean geometry.
+        In his <pubtitle>Logica Demonstrativa</pubtitle> (to which he also refers in his Euclid)
+        Saccheri lays down the clear distinction between what he calls <term><foreign xml:lang="la">definitiones
+        quid nominis</foreign></term> or <term><foreign xml:lang="la">nominales</foreign></term>, and <term><foreign xml:lang="la">definitiones quid rei</foreign></term> or <term><foreign xml:lang="la">reales</foreign></term>,
+        namely that the former are only intended to explain the meaning
+        <!-- page 145 (PDF 158) -->
+        that is to be attached to a given term, whereas the latter, besides
+        declaring the meaning of a word, affirm at the same time the existence
+        of the thing defined or, in geometry, the possibility of constructing it.
+        The <foreign xml:lang="la">definitio quid nominis</foreign> becomes a <foreign xml:lang="la">definitio quid rei</foreign> <lq/>by means of a
+        <em>postulate</em>, or when we come to the question whether the thing <em>exists</em> and
+        it is answered affirmatively<fn><q><foreign xml:lang="la">Definitio <em>quid nominis</em> nata est evadere definitio <em>quid rei</em> per <em>postulatum</em> vel dum
+        venitur ad quaestionem <em>an est</em> et respondetur affirmative.</foreign></q></fn>.<rq/> <foreign xml:lang="la">Definitiones quid nominis</foreign> are in themselves
+        quite arbitrary, and neither require nor are capable of proof;
+        they are merely provisional and are only intended to be turned as
+        quickly as possible into <foreign xml:lang="la">definitiones quid rei</foreign>, either (1) by means of
+        a postulate in which it is asserted or conceded that what is defined
+        exists or can be constructed, e.g. in the case of <em>straight lines</em> and
+        <em>circles</em>, to which Euclid's first three postulates refer, or (2) by
+        means of a demonstration reducing the construction of the figure
+        defined to the successive carrying-out of a certain number of those
+        elementary constructions, the possibility of which is <em>postulated</em>. Thus
+        <foreign xml:lang="la">definitiones quid rei</foreign> are in general obtained as the result of a series of
+        demonstrations. Saccheri gives as an instance the construction of a
+        square in <xref ref="book-1-propositions-proposition-46" text="custom">Euclid I. 46</xref>. Suppose that it is objected that Euclid had
+        no right to define a square, as he does at the beginning of the Book,
+        when it was not certain that such a figure exists in nature; the
+        objection, he says, could only have force if, before proving and making
+        the construction, Euclid had assumed the aforesaid figure as given.
+        That Euclid is not guilty of this error is clear from the fact that
+        he never presupposes the existence of the square as defined until
+        after <xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>.
+    </p>
+    <p>
+        Confusion between the <em>nominal</em> and the <em>real</em> definition as thus described,
+        i.e. the use of the former in demonstration before it has been
+        turned into the latter by the necessary proof that the thing defined
+        exists, is according to Saccheri one of the most fruitful sources of
+        illusory demonstration, and the danger is greater in proportion to
+        the <q>complexity</q> of the definition, i.e. the number and variety of
+        the attributes belonging to the thing defined. For the greater is the
+        possibility that there may be among the attributes some that are
+        <em>incompatible</em>, i.e. the simultaneous presence of which in a given figure
+        can be proved, by means of <em>other</em> postulates etc. forming part of the
+        basis of the science, to be impossible.
+    </p>
+    <p>
+        The same thought is expressed by Leibniz also. <q>If,</q> he says,
+        <lq/>we give any definition, and it is not clear from it that the idea, which
+        we ascribe to the thing, is possible, we cannot rely upon the demonstrations
+        which we have derived from that definition, because, if that
+        idea by chance involves a contradiction, it is possible that even contradictories
+        may be true of it at one and the same time, and thus our
+        demonstrations will be useless. Whence it is clear that definitions
+        are not arbitrary. And this is a secret which is hardly sufficiently
+        known<fn><pubtitle>Opuscules et fragments inédits de Leibniz</pubtitle>, Paris, Alcan, 1903, p. 431. Quoted by Vailati.</fn>.<rq/> Leibniz' favourite illustration was the <q>regular polyhedron
+        with ten faces,</q> the impossibility of which is not obvious at first sight.
+    </p>
+    <p>
+        <!-- page 146 (PDF 159) -->
+        It need hardly be added that, speaking generally, Euclid's definitions,
+        and his use of them, agree with the doctrine of Aristotle
+        that the definitions themselves say nothing as to the existence of the
+        things defined, but that the existence of each of them must be
+        proved or (in the case of the <q>principles</q>) <em>assumed</em>. In geometry,
+        says Aristotle, the existence of points and lines only must be assumed,
+        the existence of the rest being proved. Accordingly Euclid's
+        first three postulates declare the possibility of constructing straight
+        lines and circles (the only <q>lines</q> except straight lines used in the
+        <pubtitle>Elements</pubtitle>). Other things are defined and afterwards constructed and
+        proved to exist: e.g. in <xref ref="book-1-definitions-definition-20" text="custom">Book I., Def. 20</xref>, it is explained what is meant
+        by an equilateral triangle; then (<xref ref="book-1-propositions-proposition-1" text="custom">I. 1</xref>) it is proposed to construct it,
+        and, when constructed, it is proved to agree with the definition.
+        When a square is defined (<xref ref="book-1-definitions-definition-22" text="custom">I. Def. 22</xref>), the question whether such a
+        thing really exists is left open until, in <xref ref="book-1-propositions-proposition-46" text="custom">I. 46</xref>, it is proposed to construct
+        it and, when constructed, it is proved to satisfy the definition<fn>Trendelenburg, <pubtitle>Elementa Logices Aristoteleae</pubtitle>, § 50.</fn>.
+        Similarly with the right angle (<xref ref="book-1-definitions-definition-10" text="custom">I. Def. 10</xref>, and <xref ref="book-1-propositions-proposition-11" text="custom">I. 11</xref>) and parallels
+        (<xref ref="book-1-definitions-definition-23" text="custom">I. Def. 23</xref>, and <xref ref="book-1-propositions-proposition-27" text="custom">I. 27<mdash/>29</xref>). The greatest care is taken to exclude
+        mere presumption and imagination. The transition from the subjective
+        definition of names to the objective definition of things is
+        made, in geometry, by means of <em>constructions</em> (the first principles of
+        which are postulated), as in other sciences it is made by means of
+        experience<fn>Trendelenburg, <pubtitle>Erläuterungen zu den Elementen der aristotelischen Logik</pubtitle>, 3 ed. p. 107.
+        On construction as proof of existence in ancient geometry cf. H. G. Zeuthen, <articletitle>Die geometrische
+        Construction als <q>Existenzbeweis</q> in der antiken Geometrie</articletitle> (in <pubtitle>Mathematische Annalen</pubtitle>,
+        47. Band).</fn>.
+    </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered bold run-in heading, page 146 (PDF 159) -->
+    <paragraphs xml:id="ch9-section-7-requirements">
+    <title>Aristotle's requirements in a definition</title>
+    <p>
+        We now come to the positive characteristics by which, according
+        to Aristotle, scientific definitions must be marked.
+    </p>
+    <p>
+        <em>First</em>, the different attributes in a definition, when taken separately,
+        cover more than the notion defined, but the combination of them
+        does not. Aristotle illustrates this by the <q>triad,</q> into which enter
+        the several notions of number, odd and prime, and the last <lq/>in both
+        its two senses (<em>a</em>) of not being measured by any (other) number (<foreign xml:lang="grc">ὡς
+        μὴ μετρεῖσθαι ἀριθμῷ</foreign>) and (<em>b</em>) of not being obtainable by adding
+        numbers together<rq/> (<foreign xml:lang="grc">ὡς μὴ συγκεῖσθαι ἐξ ἀριθμῶν</foreign>), a unit not being a
+        number. Of these attributes some are present in all other odd
+        numbers as well, while the last [primeness in the second sense]
+        belongs also to the dyad, but in nothing but the triad are they <em>all</em>
+        present<fn><pubtitle>Anal. post.</pubtitle> II. 13, 96 a 33<mdash/>b 1.</fn>.<rq/><!-- As printed: the page has a closing quotation mark after "present" but none opens the passage "a unit not being a number. Of these attributes ..."; the quotation opened at "in both its two senses" was closed after "numbers together". --> The fact can be equally well illustrated from geometry.
+        Thus, e.g. into the definition of a square (<xref ref="book-1-definitions-definition-22" text="custom">Eucl. I., Def. 22</xref>) there enter
+        the several notions of figure, four-sided, equilateral, and right-angled,
+        each of which covers more than the notion into which <em>all</em> enter as
+        attributes<fn>Trendelenburg, <pubtitle>Erläuterungen</pubtitle>, p. 108.</fn>.
+    </p>
+    <p>
+        <em>Secondly</em>, a definition must be expressed in terms of things which
+        are prior to, and better known than, the things defined<fn><pubtitle>Topics</pubtitle> VI. 4, 141 a 26 sqq.</fn>. This is
+        <!-- page 147 (PDF 160) -->
+        clear, since the object of a definition is to give us knowledge of the
+        thing defined, and it is by means of things prior and better known
+        that we acquire fresh knowledge, as in the course of demonstrations.
+        But the terms <q>prior</q> and <q>better known</q> are, as usual susceptible<!-- As printed: no comma after "usual" (PDF 160). -->
+        of two meanings; they may mean (1) <em>absolutely</em> or <em>logically</em> prior and
+        better known, or (2) better known <em>relatively to us</em>. In the absolute
+        sense, or from the standpoint of reason, a point is better known than
+        a line, a line than a plane, and a plane than a solid, as also a unit is
+        better known than number (for the unit is prior to, and the first
+        principle of, any number). Similarly, in the absolute sense, a letter is
+        prior to a syllable. But the case is sometimes different relatively to
+        us; for example, a solid is more easily realised by the senses than a
+        plane, a plane than a line, and a line than a point. Hence, while it is
+        more scientific to begin with the <em>absolutely</em> prior, it may, perhaps, be
+        permissible, in case the learner is not capable of following the scientific
+        order, to explain things by means of what is more intelligible <em>to him</em>.
+        <q>Among the definitions framed on this principle are those of the
+        point, the line and the plane; all these explain what is prior by
+        means of what is posterior, for the point is described as the extremity
+        of a line, the line of a plane, the plane of a solid.</q> But, if it is asserted
+        that such definitions by means of things which are more intelligible
+        relatively only to a particular individual are really definitions, it will
+        follow that there may be many definitions of the same thing, one for
+        each individual for whom a thing is being defined, and even different
+        definitions for one and the same individual at different times, since at
+        first sensible objects are more intelligible, while to a better trained
+        mind they become less so. It follows therefore that a thing should
+        be defined by means of the absolutely prior and not the relatively
+        prior, in order that there may be one sole and immutable definition.
+        This is further enforced by reference to the requirement that a good
+        definition must state the <em>genus</em> and the <em>differentiae</em>, for these are
+        among the things which are, in the absolute sense, better known than,
+        and prior to, the species (<foreign xml:lang="grc">τῶν ἁπλῶς γνωριμωτέρων καὶ προτέρων τοῦ
+        εἴδους ἐστίν</foreign>). For to destroy the genus and the differentia is to
+        destroy the species, so that the former are <em>prior</em> to the species; they
+        are also <em>better known</em>, for, when the species is known, the genus and
+        the differentia must necessarily be known also, e.g. he who knows
+        <q>man</q> must also know <q>animal</q> and <q>land-animal,</q> but it does not
+        follow, when the genus and differentia are known, that the species is
+        known too, and hence the species is less known than they are<fn><pubtitle>Topics</pubtitle> VI. 4, 141 b 25<mdash/>34.</fn>. It
+        may be frankly admitted that the scientific definition will require
+        superior mental powers for its apprehension; and the extent of its
+        use must be a matter of discretion. So far Aristotle; and we have
+        here the best possible explanation why Euclid supplemented his
+        definition of a point by the statement in <xref ref="book-1-definitions-definition-3" text="custom">I. Def. 3</xref> that <em>the extremities of
+        a line are points</em> and his definition of a surface by <xref ref="book-1-definitions-definition-6" text="custom">I. Def. 6</xref> to the effect
+        that <em>the extremities of a surface are lines</em>. The supplementary explanations
+        <!-- page 148 (PDF 161) -->
+        do in fact enable us to arrive at a better understanding of the
+        formal definitions of a point and a line respectively, as is well explained
+        by Simson in his note on <xref ref="book-1-definitions-definition-1" text="custom">Def. 1</xref>. Simson says, namely, that
+        we must consider a solid, that is, a magnitude which has length,
+        breadth and thickness, in order to understand aright the definitions of
+        a point, a line and a surface. Consider, for instance, the boundary
+        common to two solids which are contiguous or the boundary which
+        divides one solid into two contiguous parts; this boundary is a surface.
+        We can prove that it has no thickness by taking away either solid,
+        when it remains the boundary of the other; for, if it had thickness, the
+        thickness must either be a part of one solid or of the other, in which
+        case to take away one or other solid would take away the thickness
+        and therefore the boundary itself: which is impossible. Therefore
+        the boundary or the surface has no thickness. In exactly the same
+        way, regarding a line as the boundary of two contiguous surfaces, we
+        prove that the line has no breadth; and, lastly, regarding a point as
+        the common boundary or extremity of two lines, we prove that a
+        point has no length, breadth or thickness.
+    </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered bold run-in heading, page 148 (PDF 161) -->
+    <paragraphs xml:id="ch9-section-7-unscientific">
+    <title>Aristotle on unscientific definitions</title>
+    <p>
+        Aristotle distinguishes three kinds of definition which are unscientific
+        because founded on what is <em>not</em> prior (<foreign xml:lang="grc">μὴ ἐκ προτέρων</foreign>). The
+        <em>first</em> is a definition of a thing by means of its opposite, e.g. of <q>good</q>
+        by means of <q>bad</q>; this is wrong because opposites are naturally
+        evolved together, and the knowledge of opposites is not uncommonly
+        regarded as one and the same, so that one of the two opposites
+        cannot be better known than the other. It is true that, in some
+        cases of opposites, it would appear that no other sort of definition is
+        possible: e.g. it would seem impossible to define double apart from the
+        half and, generally, this would be the case with things which in their
+        very nature (<foreign xml:lang="grc">καθ' αὐτά</foreign>) are <em>relative</em> terms (<foreign xml:lang="grc">πρός τι λέγεται</foreign>), since one
+        cannot be known without the other, so that in the notion of either the
+        other must be comprised as well<fn><pubtitle>Topics</pubtitle> VI. 4, 142 a 22<mdash/>31.</fn>. The <em>second</em> kind of definition
+        which is based on what is not prior is that in which there is a
+        complete circle through the unconscious use in the definition itself of
+        the notion to be defined though not of the name<fn><foreign xml:lang="la">ibid.</foreign> 142 a 34<mdash/>b 6.</fn>. Trendelenburg
+        illustrates this by two current definitions, (1) that of magnitude as
+        that which can be increased or diminished, which is bad because the
+        positive and negative comparatives <q>more</q> and <q>less</q> presuppose
+        the notion of the positive <q>great,</q> (2) the famous Euclidean definition
+        of a straight line as that which <q>lies evenly with the points on itself</q>
+        (<foreign xml:lang="grc">ἐξ ἴσου τοῖς ἐφ' ἑαυτῆς σημείοις κεῖται</foreign>), where <q>lies evenly</q> can only
+        be understood with the aid of the very notion of a straight line which is
+        to be defined<fn>Trendelenburg, <pubtitle>Erläuterungen</pubtitle>, p. 115.</fn>. The <em>third</em> kind of vicious definition from that which
+        is not prior is the definition of one of two coordinate species by means
+        of its coordinate (<foreign xml:lang="grc">ἀντιδιῃρημένον</foreign>), e.g. a definition of <q>odd</q> as that
+        which exceeds the even by a unit (the second alternative in Eucl. VII.
+        Def. 7<!-- XREF: Volume II, Book VII, Definition 7, not in this book -->); for <q>odd</q> and <q>even</q> are coordinates, being <em>differentiae</em> of
+        <!-- page 149 (PDF 162) -->
+        number<fn><pubtitle>Topics</pubtitle> VI. 4, 142 b 7<mdash/>10.</fn>. This third kind is similar to the first. Thus, says Trendelenburg,
+        it would be wrong to define a <em>square</em> as <q>a <em>rectangle</em>
+        with equal sides.</q>
+    </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered bold run-in heading, page 149 (PDF 162) -->
+    <paragraphs xml:id="ch9-section-7-third-requirement">
+    <title>Aristotle's third requirement</title>
+    <p>
+        A third general observation of Aristotle which is specially relevant
+        to geometrical definitions is that <lq/>to know <em>what</em> a thing is (<foreign xml:lang="grc">τί ἐστιν</foreign>) is
+        the same as knowing <em>why</em> it is (<foreign xml:lang="grc">διὰ τί ἐστιν</foreign>)<fn><pubtitle>Anal. post.</pubtitle> II. 2, 90 a 31.</fn>.<rq/> <lq/><em>What</em> is an eclipse?
+        A deprivation of light from the moon through the interposition of the
+        earth. <em>Why</em> does an eclipse take place? Or <em>why</em> is the moon
+        eclipsed? Because the light fails through the earth obstructing it.
+        <em>What</em> is harmony? A ratio of numbers in high or low pitch. <em>Why</em>
+        does the high-pitched harmonise with the low-pitched? Because
+        the high and the low have a numerical ratio to one another<fn><pubtitle>Anal. post.</pubtitle> II. 2, 90 a 15<mdash/>21.</fn>.<rq/> <lq/>We
+        seek the <em>cause</em> (<foreign xml:lang="grc">τὸ διότι</foreign>) when we are already in possession of the
+        <em>fact</em> (<foreign xml:lang="grc">τὸ ὅτι</foreign>). Sometimes they both become evident at the same time,
+        but at all events the cause cannot possibly be known [as a cause]
+        before the fact is known<fn><foreign xml:lang="la">ibid.</foreign> II. 8, 93 a 17.</fn>.<rq/> <lq/>It is impossible to know <em>what</em> a thing is
+        if we do not know <em>that</em> it is<fn><foreign xml:lang="la">ibid.</foreign> 93 a 20.</fn>.<rq/> Trendelenburg paraphrases: <q>The
+        definition of the notion does not fulfil its purpose until it is made
+        <em>genetic</em>. It is the producing cause which first reveals the essence of
+        the thing.... The nominal definitions of geometry have only a
+        provisional significance and are superseded as soon as they are made
+        genetic by means of construction.</q> E.g. the genetic definition of a
+        parallelogram is evolved from <xref ref="book-1-propositions-proposition-31" text="custom">Eucl. I. 31</xref> (giving the construction for
+        parallels) and <xref ref="book-1-propositions-proposition-33" text="custom">I. 33</xref> about the lines joining corresponding ends of two
+        straight lines parallel and equal in length. Where existence is proved
+        by <em>construction</em>, the cause and the fact appear <em>together</em><fn>Trendelenburg, <pubtitle>Erläuterungen</pubtitle>, p. 116.</fn>.
+    </p>
+    <p>
+        Again, <lq/>it is not enough that the defining statement should set
+        forth the fact, as most definitions do; it should also contain and
+        present the cause; whereas in practice what is stated in the definition
+        is usually no more than a conclusion (<foreign xml:lang="grc">συμπέρασμα</foreign>). For example,
+        what is quadrature? The construction of an equilateral right-angled
+        figure equal to an oblong. But such a definition expresses merely the
+        conclusion. Whereas, if you say that quadrature is the discovery of a
+        mean proportional, then you state the reason<fn><pubtitle>De anima</pubtitle> II. 2, 413 a 13<mdash/>20.</fn>.<rq/> This is better understood
+        if we compare the statement elsewhere that <lq/>the cause is the
+        middle term, and this is what is sought in all cases<fn><pubtitle>Anal. post.</pubtitle> II. 2, 90 a 6.<!-- The page seems to print "Anal, post." and a comma at the end (PDF 162): worn points, read as full stops. --></fn>,<rq/> and the illustration
+        of this by the case of the proposition that the angle in a semicircle
+        is a right angle. Here the middle term which it is sought to
+        establish by means of the figure is that the angle in the semi-circle is
+        equal to <em>the half of two right angles</em>. We have then the syllogism:
+        Whatever is half of two right angles is a right angle; the angle in a
+        semi-circle is the half of two right angles; therefore (<em>conclusion</em>) the
+        angle in a semi-circle is a right angle<fn><foreign xml:lang="la">ibid.</foreign> II. 11, 94 a 28.</fn>. As with the demonstration, so
+        <!-- page 150 (PDF 163) -->
+        it should be with the definition. A definition which is to show the
+        <em>genesis</em> of the thing defined should contain the middle term or cause;
+        otherwise it is a mere statement of a conclusion. Consider, for
+        instance, the definition of <q>quadrature</q> as <q>making a square equal in
+        area to a rectangle with unequal sides.</q> This gives no hint as to
+        whether a solution of the problem is possible or how it is solved: but,
+        if you add that to find the mean proportional between two given
+        straight lines gives another straight line such that the square on it is
+        equal to the rectangle contained by the first two straight lines, you
+        supply the necessary middle term or cause<fn>Other passages in Aristotle may be quoted to the like effect: e.g. <pubtitle>Anal. post.</pubtitle> I. 2,
+        71 b 9 <q>We consider that we know a particular thing in the absolute sense, as distinct
+        from the sophistical and incidental sense, when we consider that we know the cause on
+        account of which the thing is, in the sense of knowing that it is the cause of that thing and
+        that it cannot be otherwise,</q> <foreign xml:lang="la">ibid.</foreign> I. 13, 79 a 2 <q>For here to know the <em>fact</em> is the function of
+        those who are concerned with sensible things, to know the <em>cause</em> is the function of the mathematician;
+        it is he who possesses the proofs of the causes, and often he does not know the
+        fact.</q> In view of such passages it is difficult to see how Proclus came to write (p. 202, 11)
+        that Aristotle was the originator (<foreign xml:lang="grc">Ἀριστοτέλους κατάρξαντος</foreign>) of the idea of Amphinomus and
+        others that geometry does not investigate the cause and the <em>why</em> (<foreign xml:lang="grc">τὸ διὰ τί</foreign>). To this Geminus
+        replied that the investigation of the cause does, on the contrary, appear in geometry. <q>For
+        how can it be maintained that it is not the business of the geometer to inquire for what reason,
+        on the one hand, an infinite number of equilateral polygons are inscribed in a circle, but, on
+        the other hand, it is not possible to inscribe in a sphere an infinite number of polyhedral
+        figures, equilateral, equiangular, and made up of similar plane figures? Whose business is it
+        to ask this question and find the answer to it if it is not that of the geometer? Now when
+        geometers reason <foreign xml:lang="la">per impossibile</foreign> they are content to discover the property, but when they
+        argue by direct proof, if such proof be only partial (<foreign xml:lang="grc">ἐπὶ μέρους</foreign>), this does not suffice for
+        showing the cause; if however it is general and applies to all like cases, the why (<foreign xml:lang="grc">τὸ διὰ τί</foreign>)
+        is at once and concurrently made evident.</q></fn>.
+    </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered bold run-in heading, page 150 (PDF 163) -->
+    <paragraphs xml:id="ch9-section-7-technical-terms">
+    <title>Technical terms not defined by Euclid</title>
+    <p>
+        It will be observed that what is here defined, <q>quadrature</q> or
+        <q>squaring</q> (<foreign xml:lang="grc">τετραγωνισμός</foreign>), is not a geometrical figure, or an attribute
+        of such a figure or a part of a figure, but a technical term used to
+        describe a certain problem. Euclid does not define such things; but
+        the fact that Aristotle alludes to this particular definition as well as to
+        definitions of <em>deflection</em> (<foreign xml:lang="grc">κεκλάσθαι</foreign>) and of <em>verging</em> (<foreign xml:lang="grc">νεύειν</foreign>) seems to
+        show that earlier text-books included among definitions explanations
+        of a number of technical terms, and that Euclid deliberately omitted
+        these explanations from his <pubtitle>Elements</pubtitle> as surplusage. Later the
+        tendency was again in the opposite direction, as we see from the much
+        expanded Definitions of Heron, which, for example, actually include
+        a definition of a <em>deflected line</em> (<foreign xml:lang="grc">κεκλασμένη γραμμή</foreign>)<fn>Heron, ed. Hultsch, Def. 14, p. 11.</fn>. Euclid uses the
+        passive of <foreign xml:lang="grc">κλᾶν</foreign> occasionally<fn>e.g. in III. 20<!-- XREF: Volume II, Book III, Proposition 20, not in this book --> and in <pubtitle>Data</pubtitle> 89.</fn>, but evidently considered it unnecessary
+        to explain such terms, which had come to bear a recognised meaning.
+    </p>
+    <p>
+        The mention too by Aristotle of a definition of <em>verging</em> (<foreign xml:lang="grc">νεύειν</foreign>)
+        suggests that the problems indicated by this term were not excluded
+        from elementary text-books before Euclid. The type of problem
+        (<foreign xml:lang="grc">νεῦσις</foreign>) was that of placing a straight line across two lines, e.g. two
+        straight lines, or a straight line and a circle, so that it shall <em>verge</em> to a
+        given point (i.e. pass through it if produced) and at the same time the
+        intercept on it made by the two given lines shall be of given length.
+        <!-- page 151 (PDF 164) -->
+        In general, the use of conics is required for the theoretical solution of
+        these problems, or a mechanical contrivance for their practical
+        solution<fn>Cf. the chapter on <foreign xml:lang="grc">νεύσεις</foreign> in <pubtitle>The Works of Archimedes</pubtitle>, pp. c<mdash/>cxxii.</fn>. Zeuthen, following Oppermann, gives reasons for supposing,
+        not only that mechanical constructions were <em>practically</em> used by the
+        older Greek geometers for solving these problems, but that they were
+        <em>theoretically</em> recognised as a permissible means of solution when the
+        solution could not be effected by means of the straight line and circle,
+        and that it was only in later times that it was considered necessary to
+        use conics in <em>every</em> case where that was possible<fn>Zeuthen, <pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>, ch. 12, p. 262.</fn>. Heiberg<fn>Heiberg, <articletitle>Mathematisches zu Aristoteles</articletitle>, p. 16.</fn> suggests
+        that the allusion of Aristotle to <foreign xml:lang="grc">νεύσεις</foreign> perhaps confirms this supposition,
+        as Aristotle nowhere shows the slightest acquaintance with
+        conics. I doubt whether this is a safe inference, since the problems
+        of this type included in the elementary text-books might easily have
+        been limited to those which could be solved by <q>plane</q> methods (i.e.
+        by means of the straight line and circle). We know, e.g., from Pappus
+        that Apollonius wrote two Books on <em>plane</em> <foreign xml:lang="grc">νεύσεις</foreign><fn>Pappus VII. pp. 670<mdash/>2.</fn>. But one thing
+        is certain, namely that Euclid deliberately excluded this class of
+        problem, doubtless as not being essential in a book of Elements.
+    </p>
+    </paragraphs>
+
+    <!-- Original: unnumbered bold run-in heading, page 151 (PDF 164) -->
+    <paragraphs xml:id="ch9-section-7-not-used">
+    <title>Definitions not afterwards used</title>
+    <p>
+        Lastly, Euclid has definitions of some terms which he never afterwards
+        uses, e.g. oblong (<foreign xml:lang="grc">ἑτερόμηκες</foreign>), rhombus, rhomboid, trapezium.
+        The <q>oblong</q> occurs in Aristotle; and it is certain that all these
+        definitions are survivals from earlier books of Elements.
+    </p>
+    </paragraphs>
+    </section>
 </chapter>
