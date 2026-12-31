@@ -298,7 +298,7 @@
     </section>
     <!-- Original: II. The second great division of the scholia is Schol. Vind. (a line of its own, "Schol. Vind." in bold; renumbered 6.2) -->
     <section xml:id="ch6-schol-vind">
-        <title>The second great division of the scholia is Schol. Vind</title>
+        <title>The second great division of the scholia is Schol. Vind.</title>
     <p>
         This title is taken from the Viennese MS. (V), and the letters used
         by Heiberg to indicate the sources here in question are as follows.
@@ -462,7 +462,7 @@
         from Schol. Vat. and other sources. <m>\mathrm{V}^{3}</m> and <m>\mathrm{V}^{4}</m> are later than 13th<mdash/>14th
         c., since they are not found in f (cod. Laurent. XXVIII, 6) which
         was copied from V and contains, besides <m>\mathrm{V}^{\mathrm{a}}</m> <m>\mathrm{V}^{\mathrm{b}}</m>, the greater part of
-        <m>\mathrm{V}^{1}</m> and VI. No. 20 of <m>\mathrm{V}^{2}</m><!-- The superscript figure is too small to read with certainty; its shape is closer to the 3 of "V2, V3" above, but V3 has just been said not to be in f, so 2 is taken. See notes. --> (in the text).
+        <m>\mathrm{V}^{1}</m> and VI. No. 20 of <m>\mathrm{V}^{2}</m> (in the text).
     </p>
     <p>
         In P there are, besides <m>\mathrm{P}^{3}</m><!-- superscript read as 3; see notes --> (a quite late hand, probably one of the
@@ -494,7 +494,7 @@
         scholia which he denotes by b, <m>\beta</m> and <m>\mathrm{b}^{1}</m> are by one hand; they are
         mostly to be found in other sources as well, though some are original.
         By the same hand (Theodorus Cabasilas, 15th c.) are also the scholia
-        denoted by <m>\mathrm{b}^{2}</m>, <m>\mathrm{B}^{2}</m>, <m>\mathrm{b}^{3}</m> and <m>\mathrm{B}^{3}</m><!-- superscripts read as 2, 2, 3, 3; the second is clearly 2, the others are uncertain; see notes -->. These scholia come in great part from
+        denoted by <m>\mathrm{b}^{2}</m>, <m>\mathrm{B}^{2}</m>, <m>\mathrm{b}^{3}</m> and <m>\mathrm{B}^{3}</m>. These scholia come in great part from
         Schol. Vind., and in making these extracts Theodorus probably used
         one of our sources, l, mistakes in which often correspond to those of
         Theodorus. To one scholium is attached the name of Demetrius (who
@@ -513,9 +513,9 @@
         at the conclusion that Theodorus Cabasilas, in the 15th c., owned both
         the MSS. B and b, and that he transferred to B scholia which he had
         before written in b, either independently or after other sources, and
-        inversely transferred some scholia from B to b. Further, <m>\mathrm{B}^{2}</m> are
+        inversely transferred some scholia from B to b. Further, <m>\mathrm{B}^{2}</m><!-- The page clearly prints B2 here, as in the list of Theodorus's hands above; the inconsistency is the original's. --> are
         earlier than Theodorus Cabasilas, who certainly himself wrote <m>\mathrm{B}^{3}</m> as
-        well as <m>\mathrm{b}^{2}</m> and <m>\mathrm{b}^{3}</m><!-- The superscript figures in this sentence are read 2, 3, 2, 3; uncertain; see notes. -->.
+        well as <m>\mathrm{b}^{2}</m> and <m>\mathrm{b}^{3}</m>.
     </p>
     <p>
         An author's name is also attached to the scholia VI. No. 6 and

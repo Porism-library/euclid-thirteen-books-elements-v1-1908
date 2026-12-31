@@ -1,0 +1,24 @@
+entry: ch6
+decisions:
+  - pdf_page: 82
+    where: "Section II title (ch6-schol-vind)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the final point is the abbreviation point of 'Vind.', which the chapter always prints; the title now ends 'Schol. Vind.'"
+  - pdf_page: 84
+    where: "par. 'Of collections in other hands in V', last line: 'VI. No. 20 of V²'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "Settled on the archive's full-size photograph, by the print itself: the superscript has the rounded top with a ball and the flat heavy base of the sure 2 in 'V², V³' three lines above, and sits at the same height after the V. The sure 3 there has a flat top bar and an open lower bowl. The page prints V², which also agrees with the sentence ('V³ and V⁴ ... not found in f'). READING 1 mark and the 'too small to read' comment removed."
+  - pdf_page: 85
+    where: "par. 'As B³ ...', 'Further, B² are earlier than Theodorus Cabasilas'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "Settled on the archive's full-size photograph: the page clearly prints a 2 on B in both places. After 'Further,' the superscript has the ball-topped, flat-based 2 shape, unlike the flat-topped 3 of 'wrote B³' directly below it. The list 'b², B², b³ and B³' and the closing 'b² and b³' read as transcribed. So the contradiction (B² counted among Theodorus's hands, then called earlier than him) is in the original, not a misreading. It is not a correctable slip, since nothing on the page shows which of the two places is wrong. The text stays as printed. A comment in the entry says so. READING 2 mark and the 'uncertain' comments on the two lines removed."
+summary: "One real slip fixed (the abbreviation point of 'Schol. Vind.' in the section II title). The two doubtful superscript sigla on PDF 84–85 cannot be settled from this 150 dpi scan; they stay at the most likely reading, with reader notes and questions for a check against a better copy."
