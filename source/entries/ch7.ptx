@@ -2,7 +2,977 @@
 <!-- Original: VII. Euclid in Arabia -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Euclid in Arabia</title>
+    <!-- page 75 (PDF 88) -->
     <p>
-        Not yet transcribed (printed pages 75-90).
+        We are told by Ḥājī Khalfa<fn><pubtitle>Lexicon bibliogr. et encyclop.</pubtitle> ed. Flügel, III. pp. 91, 92.</fn> that the Caliph al-Manṣūr (754<ndash/>775)
+        sent a mission to the Byzantine Emperor as the result of which he
+        obtained from him a copy of Euclid among other Greek books, and
+        again that the Caliph al-Ma'mūn (813<ndash/>833) obtained manuscripts of
+        Euclid, among others, from the Byzantines. The version of the
+        <pubtitle>Elements</pubtitle> by al-Ḥajjāj b. Yūsuf b. Maṭar is, if not the very first, at
+        least one of the first books translated from the Greek into Arabic<fn>Klamroth, <pubtitle>Zeitschrift der Deutschen Morgenländischen Gesellschaft</pubtitle>, XXXV. p. 303.</fn>.
+        According to the <pubtitle>Fihrist</pubtitle><fn><pubtitle>Fihrist</pubtitle> (tr. Suter), p. 16.</fn> it was translated by al-Ḥajjāj twice; the
+        first translation was known as <q><term>Hārūni</term></q> (<q>for Hārūn</q>), the second
+        bore the name <q><term>Ma'mūni</term></q> (<q>for al-Ma'mūn</q>) and was the more trustworthy.
+        Six Books of the second of these versions survive in a Leiden
+        MS. (Codex Leidensis 399, 1) which is being published by Besthorn
+        and Heiberg<fn><pubtitle>Codex Leidensis</pubtitle> 399, 1. <pubtitle>Euclidis Elementa ex interpretatione al-Hadschdschadschii cum
+        commentariis al-Narizii</pubtitle>, Hauniae, part I. i. 1893, part I. ii. 1897, part II. i. 1905.</fn>. In the preface to this MS. it is stated that, in the reign
+        of Hārūn ar-Rashīd (786<ndash/>809), al-Ḥajjāj was commanded by Yaḥyā
+        b. Khālid b. Barmak to translate the book into Arabic. Then, when
+        al-Ma'mūn became Caliph, as he was devoted to learning, al-Ḥajjāj
+        saw that he would secure the favour of al-Ma'mūn <q>if he illustrated and
+        expounded this book and reduced it to smaller dimensions. He
+        accordingly left out the superfluities, filled up the gaps, corrected or
+        removed the errors, until he had gone through the book and reduced
+        it, when corrected and explained, to smaller dimensions, as in this
+        copy, but without altering the substance, for the use of men endowed
+        with ability and devoted to learning, the earlier edition being left in
+        the hands of readers.</q><!-- The page shows a speck after "edition" (PDF 88), not a comma; left out. -->
+    </p>
+    <p>
+        The <pubtitle>Fihrist</pubtitle> goes on to say that the work was next translated by
+        Isḥāq b. Ḥunain, and that this translation was improved by Thābit b.
+        Qurra. This Abū Yaʿqūb Isḥāq b. Ḥunain b. Isḥāq al-ʿIbādī (d. 910)
+        was the son of the most famous of Arabic translators, Ḥunain b. Isḥāq
+        al-ʿIbādī (809<ndash/>873), a Christian and physician to the Caliph al-Mutawakkil
+        (847<ndash/>861). There seems to be no doubt that Isḥāq, who
+        <!-- page 76 (PDF 89) -->
+        must have known Greek as well as his father, made his translation
+        direct from the Greek. The revision must apparently have been the
+        subject of an arrangement between Isḥāq and Thābit, as the latter
+        died in 901 or nine years before Isḥāq. Thābit undoubtedly consulted
+        Greek MSS. for the purposes of his revision. This is expressly stated
+        in a marginal note to a Hebrew version of the <pubtitle>Elements</pubtitle>, made from
+        Isḥāq's, attributed to one of two scholars belonging to the same family,
+        viz. either to Moses b. Tibbon (about 1244<ndash/>1274) or to Jakob b. Machir
+        (who died soon after 1306)<fn>Steinschneider, <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXXI., hist.-litt. Abtheilung, pp. 85,
+        86, 99.</fn>. Moreover Thābit observes, on the proposition
+        which he gives as IX. 31<!-- XREF: Volume II, Elements IX. 31 (Thābit's numbering), not in this book -->, that he had not found this proposition
+        and the one before it in the Greek but only in the Arabic; from which
+        statement Klamroth draws two conclusions, (1) that the Arabs had
+        already begun to interest themselves in the authenticity of the text
+        and (2) that Thābit did not alter the numbers of the propositions in
+        Isḥāq's translation<fn>Klamroth, p. 279.</fn>. The <pubtitle>Fihrist</pubtitle> also says that Yuḥannā al-Qass (i.e.
+        <q>the Priest</q>) had seen in the Greek copy in his possession the proposition
+        in Book I. which Thābit took credit for, and that this was
+        confirmed by Naẓīf, the physician, to whom Yuḥannā had shown it.
+        This proposition may have been wanting in Isḥāq, and Thābit may
+        have added it, but without claiming it as his own discovery<fn>Steinschneider, p. 88.</fn>. As
+        a fact, <xref ref="book-1-propositions-proposition-45" text="custom">I. 45</xref> is missing in the translation by al-Ḥajjāj.
+    </p>
+    <p xml:id="ch7-bodleian-preface">
+        The original version of Isḥāq <em>without</em> the improvements by Thābit
+        has probably not survived any more than the first of the two versions
+        by al-Ḥajjāj; the divergences between the MSS. are apparently due to
+        the voluntary or involuntary changes of copyists, the former class
+        varying according to the degree of mathematical knowledge possessed
+        by the copyists and the extent to which they were influenced by
+        considerations of practical utility for teaching purposes<fn>Klamroth, p. 306.</fn>. Two MSS.
+        of the Isḥāq-Thābit version exist in the Bodleian Library (No. 279
+        belonging to the year 1238, and No. 280 written in 1260<ndash/>1)<fn>These MSS. are described by Nicoll and Pusey, <pubtitle>Catalogus cod. mss. orient. bibl. Bodleianae</pubtitle>,
+        pt. II. 1835 (pp. 257<mdash/>262).</fn>; Books
+        I.<mdash/>XIII. are in the Isḥāq-Thābit version, the non-Euclidean Books
+        XIV., XV. in the translation of Qusṭā b. Lūqā al-Baʿlabakkī (d. about
+        912). The first of these MSS. (No. 279) is that (O) used by Klamroth
+        for the purpose of his paper on the Arabian Euclid. The other MS.
+        used by Klamroth is (K) Kjøbenhavn LXXXI, undated but probably
+        of the 13th c., containing Books V.<mdash/>XV., Books V.<mdash/>X. being in the
+        Isḥāq-Thābit version, Books XI.<mdash/>XIII. purporting to be in al-Ḥajjāj's
+        translation, and Books XIV., XV. in the version of Qusṭā b. Lūqā. In
+        not a few propositions K and O show not the slightest difference, and,
+        even where the proofs show considerable differences, they are generally
+        such that, by a careful comparison, it is possible to reconstruct the
+        common archetype, so that it is fairly clear that we have in these cases,
+        not two recensions of one translation, but arbitrarily altered and
+        <!-- page 77 (PDF 90) -->
+        shortened copies of one and the same recension<fn>Klamroth, pp. 306<mdash/>8.</fn>.<!-- PDF 90: a stray speck before "The" is not printed. -->
+        The Bodleian MS.
+        No. 280 contains a preface, translated by Nicoll, which cannot be by
+        Thābit himself because it mentions Avicenna (980<ndash/>1037) and other
+        later authors. The MS. was written at Marāġa in the year 1260<ndash/>1 and
+        has in the margin readings and emendations from the edition of
+        Naṣīraddīn aṭ-Ṭūsī (shortly to be mentioned) who was living at Marāġa
+        at the time. Is it possible that aṭ-Ṭūsī himself is the author of the
+        preface<fn>Steinschneider, p. 98. Heiberg has quoted the whole of this preface in the <pubtitle>Zeitschrift
+        für Math. u. Physik</pubtitle>, XXIX., hist.-litt. Abth. p. 16.</fn>? Be this as it may, the preface is interesting because it
+        throws light on the liberties which the Arabians allowed themselves
+        to take with the text. After the observation that the book (in spite
+        of the labours of many editors) is not free from errors, obscurities,
+        redundancies, omissions etc., and is without certain definitions necessary
+        for the proofs, it goes on to say that the man has not yet been
+        found who could make it perfect, and next proceeds to explain
+        (1) that Avicenna <q>cut out postulates and many definitions</q> and
+        attempted to clear up difficult and obscure passages, (2) that Abū'l
+        Wafā al-Būzjānī (939<ndash/>997) <q>introduced unnecessary additions and
+        left out many things of great importance and entirely necessary,</q>
+        inasmuch as he was too long in various places in Book VI. and too
+        short in Book X. where he left out entirely the proofs of the <foreign xml:lang="la">apotomae</foreign>,
+        while he made an unsuccessful attempt to emend XII. 14<!-- XREF: Volume III, Elements XII. 14, not in this book -->, (3) that Abū
+        Jaʿfar al-Khāzin (d. between 961 and 971) arranged the postulates
+        excellently but <q>disturbed the number and order of the propositions,
+        reduced several propositions to one</q> etc. Next the preface describes
+        the editor's own claims<fn>This seems to include a rearrangement of the contents of Books XIV., XV. added to the
+        <pubtitle>Elements</pubtitle>.</fn> and then ends with the sentences, <q>But we
+        have kept to the order of the books and propositions in the work itself
+        (i.e. Euclid's) except in the twelfth and thirteenth books. For we have
+        dealt in Book XIII. with the (solid) bodies and in Book XII. with the
+        surfaces by themselves.</q>
+    </p>
+    <p>
+        After Thābit the <pubtitle>Fihrist</pubtitle> mentions Abū ʿUthmān ad-Dimashqī as
+        having translated some Books of the <pubtitle>Elements</pubtitle> including Book X. (It
+        is Abū ʿUthmān's translation of Pappus' commentary on Book X.
+        which Woepcke discovered at Paris.) The <pubtitle>Fihrist</pubtitle> adds also that
+        <q>Nazīf<!-- As printed (PDF 90): no dot under the z here, though p. 76 (PDF 89) prints Naẓīf. --> the physician told me that he had seen the tenth Book of
+        Euclid in Greek, that it had 40 propositions more than the version
+        in common circulation which had 109 propositions, and that he had
+        determined to translate it into Arabic.</q>
+    </p>
+    <p>
+        But the third form of the Arabian Euclid actually accessible to us
+        is the edition of Abū Jaʿfar Muḥ. b. Muḥ. b. al-Ḥasan Naṣīraddīn
+        aṭ-Ṭūsī (whom we shall call aṭ-Ṭūsī for short), born at Ṭūs (in
+        Khurāsān) in 1201 (d. 1274). This edition appeared in two forms, a
+        larger and a smaller. The larger is said to survive in Florence only
+        (Pal. 272 and 313, the latter MS. containing only six Books); this was
+        published at Rome in 1594, and, remarkably enough, some copies of
+        <!-- page 78 (PDF 91) -->
+        this edition are to be found with 12 and some with 13 Books, some
+        with a Latin title and some without<fn>Suter, <pubtitle>Die Mathematiker und Astronomen der Araber</pubtitle>, p. 151. The Latin title is
+        <pubtitle>Euclidis elementorum geometricorum libri tredecim. Ex traditione doctissimi Nasiridini
+        Tusini nunc primum arabice impressi.</pubtitle> Romae in typographia Medicea MDXCIV. Cum
+        licentia superiorum.</fn>. But the book was printed in
+        Arabic, so that Kästner remarks that he will say as much about it as
+        can be said about a book which one cannot read<fn>Kästner, <pubtitle>Geschichte der Mathematik</pubtitle>, I. p. 367.</fn>. The shorter form,
+        which however, in most MSS., is in 15 Books, survives at Berlin, Munich,
+        Oxford, British Museum (974, 1334<fn>Suter has a note that this MS. is very old, having been copied from the original in the
+        author's lifetime.</fn>, 1335), Paris (2465, 2466), India
+        Office, and Constantinople; it was printed at Constantinople in
+        1801, and the first six Books at Calcutta in 1824<fn>Suter, p. 151.</fn>.
+    </p>
+    <p>
+        Aṭ-Ṭūsī's work is however not a <em>translation</em> of Euclid's text, but a
+        re-written Euclid based on the older Arabic translations. In this
+        respect it seems to be like the Latin version of the <pubtitle>Elements</pubtitle> by
+        Campanus (Campano), which was first published by Erhard Ratdolt
+        at Venice in 1482 (the first printed edition of Euclid<fn>Described by Kästner, <pubtitle>Geschichte der Mathematik</pubtitle>, I. pp. 289<mdash/>299, and by Weissenborn,
+        <pubtitle>Die Ubersetzungen des Euklid durch Campano und Zamberti</pubtitle><!-- As printed (PDF 91): "Ubersetzungen" with no umlaut on the capital; for "Übersetzungen". -->, Halle a. S., 1882,
+        pp. 1<mdash/>7. See also <em>infra</em>, <xref ref="ch8" text="custom">Chapter VIII</xref>, p. 97<!-- XREF: ch8, page 97 (PDF 110), Campanus' edition of 1482 -->.</fn>). Campanus
+        (13th c.) was a mathematician, and it is likely enough that he allowed
+        himself the same liberty as aṭ-Ṭūsī in reproducing Euclid. Whatever
+        may be the relation between Campanus' version and that of
+        Athelhard of Bath (about 1120), and whether, as Curtze thinks<fn>Sonderabdruck des <pubtitle>Jahresberichtes über die Fortschritte der klassischen Alterthumswissenschfat
+        vom Okt.</pubtitle><!-- As printed (PDF 91): "Alterthumswissenschfat", for "Alterthumswissenschaft". --> 1879<mdash/>1882, Berlin, 1884.</fn>, they
+        both used one and the same Latin version of 10th<mdash/>11th c., or whether
+        Campanus used Athelhard's version in the same way as aṭ-Ṭūsī used
+        those of his predecessors<fn>Klamroth, p. 271.</fn>, it is certain that both versions came from
+        an Arabian source, as is evident from the occurrence of Arabic words
+        in them<fn>Curtze, <foreign xml:lang="la">op. cit.</foreign> p. 20; Heiberg, <pubtitle>Euklid-Studien</pubtitle>, p. 178.</fn>. Campanus' version is not of much service for the purpose
+        of forming a judgment on the relative authenticity of the Greek and
+        Arabian tradition; but it sometimes preserves traces of the purer
+        source, as when it omits Theon's addition to VI. 33<!-- XREF: Volume II, Elements VI. 33, not in this book --><fn>Heiberg's Euclid, vol. V. p. ci.</fn>. A curious
+        circumstance is that, while Campanus' version agrees with aṭ-Ṭūsī's
+        in the number of the propositions in all the genuine Euclidean Books
+        except V. and IX., it agrees with Athelhard's in having 34 propositions
+        in Book V. (as against 25 in other versions), which confirms the view
+        that the two are not independent, and also leads, as Klamroth says,
+        to this dilemma: either the additions to Book V. are Athelhard's
+        own, or he used an Arabian Euclid which is not known to us<fn>Klamroth, pp. 273<mdash/>4.</fn>.
+        Heiberg also notes that Campanus' Books XIV., XV. show a certain
+        agreement with the preface to the Thābit-Isḥāq version, in which the
+        author claims to have (1) given a method of inscribing spheres in the
+        five regular solids, (2) carried further the solution of the problem how
+        <!-- page 79 (PDF 92) -->
+        to inscribe any one of the solids in any other and (3) noted the cases
+        where this could not be done<fn>Heiberg, <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXIX., hist.-litt. Abtheilung, p. 21.</fn>.
+    </p>
+    <p>
+        With a view to arriving at what may be called a common measure
+        of the Arabian tradition, it is necessary to compare, in the first place,
+        the numbers of propositions in the various Books. Ḥājī Khalfa says
+        that al-Ḥajjāj's translation contained 468 propositions, and Thābit's
+        478; this is stated on the authority of aṭ-Ṭūsī, whose own edition
+        contained 468<fn>Klamroth, p. 274; Steinschneider, <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXXI., hist.-litt.
+        Abth. p. 98.</fn>. The fact that Thābit's version had 478 propositions
+        is confirmed by an index in the Bodleian MS. 279 (called O by
+        Klamroth). A register at the beginning of the Codex Leidensis 399, 1
+        which gives Isḥāq's numbers (although the translation is that of
+        al-Ḥajjāj) apparently makes the total 479 propositions (the number in
+        Book XIV. being apparently 11, instead of the 10 of O<fn>Besthorn-Heiberg read <q>11?</q> as the number, Klamroth had read it as 21 (p. 273).</fn>). I subjoin a
+        table of relative numbers taken from Klamroth, to which I have added
+        the corresponding numbers in August's and Heiberg's editions of the
+        Greek text.
+    </p>
+    <!-- The table has no caption or number in the original (PDF 92). The rules under the
+         rows XIII and XV are short rules under each column of figures. -->
+    <tabular>
+        <col halign="center"/>
+        <col halign="center"/>
+        <col halign="center"/>
+        <col halign="center"/>
+        <col halign="center"/>
+        <col halign="center"/>
+        <col halign="center"/>
+        <row>
+            <cell/>
+            <cell colspan="3">The Arabian Euclid</cell>
+            <cell colspan="3">The Greek Euclid</cell>
+        </row>
+        <row>
+            <cell>Books</cell>
+            <cell>Isḥāq</cell>
+            <cell>aṭ-Ṭūsī</cell>
+            <cell>Campanus</cell>
+            <cell>Gregory</cell>
+            <cell>August</cell>
+            <cell>Heiberg</cell>
+        </row>
+        <row>
+            <cell>I</cell><cell>48</cell><cell>48</cell><cell>48</cell><cell>48</cell><cell>48</cell><cell>48</cell>
+        </row>
+        <row>
+            <cell>II</cell><cell>14</cell><cell>14</cell><cell>14</cell><cell>14</cell><cell>14</cell><cell>14</cell>
+        </row>
+        <row>
+            <cell>III</cell><cell>36</cell><cell>36</cell><cell>36</cell><cell>37</cell><cell>37</cell><cell>37</cell>
+        </row>
+        <row>
+            <cell>IV</cell><cell>16</cell><cell>16</cell><cell>16</cell><cell>16</cell><cell>16</cell><cell>16</cell>
+        </row>
+        <row>
+            <cell>V</cell><cell>25</cell><cell>25</cell><cell>34</cell><cell>25</cell><cell>25</cell><cell>25</cell>
+        </row>
+        <row>
+            <cell>VI</cell><cell>33</cell><cell>32</cell><cell>32</cell><cell>33</cell><cell>33</cell><cell>33</cell>
+        </row>
+        <row>
+            <cell>VII</cell><cell>39</cell><cell>39</cell><cell>39</cell><cell>41</cell><cell>41</cell><cell>39</cell>
+        </row>
+        <row>
+            <cell>VIII</cell><cell>27</cell><cell>25</cell><cell>25</cell><cell>27</cell><cell>27</cell><cell>27</cell>
+        </row>
+        <row>
+            <cell>IX</cell><cell>38</cell><cell>36</cell><cell>39</cell><cell>36</cell><cell>36</cell><cell>36</cell>
+        </row>
+        <row>
+            <cell>X</cell><cell>109</cell><cell>107</cell><cell>107</cell><cell>117</cell><cell>116</cell><cell>115</cell>
+        </row>
+        <row>
+            <cell>XI</cell><cell>41</cell><cell>41</cell><cell>41</cell><cell>40</cell><cell>40</cell><cell>39</cell>
+        </row>
+        <row>
+            <cell>XII</cell><cell>15</cell><cell>15</cell><cell>15</cell><cell>18</cell><cell>18</cell><cell>18</cell>
+        </row>
+        <row>
+            <cell>XIII</cell>
+            <cell bottom="minor">21</cell><cell bottom="minor">18</cell><cell bottom="minor">18</cell>
+            <cell bottom="minor">18</cell><cell bottom="minor">18</cell><cell bottom="minor">18</cell>
+        </row>
+        <row>
+            <cell/><cell>462</cell><cell>452</cell><cell>464</cell><cell>470</cell><cell>469</cell><cell>465</cell>
+        </row>
+        <row>
+            <cell>[XIV</cell><cell>10</cell><cell>10</cell><cell>18</cell><cell>7</cell><cell/><cell>?</cell>
+        </row>
+        <row>
+            <cell>XV</cell>
+            <cell bottom="minor">6</cell><cell bottom="minor">6</cell><cell bottom="minor">13</cell>
+            <cell bottom="minor">10</cell><cell/><cell/>
+        </row>
+        <row>
+            <cell/><cell>478</cell><cell>468</cell><cell>495</cell><cell>487</cell><cell/><cell>?]</cell>
+        </row>
+    </tabular>
+    <p>
+        The numbers in the case of Heiberg include all propositions which
+        he has printed in the text; they include therefore XIII. 6<!-- XREF: Volume III, Elements XIII. 6, not in this book --> and III. 12<!-- XREF: Volume II, Elements III. 12, not in this book -->
+        now to be regarded as spurious, and X. 112<mdash/>115<!-- XREF: Volume III, Elements X. 112-115, not in this book --> which he brackets
+        as doubtful. He does not number the propositions in Books XIV., XV.,
+        but I conclude that the numbers in P reach at least 9 in XIV., and 9
+        in XV.
+    </p>
+    <!-- page 80 (PDF 93) -->
+    <p>
+        The <pubtitle>Fihrist</pubtitle> confirms the number 109 for Book X., from which
+        Klamroth concludes that Isḥāq's version was considered as by far the
+        most authoritative.
+    </p>
+    <p>
+        In the text of O, Book IV. consists of 17 propositions and Book
+        XIV. of 12, differing in this respect from its own table of contents; IV.
+        15, 16<!-- XREF: Volume II, Elements IV. 15, 16 (numbering of O), not in this book --> in O are really two proofs of the same proposition.
+    </p>
+    <p>
+        In al-Ḥajjāj's version Book I. consists of 47 propositions only, <xref ref="book-1-propositions-proposition-45" text="custom">I. 45</xref>
+        being omitted. It has also one proposition fewer in Book III., the
+        Heronic proposition III. 12<!-- XREF: Volume II, Elements III. 12, not in this book --> being no doubt omitted.
+    </p>
+    <p>
+        In speaking of particular propositions, I shall use Heiberg's
+        numbering, except where otherwise stated.
+    </p>
+    <p>
+        The difference of 10 propositions between Thābit-Isḥāq and
+        aṭ-Ṭūsī is accounted for thus:
+    </p>
+    <p>
+        (1) The three propositions VI. 12<!-- XREF: Volume II, Elements VI. 12, not in this book --> and X. 28, 29<!-- XREF: Volume III, Elements X. 28, 29, not in this book --> which both Isḥāq
+        and the Greek text have are omitted in aṭ-Ṭūsī.
+    </p>
+    <p>
+        (2) Isḥāq divides each of the propositions XIII. 1<mdash/>3<!-- XREF: Volume III, Elements XIII. 1-3, not in this book --> into two,
+        making six instead of three in aṭ-Ṭūsī and in the Greek.
+    </p>
+    <p>
+        (3) Isḥāq has four propositions (numbered by him VIII. 24, 25,
+        IX. 30, 31) which are neither in the Greek Euclid nor in aṭ-Ṭūsī.
+    </p>
+    <p>
+        Apart from the above differences al-Ḥajjāj (so far as we know),
+        Isḥāq and aṭ-Ṭūsī agree; but their Euclid shows many differences
+        from our Greek text. These differences we will classify as follows<fn>See Klamroth, pp. 275<mdash/>6, 280, 282<mdash/>4, 314<mdash/>15, 326; Heiberg, vol. V. pp. xcvi, xcvii.</fn>.
+    </p>
+    <!-- Original: 1. Propositions. (italic heading on a line of its own) -->
+    <paragraphs xml:id="ch7-propositions">
+        <title>1. <em>Propositions</em></title>
+        <p>
+            The Arabian Euclid omits VII. 20, 22<!-- XREF: Volume II, Elements VII. 20, 22 (Gregory's and August's numbering), not in this book --> of Gregory's and August's
+            editions (Heiberg, App. to Vol. II. pp. 428<ndash/>32); VIII. 16, 17<!-- XREF: Volume II, Elements VIII. 16, 17, not in this book -->; X. 7, 8,
+            13, 16, 24, 112, 113, 114<!-- XREF: Volume III, Elements X. 7, 8, 13, 16, 24, 112, 113, 114, not in this book -->, besides a lemma <foreign xml:lang="la">vulgo</foreign> X. 13<!-- XREF: Volume III, Elements X. 13, lemma, not in this book -->, the proposition
+            X. 117 of Gregory's edition, and the scholium at the end of the Book
+            (see for these Heiberg's Appendix to Vol. III. pp. 382, 408<mdash/>416);
+            XI. 38 in Gregory and August (Heiberg, App. to Vol. IV. p. 354);<!-- PDF 93: a speck after "Gregory" is not printed. -->
+            XII. 6, 13, 14<!-- XREF: Volume III, Elements XII. 6, 13, 14, not in this book -->; (also all but the first third of Book XV.).
+        </p>
+        <p>
+            The Arabian Euclid makes III. 11, 12<!-- XREF: Volume II, Elements III. 11, 12, not in this book --> into one proposition, and
+            divides some propositions (X. 31, 32<!-- XREF: Volume III, Elements X. 31, 32, not in this book -->; XI. 31, 34<!-- XREF: Volume III, Elements XI. 31, 34, not in this book -->; XIII. 1<mdash/>3<!-- XREF: Volume III, Elements XIII. 1-3, not in this book -->) into two
+            each.
+        </p>
+        <p>
+            The order is also changed in the Arabic to the following extent.
+            V. 12, 13<!-- XREF: Volume II, Elements V. 12, 13, not in this book --> are interchanged and the order in Books VI., VII., IX.<mdash/>XIII.
+            is:
+        </p>
+        <p>
+            VI. 1<mdash/>8, 13, 11, 12, 9, 10, 14<mdash/>17, 19, 20, 18, 21, 22, 24, 26, 23,
+            25, 27<mdash/>30, 32, 31, 33.
+        </p>
+        <p>
+            VII. 1<mdash/>20, 22, 21, 23<mdash/>28, 31, 32, 29, 30, 33<mdash/>39.
+        </p>
+        <p>
+            IX. 1<mdash/>13, 20, 14<mdash/>19, 21<mdash/>25, 27, 26, 28<mdash/>36, with two new propositions
+            coming before prop. 30.<!-- PDF 93: a speck over the first dash is not printed. -->
+        </p>
+        <p>
+            X. 1<mdash/>6, 9<mdash/>12, 15, 14, 17<mdash/>23, 26<mdash/>28, 25, 29<mdash/>30, 31, 32, 33<mdash/>111,
+            115.
+        </p>
+        <p>
+            XI. 1<mdash/>30, 31, 32, 34, 33, 35<mdash/>39.
+        </p>
+        <p>
+            XII. 1<mdash/>5, 7, 9, 8, 10, 12, 11, 15, 16<mdash/>18.
+        </p>
+        <p>
+            XIII. 1<mdash/>3, 5, 4, 6, 7, 12, 9, 10, 8, 11, 13, 15, 14, 16<mdash/>18.<!-- PDF 93: the mark after 5 is small and high, read as a broken comma. -->
+        </p>
+    </paragraphs>
+    <!-- page 81 (PDF 94) -->
+    <!-- Original: 2. Definitions. (italic heading on a line of its own) -->
+    <paragraphs xml:id="ch7-definitions">
+        <title>2. <em>Definitions</em></title>
+        <p>
+            The Arabic omits the following definitions: IV. Deff. 3<mdash/>7<!-- XREF: Volume II, Elements IV. Definitions 3-7, not in this book -->, VII.
+            Def. 9 (or 10)<!-- XREF: Volume II, Elements VII. Definition 9 (or 10), not in this book -->, XI. Deff. 5<mdash/>7, 15, 17, 23, 25<mdash/>28<!-- XREF: Volume III, Elements XI. Definitions 5-7, 15, 17, 23, 25-28, not in this book -->; but it has the
+            spurious definitions VI. Deff. 2, 5<!-- XREF: Volume II, Elements VI. Definitions 2, 5, not in this book -->, and those of <em>proportion</em> and <em>ordered
+            proportion</em> in Book V. (Deff. 8, 19 August), and wrongly interchanges
+            V. Deff. 11, 12<!-- XREF: Volume II, Elements V. Definitions 11, 12, not in this book --> and also VI. Deff. 3, 4<!-- XREF: Volume II, Elements VI. Definitions 3, 4, not in this book -->.
+        </p>
+        <p>
+            The order of the definitions is also different in Book VII. where,
+            after Def. 11, the order is 12, 14, 13, 15, 16, 19, 20, 17, 18, 21, 22, 23,
+            and in Book XI. where the order is 1, 2, 3, 4, 8, 10, 9, 13, 14, 16, 12, 21,
+            22, 18, 19, 20, 11, 24.
+        </p>
+    </paragraphs>
+    <!-- Original: 3. Lemmas and porisms. (italic heading on a line of its own) -->
+    <paragraphs xml:id="ch7-lemmas-porisms">
+        <title>3. <em>Lemmas and porisms</em></title>
+        <p>
+            All are omitted in the Arabic except the porisms to VI. 8<!-- XREF: Volume II, Elements VI. 8, Porism, not in this book -->, VIII. 2<!-- XREF: Volume II, Elements VIII. 2, Porism, not in this book -->,
+            X. 3<!-- XREF: Volume III, Elements X. 3, Porism, not in this book -->; but there are slight additions here and there, not found in the
+            Greek, e.g. in VIII. 14, 15<!-- XREF: Volume II, Elements VIII. 14, 15, not in this book --> (in K).
+        </p>
+    </paragraphs>
+    <!-- Original: 4. Alternative proofs. (italic heading on a line of its own) -->
+    <paragraphs xml:id="ch7-alternative-proofs">
+        <title>4. <em>Alternative proofs</em></title>
+        <p>
+            These are all omitted in the Arabic, except that in X. 105, 106<!-- XREF: Volume III, Elements X. 105, 106, not in this book --> they
+            are substituted for the genuine proofs; but one or two alternative
+            proofs are peculiar to the Arabic (VI. 32<!-- XREF: Volume II, Elements VI. 32, not in this book --> and VIII. 4, 6<!-- XREF: Volume II, Elements VIII. 4, 6, not in this book -->).
+        </p>
+        <p>
+            The analyses and syntheses to XIII. 1<mdash/>5<!-- XREF: Volume III, Elements XIII. 1-5, not in this book --> are also omitted in the
+            Arabic.
+        </p>
+    </paragraphs>
+    <p>
+        Klamroth is inclined, on a consideration of all these differences, to
+        give preference to the Arabian tradition over the Greek (1) <q>on
+        historical grounds,</q> subject to the proviso that no Greek MS. as
+        ancient as the 8th c. is found to contradict his conclusions, which are
+        based generally (2) on the improbability that the Arabs would have
+        <em>omitted</em> so much if they had found it in their Greek MSS., it being clear
+        from the <pubtitle>Fihrist</pubtitle> that the Arabs had already shown an anxiety for a
+        pure text, and that the old translators were subjected in this matter to
+        the check of public criticism. Against the <q>historical grounds,</q> Heiberg
+        is able to bring a considerable amount of evidence<fn>Heiberg in <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXIX., hist.-litt. Abth. p. 3 sqq.</fn>. First of all there
+        is the British Museum palimpsest (L) of the 7th or the beginning of
+        the 8th c. This has fragments of propositions in Book X. which are
+        omitted in the Arabic; the numbering of one proposition, which agrees
+        with the numbering in other Greek MS., is not comprehensible on
+        the assumption that eight preceding propositions were omitted in it,
+        as they are in the Arabic; and lastly, the readings in L are tolerably
+        like those of our MSS., and surprisingly like those of B. It is also to
+        be noted that, although P dates from the 10th c. only, it contains,
+        according to all appearance, an ante-Theonine recension.
+    </p>
+    <p>
+        Moreover there is positive evidence against certain omissions by
+        the Arabians. Aṭ-Ṭūsī omits VI. 12<!-- XREF: Volume II, Elements VI. 12, not in this book -->, but it is scarcely possible that,
+        if Eutocius had not had it, he would have quoted VI. 23<!-- XREF: Volume II, Elements VI. 23, not in this book --> by that
+        number<fn>Apollonius, ed. Heiberg, vol. II. p. 218, 3<mdash/>5.</fn>. This quotation of VI. 23<!-- XREF: Volume II, Elements VI. 23, not in this book --> by Eutocius also tells against
+        Isḥāq who has the proposition as VI. 25. Again, Simplicius quotes VI.
+        10<!-- XREF: Volume II, Elements VI. 10, not in this book --> by that number, whereas it is VI. 13 in Isḥāq; and Pappus quotes,
+        by number, XIII. 2<!-- XREF: Volume III, Elements XIII. 2, not in this book --> (Isḥāq 3, 4), XIII. 4<!-- XREF: Volume III, Elements XIII. 4, not in this book --> (Isḥāq 8), XIII. 16<!-- XREF: Volume III, Elements XIII. 16, not in this book --> (Isḥāq 19).
+        <!-- page 82 (PDF 95) -->
+        On the other hand the contraction of III. 11, 12<!-- XREF: Volume II, Elements III. 11, 12, not in this book --> into one proposition
+        in the Arabic tells in favour of the Arabic.
+    </p>
+    <p>
+        Further, the omission of certain porisms in the Arabic cannot be
+        supported; for Pappus quotes the porism to XIII. 17<!-- XREF: Volume III, Elements XIII. 17, Porism, not in this book --><fn>Pappus, V. p. 436, 5.</fn>, Proclus those
+        to <xref ref="book-2-propositions-proposition-4" text="custom">II. 4</xref>, III. 1<!-- XREF: Volume II, Elements III. 1, Porism, not in this book -->, VII. 2<!-- XREF: Volume II, Elements VII. 2, Porism, not in this book --><fn>Proclus, pp. 303<mdash/>4.</fn>, and Simplicius that to IV. 15<!-- XREF: Volume II, Elements IV. 15, Porism, not in this book -->.
+    </p>
+    <p>
+        Lastly, some propositions omitted in the Arabic are required in
+        later propositions. Thus X. 13<!-- XREF: Volume III, Elements X. 13, not in this book --> is used in X. 18, 22, 23, 26<!-- XREF: Volume III, Elements X. 18, 22, 23, 26, not in this book --> etc.; X. 17<!-- XREF: Volume III, Elements X. 17, not in this book -->
+        is wanted in X. 18, 26, 36<!-- XREF: Volume III, Elements X. 18, 26, 36, not in this book -->; XII. 6, 13<!-- XREF: Volume III, Elements XII. 6, 13, not in this book --> are required for XII. 11<!-- XREF: Volume III, Elements XII. 11, not in this book --> and XII.
+        15<!-- XREF: Volume III, Elements XII. 15, not in this book --> respectively.
+    </p>
+    <p>
+        It must also be remembered that some of the things which were
+        properly omitted by the Arabians are omitted or marked as doubtful
+        in Greek MSS. also, especially in P, and others are rightly suspected for
+        other reasons (e.g. a number of alternative proofs, lemmas, and porisms,
+        as well as the analyses and syntheses of XIII. 1<mdash/>5<!-- XREF: Volume III, Elements XIII. 1-5, not in this book -->). On the other
+        hand, the Arabic has certain interpolations peculiar to our inferior
+        MSS. (cf. the definition VI. Def. 2<!-- XREF: Volume II, Elements VI. Definition 2, not in this book --> and those of <em>proportion</em> and <em>ordered
+        proportion</em>).
+    </p>
+    <p>
+        Heiberg comes to the general conclusion that, not only is the
+        Arabic tradition not to be preferred offhand to that of the Greek MSS.,
+        but it must be regarded as inferior in authority. It is a question
+        how far the differences shown in the Arabic are due to the use of
+        Greek MSS. differing from those which have been most used as the
+        basis of our text, and how far to the arbitrary changes made by
+        the Arabians themselves. Changes of order and arbitrary omissions
+        could not surprise us, in view of the <xref ref="ch7-bodleian-preface" text="custom">preface above quoted</xref> from the
+        Oxford MS. of Thābit-Isḥāq, with its allusion to the many important
+        and necessary things left out by Abū 'l Wafā and to the author's
+        own rearrangement of Books XII., XIII. But there is evidence of
+        differences due to the use by the Arabs of other Greek MSS. Heiberg<fn><pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXIX., hist.-litt. Abth. p. 6 sqq.</fn>
+        is able to show considerable resemblances between the Arabic text
+        and the Bologna MS. b in that part of the MS. where it diverges so
+        remarkably from our other MSS. (see the short description of it above,
+        p. 49<!-- XREF: ch5, page 49 (PDF 62), the description of the Bologna MS. b -->); in illustration he gives a comparison of the proofs of XII. 7<!-- XREF: Volume III, Elements XII. 7, not in this book --> in b
+        and in the Arabic respectively, and points to the omission in both of
+        the proposition given in Gregory's edition as XI. 38, and to a remarkable
+        agreement between them as regards the order of the propositions
+        of Book XII. As above stated, the remarkable divergence of b only
+        affects Books XI. (at end) and XII.; and Book XIII. in b shows none
+        of the transpositions and other peculiarities of the Arabic. There
+        are many differences between b and the Arabic, especially in the
+        definitions of Book XI., as well as in Book XIII. It is therefore a
+        question whether the Arabians made arbitrary changes, or the Arabic
+        form is the more ancient, and b has been altered through contact
+        with other MSS. Heiberg points out that the Arabians must be alone
+        responsible for their definition of a prism, which only covers a prism
+        with a triangular base. This could not have been Euclid's own, for
+        the word <em>prism</em> already has the wider meaning in Archimedes, and
+        <!-- page 83 (PDF 96) -->
+        Euclid himself speaks of prisms with parallelograms and polygons
+        as bases (XI. 39<!-- XREF: Volume III, Elements XI. 39, not in this book -->; XII. 10<!-- XREF: Volume III, Elements XII. 10, not in this book -->). Moreover, a Greek would not have been
+        likely to leave out the definitions of the <q>Platonic</q> regular solids.
+    </p>
+    <p>
+        Heiberg considers that the Arabian translator had before him
+        a MS. which was related to b, but diverged still further from the rest
+        of our MSS. He does not think that there is evidence of the existence of
+        a redaction of Books I.<mdash/>X. similar to that of Books XI., XII. in b; for
+        Klamroth observes that it is the Books on solid geometry (XI.<mdash/>XIII.)
+        which are more remarkable than the others for omissions and shorter
+        proofs, and it is a noteworthy coincidence that it is just in these
+        Books that we have a divergent text in b.
+    </p>
+    <p>
+        An advantage in the Arabic version is the omission of VII. Def. 10<!-- XREF: Volume II, Elements VII. Definition 10, not in this book -->,
+        although, as Iamblichus had it, it may have been deliberately omitted
+        by the Arabic translator. Another advantage is the omission of the
+        analyses and syntheses of XIII. 1<mdash/>5<!-- XREF: Volume III, Elements XIII. 1-5, not in this book -->; but again these may have been
+        omitted purposely, as were evidently a number of porisms which
+        are really necessary.
+    </p>
+    <p>
+        One or two remarks may be added about the Arabic versions
+        as compared with one another. Al-Ḥajjāj's object seems to have
+        been less to give a faithful reflection of the original than to write
+        a useful and convenient mathematical text-book. One characteristic
+        of it is the careful references to earlier propositions when their results
+        are used. Such specific quotations of earlier propositions are rare in
+        Euclid; but in al-Ḥajjāj we find not only such phrases as <q>by prop.
+        so and so,</q> <q>which was proved</q> or <q>which we showed how to do in
+        prop. so and so,</q> but also still longer phrases. Sometimes he <em>repeats</em>
+        a construction, as in <xref ref="book-1-propositions-proposition-44" text="custom">I. 44</xref> where, instead of constructing <q>the parallelogram
+        <m>BEFG</m> equal to the triangle <m>C</m> in the angle <m>EBG</m> which is equal
+        to the angle <m>D</m></q> and placing it in a certain position, he produces <m>AB</m>
+        to <m>G</m>, making <m>BG</m> equal to half <m>DE</m> (the base of the triangle <m>CDE</m> in
+        his figure), and on <m>GB</m> so constructs the parallelogram <m>BHKG</m> by
+        <xref ref="book-1-propositions-proposition-42" text="custom">I. 42</xref> that it is equal to the triangle <m>CDE</m>, and its angle <m>GBH</m> is equal
+        to the given angle.
+    </p>
+    <p>
+        Secondly, al-Ḥajjāj, in the arithmetical books, in the theory of
+        proportion, in the applications of the Pythagorean <xref ref="book-1-propositions-proposition-47" text="custom">I. 47</xref>, and generally
+        where possible, illustrates the proofs by numerical examples. It is
+        true, observes Klamroth, that these examples are not apparently
+        separated from the commentary of an-Nairīzī, and might not therefore
+        have been due to al-Ḥajjāj himself; but the marginal notes to
+        the Hebrew translation in Munich MS. 36 show that these additions
+        were in the copy of al-Ḥajjāj used by the translator, for they expressly
+        give these proofs in numbers as variants taken from al-Ḥajjāj<fn>Klamroth, p. 310; Steinschneider, pp. 85<mdash/>6.</fn>.
+    </p>
+    <p>
+        These characteristics, together with al-Ḥajjāj's freer formulation
+        of the propositions and expansion of the proofs, constitute an intelligible
+        reason why Isḥāq should have undertaken a fresh translation
+        from the Greek. Klamroth calls Isḥāq's version a model of a good
+        translation of a mathematical text; the introductory and transitional
+        <!-- page 84 (PDF 97) -->
+        phrases are stereotyped and few in number, the technical terms are
+        simply and consistently rendered, and the less formal expressions
+        connect themselves as closely with the Greek as is consistent with
+        intelligibility and the character of the Arabic language. Only in
+        isolated cases does the formulation of definitions and enunciations
+        differ to any considerable extent from the original. In general, his
+        object seems to have been to get rid of difficulties and unevennesses
+        in the Greek text by neat devices, while at the same time giving a
+        faithful reproduction of it<fn>Klamroth, p. 290, illustrates Isḥāq's method by his way of distinguishing <foreign xml:lang="grc">ἐφαρμόζειν</foreign>
+        (to be congruent with) and <foreign xml:lang="grc">ἐφαρμόζεσθαι</foreign> (to be applied to), the confusion of which by translators
+        was animadverted on by Savile. Isḥāq avoided the confusion by using two entirely
+        different words.</fn>.
+    </p>
+    <p>
+        There are curious points of contact between the versions of
+        al-Ḥajjāj and Thābit-Isḥāq. For example, the definitions and
+        enunciations of propositions are often word for word the same.
+        Presumably this is owing to the fact that Isḥāq found these definitions
+        and enunciations already established in the schools in his
+        time, where they would no doubt be learnt by heart, and refrained
+        from translating them afresh, merely adopting the older version with
+        some changes<fn>Klamroth, pp. 310<mdash/>1.</fn>. Secondly, there is remarkable agreement between
+        the Arabic versions as regards the figures, which show considerable
+        variations from the figures of the Greek text, especially as regards
+        the letters; this is also probably to be explained in the same way,
+        all the later translators having most likely borrowed al-Ḥajjāj's
+        adaptation of the Greek figures<fn><foreign xml:lang="la">ibid.</foreign> p. 287.</fn>. Lastly, it is remarkable that the
+        version of Books XI.<mdash/>XIII. in the Kjøbenhavn MS. (K), purporting
+        to be by al-Ḥajjāj, is almost exactly the same as the Thābit-Isḥāq
+        version of the same Books in O. Klamroth conjectures that Isḥāq
+        may not have translated the Books on solid geometry at all, and that
+        Thābit took them from al-Ḥajjāj, only making some changes in order
+        to fit them to the translation of Isḥāq<fn><foreign xml:lang="la">ibid.</foreign> pp. 304<mdash/>5.</fn>.
+    </p>
+    <p>
+        From the facts (1) that aṭ-Ṭūsī's edition had the same number
+        of propositions (468) as al-Ḥajjāj's version, while Thābit-Isḥāq's had
+        478, and (2) that aṭ-Ṭūsī has the same careful references to earlier
+        propositions, Klamroth concludes that aṭ-Ṭūsī deliberately preferred
+        al-Ḥajjāj's version to that of Isḥāq<fn><foreign xml:lang="la">ibid.</foreign> p. 274.</fn>. Heiberg, however, points out
+        (1) that aṭ-Ṭūsī left out VI. 12<!-- XREF: Volume II, Elements VI. 12, not in this book --> which, if we may judge by Klamroth's
+        silence, al-Ḥajjāj had, and (2) al-Ḥajjāj's version had one proposition
+        less in Books I. and III. than aṭ-Ṭūsī has. Besides, in a passage quoted
+        by Ḥājī Khalfa<fn>Ḥājī Khalfa, I. p. 383.</fn> from aṭ-Ṭūsī, the latter says that <q>he separated the
+        things which, in the approved editions, were taken from the archetype
+        from the things which had been added thereto,</q> indicating that he
+        had compiled his edition from <em>both</em> the earlier translations<fn>Heiberg, <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXIX., hist.-litt. Abth. pp. 2, 3.</fn>.
+    </p>
+    <p>
+        There were a large number of Arabian commentaries on, or
+        reproductions of, the <pubtitle>Elements</pubtitle> or portions thereof, which will be
+        <!-- page 85 (PDF 98) -->
+        found fully noticed by Steinschneider<fn>Steinschneider, <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXXI., hist.-litt. Abth. pp. 86 sqq.</fn>. I shall mention here the
+        commentators etc. referred to in the <pubtitle>Fihrist</pubtitle>, with a few others.
+    </p>
+    <!-- The commentators are numbered paragraphs 1-31 in the original, each beginning with its
+         number; the part of each name printed in bold is <alert>. -->
+    <p>
+        1. Abū 'l ʿAbbās al-Faḍl b. Ḥātim <alert>an-Nairīzī</alert> (born at Nairīz,
+        died about 922) has already been mentioned<fn>Steinschneider, p. 86, <pubtitle>Fihrist</pubtitle> (tr. Suter), pp. 16, 67; Suter, <pubtitle>Die Mathematiker und
+        Astronomen der Araber</pubtitle> (1900), p. 45.</fn>. His commentary
+        survives, as regards Books I.<mdash/>VI., in the Codex Leidensis 399, 1, now in
+        course of publication by Besthorn and Heiberg, and as regards
+        Books I.<mdash/>X. in the Latin translation made by Gherard of Cremona
+        in the 11th c. and now published by Curtze from a Cracow MS.<fn><pubtitle>Supplementum ad Euclidis opera omnia</pubtitle>, ed. Heiberg and Menge, Leipzig, 1899.</fn> Its
+        importance lies mainly in the quotations from Heron and Simplicius.
+    </p>
+    <p>
+        2. Aḥmad b. ʿUmar <alert>al-Karābīsī</alert> (date uncertain, probably 9th<mdash/>10th
+        c.), <lq/>who was among the most distinguished geometers and
+        arithmeticians<fn><pubtitle>Fihrist</pubtitle>, pp. 16, 38; Steinschneider, p. 87; Suter, p. 65.</fn>.<rq/>
+    </p>
+    <p>
+        3. Al-ʿAbbās b. Saʿīd <alert>al-Jauharī</alert> (fl. 830) was one of the astronomical
+        observers under al-Ma'mūn, but devoted himself mostly to
+        geometry. He wrote a commentary to the whole of the <pubtitle>Elements</pubtitle>,
+        from the beginning to the end; also the <lq/>Book of the propositions
+        which he added to the first book of Euclid<fn><pubtitle>Fihrist</pubtitle>, pp. 16, 25; Steinschneider, p. 88; Suter, p. 12.</fn>.<rq/>
+    </p>
+    <p>
+        4. Muḥ. b. ʿĪsā Abū ʿAbdallāh <alert>al-Māhānī</alert> (d. between 874 and
+        884) wrote, according to the <pubtitle>Fihrist</pubtitle>, (1) a commentary on Eucl.
+        Book V., (2) <q>On proportion,</q> (3) <lq/>On the 26 propositions of the
+        first Book of Euclid which are proved without <foreign xml:lang="la">reductio ad absurdum</foreign><fn><pubtitle>Fihrist</pubtitle>, pp. 16, 25, 58.</fn>.<rq/>
+        The work <q>On proportion</q> survives and is probably identical with, or
+        part of, the commentary on Book V.<fn>Suter, p. 26, note, quotes the Paris MS. 2467, 16<degree/><!-- PDF 98: a raised small o after 16, written as a degree sign. --> containing the work <q>on proportion</q>
+        as the authority for this conjecture.</fn> He also wrote, what is not
+        mentioned by the <pubtitle>Fihrist</pubtitle>, a commentary on Eucl. Book X., a fragment
+        of which survives in a Paris MS.<fn>MS. 2457, 39<degree/> (cf. Woepcke in <pubtitle>Mém. prés. à l'acad. des sciences</pubtitle>, XIV., 1856, p. 669).</fn>
+    </p>
+    <p xml:id="ch7-commentator-5">
+        5. Abū Jaʿfar <alert>al-Khāzin</alert> (i.e. <q>the treasurer</q> or <q>librarian</q>), one
+        of the first mathematicians and astronomers of his time, was born in
+        Khurāsān and died between the years 961 and 971. The <pubtitle>Fihrist</pubtitle>
+        speaks of him as having written a commentary on the whole of the
+        <pubtitle>Elements</pubtitle><fn><pubtitle>Fihrist</pubtitle>, p. 17.</fn>, but only the commentary on the beginning of Book X.
+        survives (in Leiden, Berlin and Paris); therefore either the notes on
+        the rest of the Books have perished, or the <pubtitle>Fihrist</pubtitle> is in error<fn>Suter, p. 58, note b.</fn>. The
+        latter would seem more probable, for, at the end of his commentary,
+        al-Khāzin remarks that the rest had already been commented on by
+        Sulaimān b. ʿUṣma (Leiden MS.)<fn>Steinschneider, p. 89.</fn> or ʿOqba (Suter), to be mentioned
+        below. Al-Khāzin's method is criticised unfavourably in the preface
+        to the Oxford MS. quoted by Nicoll (see <xref ref="ch7-bodleian-preface" text="custom">p. 77</xref> above).
+    </p>
+    <p>
+        6. <alert>Abū 'l Wafā al-Būzjānī</alert> (940<ndash/>997), one of the greatest
+        Arabian mathematicians, wrote a commentary on the <pubtitle>Elements</pubtitle>, but
+        <!-- page 86 (PDF 99) -->
+        did not complete it<fn><pubtitle>Fihrist</pubtitle>, p. 17.</fn>. His method is also unfavourably regarded in
+        the same preface to the Oxford MS. 280. According to Ḥājī Khalfa, he
+        also wrote a book on geometrical constructions, in thirteen chapters.
+        Apparently a book answering to this description was compiled by a
+        gifted pupil from lectures by Abū 'l Wafā, and a Paris MS. (Anc. fonds
+        169) contains a Persian translation of this work, not that of Abū 'l Wafā
+        himself. An analysis of the work was given by Woepcke<fn>Woepcke, <pubtitle>Journal Asiatique</pubtitle>, Sér. V. T. V. pp. 218<mdash/>256 and 309<mdash/>359.</fn>, and some
+        particulars will be found in Cantor<fn><pubtitle>Gesch. d. Math.</pubtitle> vol. <m>\text{I}_3</m>, pp. 743<mdash/>6.</fn>. Abū 'l Wafā also wrote a
+        commentary on Diophantus, as well as a separate <lq/>book of proofs
+        to the propositions which Diophantus used in his book and to what
+        he (Abū 'l Wafā) employed in his commentary<fn><pubtitle>Fihrist</pubtitle>, p. 39; Suter, p. 71.</fn>.<rq/>
+    </p>
+    <p>
+        7. <alert>Ibn Rāhawaihi al-Arjānī</alert> also commented on Eucl. Book X.<fn><pubtitle>Fihrist</pubtitle>, p. 17; Suter, p. 17.</fn>
+    </p>
+    <p>
+        8. ʿAlī b. Aḥmad Abū 'l-Qāsim <alert>al-Anṭākī</alert> (d. 987) wrote a
+        commentary on the whole book<fn><pubtitle>Fihrist</pubtitle>, p. 17.</fn>; part of it seems to survive (from
+        the 5th Book onwards) at Oxford (Catal. MSS. orient. II. 281)<fn>Suter, p. 64.</fn>.
+    </p>
+    <p>
+        9. <alert>Sind b. ʿAlī</alert> Abū 'ṭ-Ṭaiyib was a Jew who went over to
+        Islam in the time of al-Ma'mūn, and was received among his astronomical
+        observers, whose head he became<fn><pubtitle>Fihrist</pubtitle>, p. 17, 29; Suter, pp. 13, 14.</fn> (about 830); he died after
+        864. He wrote a commentary on the whole of the <pubtitle>Elements</pubtitle>; <lq/>Abū
+        ʿAlī saw nine books of it, and a part of the tenth<fn><pubtitle>Fihrist</pubtitle>, p. 17.</fn>.<rq/> His book <q>On
+        the Apotomae and the Medials,</q> mentioned by the <pubtitle>Fihrist</pubtitle>, may be
+        the same as, or part of, his commentary on Book X.
+    </p>
+    <p>
+        10. Abū Yūsuf Yaʿqūb b. Muḥ. <alert>ar-Rāzī</alert> <lq/>wrote a commentary
+        on Book X., and that an excellent one, at the instance of Ibn al-ʿAmīd<fn><pubtitle>Fihrist</pubtitle>, p. 17; Suter, p. 66.</fn>.<rq/>
+    </p>
+    <p>
+        11. The <pubtitle>Fihrist</pubtitle> next mentions <alert>al-Kindī</alert> (Abū Yūsuf Yaʿqūb b.
+        Isḥāq b. aṣ-Ṣabbāḥ al-Kindī, d. about 873), as the author (1) of a
+        work <q>on the objects of Euclid's book,</q> in which occurs the statement
+        that the <pubtitle>Elements</pubtitle> were originally written by Apollonius, the carpenter
+        (see above, p. 5<!-- XREF: ch1, page 5 (PDF 18), the Arabian account of Apollonius the carpenter --> and note), (2) of a book <q>on the improvement of
+        Euclid's work,</q> and (3) of another <q>on the improvement of the 14th
+        and 15th Books of Euclid.</q> <lq/>He was the most distinguished man
+        of his time, and stood alone in the knowledge of the old sciences
+        collectively; he was called <sq>the philosopher of the Arabians</sq>; his
+        writings treat of the most different branches of knowledge, as logic,
+        philosophy, geometry, calculation, arithmetic, music, astronomy and
+        others<fn><pubtitle>Fihrist</pubtitle>, p. 17, 10<mdash/>15.</fn>.<rq/> Among the other geometrical works of al-Kindī mentioned
+        by the <pubtitle>Fihrist</pubtitle><fn>The mere catalogue of al-Kindī's works on the various branches of science takes up
+        four octavo pages (11<mdash/>15) of Suter's translation of the <pubtitle>Fihrist</pubtitle>.</fn> are treatises on the closer investigation of the results
+        of Archimedes concerning the measure of the diameter of a circle in
+        terms of its circumference, on the construction of the figure of the two
+        mean proportionals, on the approximate determination of the chords
+        <!-- page 87 (PDF 100) -->
+        of the circle, on the approximate determination of the chord (side) of
+        the nonagon, on the division of triangles and quadrilaterals and constructions
+        for that purpose, on the manner of construction of a circle
+        which is equal to the surface of a given cylinder, on the division of
+        the circle, in three chapters etc.
+    </p>
+    <p>
+        12. The physician <alert>Naẓīf</alert> b. Yumn (or Yaman) al-Qass (<q>the
+        priest</q>) is mentioned by the <pubtitle>Fihrist</pubtitle> as having seen a Greek copy
+        of Eucl. Book X. which had 40 more propositions than that which
+        was in general circulation (containing 109), and having determined
+        to translate it into Arabic<fn><pubtitle>Fihrist</pubtitle>, pp. 16, 17.</fn>. Fragments of such a translation exist
+        at Paris, Nos. 18 and 34 of the MS. 2457 (952, 2 Suppl. Arab. in
+        Woepcke's tract); No. 18 contains <lq/>additions to some propositions
+        of the 10th Book, existing in the Greek language<fn>Woepcke, <pubtitle>Mém. prés. à l'acad. des sciences</pubtitle>, XIV. pp. 666, 668.</fn>.<rq/> Naẓīf must have
+        died about 990<fn>Suter, p. 68.</fn>.
+    </p>
+    <p>
+        13. <alert>Yūḥannā</alert> b. Yūsuf b. al-Ḥārith b. al-Biṭrīq <alert>al-Qass</alert> (d. about
+        980) lectured on the <pubtitle>Elements</pubtitle> and other geometrical books, made
+        translations from the Greek, and wrote a tract on the <q>proof</q> of the
+        case of two straight lines both meeting a third and making with it,
+        on one side, two angles together less than two right angles<fn><pubtitle>Fihrist</pubtitle>, p. 38; Suter, p. 60.</fn>. Nothing
+        of his appears to survive, except that a tract <q>on rational and irrational
+        magnitudes,</q> No. 48 in the Paris MS. just mentioned, is attributed
+        to him.
+    </p>
+    <p>
+        14. Abū Muḥ. <alert>al-Ḥasan</alert> b. ʿUbaidallāh b. Sulaimān b. <alert>Wahb</alert>
+        (d. 901) was a geometer of distinction, who wrote works under the
+        two distinct titles <q>A commentary on the difficult parts of the work
+        of Euclid</q> and <lq/>The Book on Proportion<fn><pubtitle>Fihrist</pubtitle>, p. 26, and Suter's note, p. 60.</fn>.<rq/> Suter thinks that another
+        reading is possible in the case of the second title, and that it
+        may refer to the Euclidean work <lq/>on the divisions (of figures)<fn>Suter, p. 211, note 23.</fn>.<rq/>
+    </p>
+    <p>
+        15. <alert>Qusṭā b. Lūqā</alert> al-Baʿlabakkī (d. about 912), a physician,
+        philosopher, astronomer, mathematician and translator, wrote <q>on the
+        difficult passages of Euclid's book</q> and <lq/>on the solution of arithmetical
+        problems from the third book of Euclid<fn><pubtitle>Fihrist</pubtitle>, p. 43.</fn><rq/>; also an <q>introduction
+        to geometry,</q> in the form of question and answer<fn><pubtitle>Fihrist</pubtitle>, p. 43; Suter, p. 41.</fn>.
+    </p>
+    <p>
+        16. <alert>Thābit b. Qurra</alert> (826<ndash/>901), besides translating some parts
+        of Archimedes and Books V.<mdash/>VII. of the <pubtitle>Conics</pubtitle> of Apollonius, and
+        revising Isḥāq's translation of Euclid's <pubtitle>Elements</pubtitle>, also revised the translation
+        of the <pubtitle>Data</pubtitle> by the same Isḥāq and the book <pubtitle>On divisions of
+        figures</pubtitle> translated by an anonymous writer. We are told also
+        that he wrote the following works: (1) On the Premisses (Axioms,
+        Postulates etc.) of Euclid, (2) On the Propositions of Euclid, (3) On
+        the propositions and questions which arise when two straight lines
+        are cut by a third (or on the <q>proof</q> of Euclid's famous postulate).
+        The last tract is extant in the MS. discovered by Woepcke (Paris
+        2457, 32<degree/>). He is also credited with <q>an excellent work</q> in the
+        shape of an <q>Introduction to the Book of Euclid,</q> a treatise on
+        <!-- page 88 (PDF 101) -->
+        Geometry dedicated to Ismāʿil b. Bulbul, a Compendium of Geometry,
+        and a large number of other works for the titles of which reference
+        may be made to Suter, who also gives particulars as to which are
+        extant<fn>Suter, pp. 34<mdash/>8.</fn>.
+    </p>
+    <p>
+        17. Abū Saʿīd <alert>Sinān</alert> b. Thābit b. Qurra, the son of the translator
+        of Euclid, followed in his father's footsteps as geometer, astronomer
+        and physician. He wrote an <q>improvement of the book of ...... on
+        the Elements of Geometry, in which he made various additions to the
+        original.</q><!-- PDF 101: the gap in the title is printed as a row of six dots. --> It is natural to conjecture that <em>Euclid</em> is the name missing
+        in this description (by Ibn abī Uṣaibiʿa); Casiri has the name Aqāṭon<fn><pubtitle>Fihrist</pubtitle> (ed. Suter), p. 59, note 132; Suter, p. 52, note b.</fn>.
+        The latest editor of the <pubtitle>Ta'rīkh al-Ḥukamā</pubtitle>, however, makes the name
+        to be Iflāton (= Plato), and he refers to the statement by the <pubtitle>Fihrist</pubtitle>
+        and Ibn al-Qifṭī attributing to Plato a work on the Elements of
+        Geometry translated by Qusṭā. It is just possible, therefore, that at
+        the time of Qusṭā the Arabs were acquainted with a book on the
+        Elements of Geometry translated from the Greek, which they attributed
+        to Plato<fn>See Suter in <pubtitle>Bibliotheca Mathematica</pubtitle>, <m>\text{IV}_3</m>, 1903<ndash/>4, pp. 296<mdash/>7, review of Julius
+        Lippert's <pubtitle>Ibn al-Qifṭī. Ta'rīch al-ḥukamā</pubtitle>, Leipzig, 1903.</fn>. Sinān died in 943.
+    </p>
+    <p>
+        18. Abū Sahl Wījan (or Waijan) b. Rustam <alert>al-Kūhī</alert> (fl. 988),
+        born at Kūh in Ṭabaristān, a distinguished geometer and astronomer,
+        wrote, according to the <pubtitle>Fihrist</pubtitle>, a <q>Book of the Elements</q> after that
+        of Euclid<fn><pubtitle>Fihrist</pubtitle>, p. 40.</fn>; the 1st and 2nd Books survive at Cairo, and a part of
+        the 3rd Book at Berlin (5922)<fn>Suter, p. 75.</fn>. He wrote also a number of other
+        geometrical works: Additions to the 2nd Book of Archimedes on
+        the Sphere and Cylinder (extant at Paris, at Leiden, and in the India
+        Office), On the finding of the side of a heptagon in a circle (India
+        Office and Cairo), On two mean proportionals (India Office), which
+        last may be only a part of the Additions to Archimedes' On the Sphere
+        and Cylinder, etc.
+    </p>
+    <p>
+        19. Abū Naṣr Muḥ. b. Muḥ. b. Ṭarkhān b. Uzlaġ <alert>al-Fārābī</alert>
+        (870<ndash/>950) wrote a commentary on the difficulties of the introductory
+        matter to Books I. and V.<fn>Suter, p. 55.</fn> This appears to survive in the Hebrew
+        translation which is, with probability, attributed to Moses b. Tibbon<fn>Steinschneider, p. 92.</fn>.
+    </p>
+    <p>
+        20. Abū ʿAlī al-Ḥasan b. al-Ḥasan b. <alert>al-Haitham</alert> (about 965<ndash/>1039),
+        known by the name Ibn al-Haitham or Abū ʿAlī al-Baṣrī, was a
+        man of great powers and knowledge, and no one of his time approached
+        him in the field of mathematical science. He wrote several works on
+        Euclid the titles of which, as translated by Woepcke from Uṣaibiʿa,
+        are as follows<fn>Steinschneider, pp. 92<mdash/>3.</fn>:
+        <ol marker="1.">
+            <li>
+                Commentary and abridgment of the <pubtitle>Elements</pubtitle>.
+            </li>
+            <li>
+                Collection of the Elements of Geometry and Arithmetic,
+                drawn from the treatises of Euclid and Apollonius.
+            </li>
+            <li>
+                Collection of the Elements of the Calculus deduced from
+                the principles laid down by Euclid in his <pubtitle>Elements</pubtitle>.
+            </li>
+            <li>
+                <!-- page 89 (PDF 102) -->
+                Treatise on <q>measure</q> after the manner of Euclid's
+                <pubtitle>Elements</pubtitle>.
+            </li>
+            <li>
+                Memoir on the solution of the difficulties in Book I.
+            </li>
+            <li>
+                Memoir for the solution of a doubt about Euclid, relative
+                to Book V.
+            </li>
+            <li>
+                Memoir on the solution of a doubt about the stereometric
+                portion.
+            </li>
+            <li>
+                Memoir on the solution of a doubt about Book XII.
+            </li>
+            <li xml:id="ch7-haitham-memoir-x1">
+                Memoir on the division of the two magnitudes mentioned
+                in X. 1<!-- XREF: Volume III, Elements X. 1, not in this book --> (the theorem of exhaustion).
+            </li>
+            <li>
+                Commentary on the definitions in the work of Euclid
+                (where Steinschneider thinks that some more general expression
+                should be substituted for <q>definitions</q>).
+            </li>
+        </ol>
+    </p>
+    <p>
+        The last-named work (which Suter calls a commentary on the
+        <em>Postulates</em> of Euclid) survives in an Oxford MS. (Catal. MSS. orient.
+        I. 908) and in Algiers (1446, 1<degree/>).
+    </p>
+    <p>
+        A Leiden MS. (966) contains his Commentary <q>on the difficult
+        places</q> up to Book V. We do not know whether in this commentary,
+        which the author intended to form, with the commentary on the
+        Muṣādarāt, a sort of complete commentary, he had collected the
+        separate memoirs on certain doubts and difficult passages mentioned
+        in the above list.
+    </p>
+    <p>
+        A commentary on Book V. and following Books found in a
+        Bodleian MS. (Catal. II. p. 262) with the title <q>Commentary on Euclid
+        and solution of his difficulties</q> is attributed to b. Haitham; this might
+        be a continuation of the Leiden MS.
+    </p>
+    <p>
+        The memoir on X. 1<!-- XREF: Volume III, Elements X. 1, not in this book --> appears to survive at St Petersburg, MS. de
+        l'Institut des langues orient. 192, 5<degree/> (Rosen, Catal. p. 125).
+    </p>
+    <p>
+        21. <alert>Ibn Sīnā</alert>, known as <alert>Avicenna</alert> (980<ndash/>1037), wrote a Compendium
+        of Euclid, preserved in a Leiden MS. No. 1445, and forming
+        the geometrical portion of an encyclopaedic work embracing Logic,
+        Mathematics, Physics and Metaphysics<fn>Steinschneider, p. 92; Suter, p. 89.</fn>.
+    </p>
+    <p>
+        22. Aḥmad b. al-Ḥusain <alert>al-Ahwāzī</alert> al-Kātib wrote a commentary
+        on Book X., a fragment of which (some 10 pages) is to be
+        found at Leiden (970), Berlin (5923) and Paris (2467, 18<degree/>)<fn>Suter, p. 57.</fn>.
+    </p>
+    <p>
+        23. Naṣīraddīn <alert>aṭ-Ṭūsī</alert> (1201<ndash/>1274) who, as we have seen,
+        brought out a Euclid in two forms, wrote:
+        <ol marker="1.">
+            <li>
+                A treatise on the postulates of Euclid (Paris, 2467, 5<degree/>).
+            </li>
+            <li>
+                A treatise on the 5th postulate, perhaps only a part of
+                the foregoing (Berlin, 5942, Paris, 2467, 6<degree/>).
+            </li>
+            <li>
+                Principles of Geometry taken from Euclid, perhaps
+                identical with No. 1 above (Florence, Pal. 298).
+            </li>
+            <li>
+                105 problems out of the <pubtitle>Elements</pubtitle> (Cairo). He also edited
+                the <pubtitle>Data</pubtitle> (Berlin, Florence, Oxford etc.)<fn>Suter, pp. 150<mdash/>1.</fn>.
+            </li>
+        </ol>
+    </p>
+    <p>
+        24. Muḥ. b. Ashraf Shamsaddīn <alert>as-Samarqandī</alert> (fl. 1276) wrote
+        <q>Fundamental Propositions, being elucidations of 35 selected propositions
+        <!-- page 90 (PDF 103) -->
+        of the first Books of Euclid,</q> which are extant at Gotha (1496
+        and 1497), Oxford (Catal. I. 967, 2<degree/>), and Brit. Mus.<fn>Suter, p. 157.</fn>.
+    </p>
+    <p>
+        25. Mūsā b. Muḥ. b. Maḥmūd, known as <alert>Qāḍīzāde</alert> ar-Rūmī (i.e.
+        the son of the judge from Asia Minor), who died between 1436 and
+        1446, wrote a commentary on the <q>Fundamental Propositions</q> just
+        mentioned, of which many MSS. are extant<fn><foreign xml:lang="la">ibid.</foreign> p. 175.</fn>. It contained biographical
+        statements about Euclid alluded to above (p. 5<!-- XREF: ch1, page 5 (PDF 18), the footnote on the authorities quoted by Casiri and Ḥājī Khalfa -->, note).
+    </p>
+    <p>
+        26. Abū Dā'ūd Sulaimān b. <alert>ʿUqba</alert>, a contemporary of al-Khāzin
+        (see above, <xref ref="ch7-commentator-5" text="custom">No. 5</xref>), wrote a commentary on the second half of Book X.,
+        which is, at least partly, extant at Leiden (974) under the title <lq/>On
+        the binomials and apotomae found in the 10th Book of Euclid<fn><foreign xml:lang="la">ibid.</foreign> p. 56.</fn>.<rq/>
+    </p>
+    <p>
+        27. The Codex Leidensis 399, 1 containing al-Ḥajjāj's translation
+        of Books I.<mdash/>VI. is said to contain glosses to it by Saʿīd b. Masʿūd
+        b. al-Qass, apparently identical with Abū Naṣr Ġars al-Naʿma, son of
+        the physician Masʿūd b. al-Qass al-Baġdādī, who lived in the time of
+        the last Caliph al-Mustaʿṣim (d. 1258)<fn><foreign xml:lang="la">ibid.</foreign> pp. 153<mdash/>4, 227.</fn>.
+    </p>
+    <p>
+        28. Abū <alert>Muḥammad b. Abdalbāqī</alert> al-Baġdādī al-Faraḍī (d.
+        1141, at the age of over 70 years) is stated in the <pubtitle>Ta'rīkh al-Ḥukamā</pubtitle>
+        to have written an excellent commentary on Book X. of the <pubtitle>Elements</pubtitle>,
+        in which he gave numerical examples of the propositions<fn>Gartz, p. 14; Steinschneider, pp. 94<mdash/>5.</fn>. This is
+        published in Curtze's edition of an-Nairīzī where it occupies pages
+        252<mdash/>386<fn>Suter in <pubtitle>Bibliotheca Mathematica</pubtitle>, <m>\text{IV}_3</m>, 1903, pp. 25, 295; Suter has also an article on
+        its contents, <pubtitle>Bibliotheca Mathematica</pubtitle>, <m>\text{VII}_3</m>, 1906<ndash/>7, pp. 234<mdash/>251.</fn>.
+    </p>
+    <p>
+        29. Yaḥyā b. Muḥ. b. ʿAbdān b. ʿAbdalwāḥid, known by the
+        name of Ibn al-Lubūdī (1210<ndash/>1268), wrote a Compendium of Euclid,
+        and a short presentation of the postulates<fn>Steinschneider, p. 94; Suter, p. 146.</fn>.
+    </p>
+    <p>
+        30. Abū ʿAbdallāh Muḥ. b. Muʿādh al-Jayyānī wrote a commentary
+        on Eucl. Book V. which survives at Algiers (1446, 3<degree/>)<fn>Suter, <pubtitle>Nachträge und Berichtigungen</pubtitle>, in <pubtitle>Abhandlungen zur Gesch. der math. Wissenschaften</pubtitle>,
+        XIV., 1902, p. 170.</fn>.
+    </p>
+    <p>
+        31. Abū Naṣr Mansūr<!-- As printed (PDF 103): no dot under the s, though p. 75 (PDF 88) prints al-Manṣūr. --> b. ʿAlī b. ʿIrāq wrote, at the instance of
+        Muḥ. b. Aḥmad Abū 'r-Raiḥān al-Bīrūnī (973<ndash/>1048), a tract <q>on
+        a doubtful (difficult) passage in Eucl. Book XIII.</q> (Berlin, 5925)<fn>Suter, p. 81, and <pubtitle>Nachträge</pubtitle>, p. 172.</fn>.
     </p>
 </chapter>
