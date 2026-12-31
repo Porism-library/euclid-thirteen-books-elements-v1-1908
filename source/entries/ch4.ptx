@@ -2,7 +2,941 @@
 <!-- Original: IV. Proclus and his sources -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Proclus and his sources</title>
+    <!-- page 29 (PDF 42) -->
+    <!-- The printed heading "PROCLUS AND HIS SOURCES" carries footnote 1; PreTeXt allows no footnote in a title, so it hangs on the first words of the chapter. -->
     <p>
-        Not yet transcribed (printed pages 29-45).
+        It is well known<fn>My task in this chapter is made easy by the appearance, in the nick of time, of the
+        dissertation <pubtitle>De Procli fontibus</pubtitle> by J. G. van Pesch (Lugduni-Batavorum, Apud L. van
+        Nifterik, MDCCCC). The chapters dealing directly with the subject show a thorough
+        acquaintance on the part of the author with all the literature bearing on it; he covers
+        the whole field and he exercises a sound and sober judgment in forming his conclusions.
+        The same cannot always be said of his only predecessor in the same inquiry, Tannery
+        (in <pubtitle>La Géométrie grecque</pubtitle>, 1887), who often robs his speculations of much of their value
+        through his proneness to run away with an idea; he does so in this case, basing most of his
+        conclusions on an arbitrary and unwarranted assumption as to the significance of the words
+        <foreign xml:lang="grc">οἱ περί τινα</foreign> (e.g. <foreign xml:lang="grc">Ἥρωνα, Ποσειδώνιον</foreign> etc.) as used in Proclus.</fn> that the commentary of Proclus on Eucl. Book I.
+        is one of the two main sources of information as to the history of
+        Greek geometry which we possess, the other being the <pubtitle>Collection</pubtitle> of
+        Pappus. They are the more precious because the original works of
+        the forerunners of Euclid, Archimedes and Apollonius are lost, having
+        probably been discarded and forgotten almost immediately after the
+        appearance of the masterpieces of that great trio.
+    </p>
+    <p xml:id="ch4-p-simplicius">
+        Proclus himself lived 410<ndash/>485 A.D., so that there had already
+        passed a sufficient amount of time for the tradition relating to the
+        pre-Euclidean geometers to become obscure and defective. In this
+        connexion a passage is quoted from Simplicius<fn>Simplicius on Aristotle's <pubtitle>Physics</pubtitle>, ed. Diels, pp. 54<mdash/>69.</fn> who, in his account
+        of the quadrature of certain lunes by Hippocrates of Chios, while
+        mentioning two authorities for his statements, Alexander Aphrodisiensis
+        (about 220 A.D.) and Eudemus, says in one place<fn><em>ibid.</em> p. 68, 32.</fn>, <q>As
+        regards Hippocrates of Chios we must pay more attention to Eudemus,
+        <em>since he was nearer the times</em>, being a pupil of Aristotle.</q>
+    </p>
+    <p>
+        The importance therefore of a critical examination of Proclus'
+        commentary with a view to determining from what original sources
+        he drew need not be further emphasised.
+    </p>
+    <p>
+        Proclus received his early training in Alexandria, where Olympiodorus
+        was his instructor in the works of Aristotle, and mathematics
+        was taught him by one Heron<fn>Cf. Martin, <pubtitle>Recherches sur la vie et les ouvrages d'Héron d'Alexandrie</pubtitle>, pp. 240<mdash/>2.</fn> (of course a different Heron from the
+        <q><foreign xml:lang="la">mechanicus</foreign> Hero</q> of whom we have already spoken). He afterwards
+        went to Athens where he was imbued by Plutarch, and by
+        Syrianus, with the Neo-Platonic philosophy, to which he then devoted
+        <!-- page 30 (PDF 43) -->
+        heart and soul, becoming one of its most prominent exponents. He
+        speaks everywhere with the highest respect of his masters, and
+        was in turn regarded with extravagant veneration by his contemporaries,
+        as we learn from Marinus his pupil and biographer. On
+        the death of Syrianus he was put at the head of the Neo-Platonic
+        school. He was a man of untiring industry, as is shown by the
+        number of books which he wrote, including a large number of commentaries,
+        mostly on the dialogues of Plato. He was an acute
+        dialectician, and pre-eminent among his contemporaries in the
+        range of his learning<fn>Zeller calls him <q>Der Gelehrte, dem kein Feld damaligen Wissens verschlossen ist.</q></fn>; he was a competent mathematician; he was
+        even a poet. At the same time he was a believer in all sorts of
+        myths and mysteries and a devout worshipper of divinities both
+        Greek and Oriental.
+    </p>
+    <p>
+        Though he was a competent mathematician, he was evidently
+        much more a philosopher than a mathematician<fn>Van Pesch observes that in his commentaries on the <pubtitle>Timaeus</pubtitle> (pp. 671<mdash/>2) he speaks
+        as no real mathematician could have spoken. In the passage referred to the question is
+        whether the sun occupies a middle place among the planets. Proclus rejects the view of
+        Hipparchus and Ptolemy because <q><foreign xml:lang="grc">ὁ θεουργός</foreign></q> (sc. the Chaldean, says Zeller) thinks otherwise,
+        <q>whom it is not lawful to disbelieve.</q> Martin says rather neatly, <q>Pour Proclus, les
+        Éléments d'Euclide ont l'heureuse chance de n'être contredits ni par les Oracles chaldaïques,
+        ni par les spéculations des pythagoriciens anciens et nouveaux<ellipsis/><ellipsis/></q></fn>. This is shown
+        even in his commentary on Eucl. I., where, not only in the Prologues
+        (especially the first), but also in the notes themselves, he seizes any
+        opportunity for a philosophical digression. He says himself that he
+        attaches most importance to <lq/>the things which require deeper study
+        and contribute to the sum of philosophy<fn>Proclus, p. 84, 13.</fn><rq/>; alternative proofs, <em>cases</em>,
+        and the like (though he gives many) have no attraction for him;
+        and, in particular, he attaches no value to the addition of Heron to
+        I. 47<!-- XREF: book-1-propositions, Proposition 47 --><fn><em>ibid.</em> p. 429, 12.</fn>, which is of considerable mathematical interest. Though he
+        esteemed mathematics highly, it was only as a handmaid to philosophy.
+        He quotes Plato's opinion to the effect that <lq/>mathematics, as making
+        use of hypotheses, falls short of the non-hypothetical and perfect
+        science<fn><em>ibid.</em> p. 31, 20.</fn><rq/><ellipsis/><lq/>Let us then not say that Plato excludes mathematics
+        from the sciences, but that he declares it to be secondary to the one
+        supreme science<fn><em>ibid.</em> p. 32, 2.</fn>.<rq/> And again, while <q>mathematical science must be
+        considered desirable in itself, though not with reference to the needs
+        of daily life,</q> <lq/>if it is necessary to refer the benefit arising from it to
+        something else, we must connect that benefit with intellectual knowledge
+        (<foreign xml:lang="grc">νοερὰν γνῶσιν</foreign>), to which it leads the way and is a propaedeutic,
+        clearing the eye of the soul and taking away the impediments which
+        the senses place in the way of the knowledge of universals (<foreign xml:lang="grc">τῶν
+        ὅλων</foreign>)<fn><em>ibid.</em> p. 27, 27 to 28, 7; cf. also p. 21, 25, pp. 46, 47.</fn>.<rq/>
+    </p>
+    <p>
+        We know that in the Neo-Platonic school the younger pupils
+        learnt mathematics; and it is clear that Proclus taught this subject,
+        and that this was the origin of the commentary. Many passages
+        show him as a master speaking to scholars. Thus <lq/>we have illustrated
+        <!-- page 31 (PDF 44) -->
+        and made plain all these things in the case of the first problem, but
+        it is necessary that <em>my hearers</em> should make the same inquiry as
+        regards the others as well<fn>Proclus, p. 210, 18.</fn>,<rq/> and <lq/>I do not indicate these things as a
+        merely incidental matter but as preparing <em>us</em> beforehand for the
+        doctrine of the Timaeus<fn><em>ibid.</em> p. 384, 2.</fn>.<rq/> Further, the pupils whom he was
+        addressing were <em>beginners</em> in mathematics; for in one place he says
+        that he omits <q>for the present</q> to speak of the discoveries of those
+        who employed the curves of Nicomedes and Hippias for trisecting
+        an angle, and of those who used the Archimedean spiral for dividing
+        an angle in any given ratio, because these things would be too
+        difficult for beginners (<foreign xml:lang="grc">δυσθεωρήτους τοῖς εἰσαγομένοις</foreign>)<fn><em>ibid.</em> p. 272, 12.</fn>. Again, if
+        his pupils had not been beginners, it would not have been necessary
+        for Proclus to explain what is meant by saying that sides subtend
+        certain angles<fn><em>ibid.</em> p. 238, 12.</fn>, the difference between <em>adjacent</em> and <em>vertical</em> angles<fn><em>ibid.</em> p. 298, 14.</fn>
+        etc., or to exhort them, as he often does, to work out other particular
+        cases for themselves, for practice (<foreign xml:lang="grc">γυμνασίας ἕνεκα</foreign>)<fn>Cf. p. 224, 15 (on I. 2<!-- XREF: book-1-propositions, Proposition 2 -->).</fn>.
+    </p>
+    <p>
+        The commentary seems then to have been founded on Proclus'
+        lectures to beginners in mathematics. But there are signs that it
+        was revised and re-edited for a larger public; thus he gives notice in
+        one place<fn><em>ibid.</em> p. 84, 9.</fn> <q>to those who shall come upon</q> his work (<foreign xml:lang="grc">τοῖς ἐντευξομένοις</foreign>).
+        There are also passages which could not have been understood
+        by the beginners to whom he lectured, e.g. passages about the
+        cylindrical helix<fn><em>ibid.</em> p. 105.</fn>, conchoids and cissoids<fn><em>ibid.</em> p. 113.</fn>. These passages may have
+        been added in the revised edition, or, as van Pesch conjectures, the
+        explanations given in the lectures may have been much fuller and
+        more comprehensible to beginners, and they may have been shortened
+        on revision.
+    </p>
+    <p>
+        In his comments on the propositions of Euclid, Proclus generally
+        proceeds in this way: first he gives explanations regarding Euclid's
+        proofs, secondly he gives a few different cases, mainly for the sake of
+        practice, and thirdly he addresses himself to refuting objections
+        raised by cavillers to particular propositions. The latter class of
+        note he deems necessary because of <q>sophistical cavils</q> and the
+        attitude of the people who rejoiced in finding paralogisms and in
+        causing annoyance to scientific men<fn><em>ibid.</em> p. 375, 8.</fn>. His commentary does not
+        seem to have been written for the purpose of correcting or improving
+        Euclid. For there are very few passages of mathematical content
+        in which Proclus can be supposed to be propounding anything of his
+        own; nearly all are taken from the works of others, mostly earlier
+        commentators, so that, for the purpose of improving on or correcting
+        Euclid, there was no need for his commentary at all. Indeed only in
+        one place does he definitely bring forward anything of his own to get
+        over a difficulty which he finds in Euclid<fn><em>ibid.</em> pp. 368<mdash/>373.</fn>; this is where he tries to
+        <!-- page 32 (PDF 45) -->
+        prove the parallel-postulate, after first giving Ptolemy's attempt and
+        then pointing out objections to it. On the other hand there are a
+        number of passages in which he extols Euclid; thrice<fn>Proclus, p. 280, 9; p. 282, 20; pp. 335, 336.</fn> also he
+        supports Euclid against Apollonius where the latter had given proofs
+        which he considered better than Euclid's (I. 10, 11, and 23<!-- XREF: book-1-propositions, Propositions 10, 11, 23 -->).
+    </p>
+    <p>
+        Allusion must be made to the debated question whether Proclus
+        continued his commentaries beyond Book I. His intention to do so
+        is clear from the following passages. Just after the words above
+        quoted about the trisection etc. of an angle by means of certain curves
+        he says, <lq/>For we may perhaps more appropriately examine these
+        things on the third book, where the writer of the Elements bisects a
+        given circumference<fn><em>ibid.</em> p. 272, 14.</fn>.<rq/> Again, after saying that of all parallelograms
+        which have the same perimeter the square is the greatest <q>and the
+        rhomboid least of all,</q> he adds: <lq/>But this we will prove in another
+        place; for it is more appropriate to the (discussion of the) hypotheses
+        of the second book<fn><em>ibid.</em> p. 398, 18.</fn>.<rq/> Lastly, when alluding (on I. 45<!-- XREF: book-1-propositions, Proposition 45 -->) to the squaring
+        of the circle, and to Archimedes' proposition that any circle is equal
+        to the right-angled triangle in which the perpendicular is equal to the
+        radius of the circle and the base to its perimeter, he adds, <lq/>But of this
+        elsewhere<fn><em>ibid.</em> p. 423, 6.</fn><rq/>; this may imply an intention to treat of the subject on
+        Eucl. XII.<!-- XREF: Volume III, Elements XII, not in this book -->, though Heiberg doubts it<fn>Heiberg, <pubtitle>Euklid-Studien</pubtitle>, p. 165, note.</fn>. But it is clear that, at the time
+        when the commentary on Book I. was written, Proclus had not yet
+        begun to write on the other Books and was uncertain whether he
+        would be able to do so: for at the end he says<fn>Proclus, p. 432, 9.</fn>, <lq/>For my part, if I
+        should be able to discuss the other books<fn>The words in the Greek are: <foreign xml:lang="grc">εἰ μὲν δυνηθείημεν καὶ τοῖς λοιποῖς τὸν αὐτὸν τρόπον
+        ἐξελθεῖν</foreign>. For <foreign xml:lang="grc">ἐξελθεῖν</foreign> Heiberg would read <foreign xml:lang="grc">ἐπεξελθεῖν</foreign>.</fn> in the same manner, I
+        should give thanks to the gods; but, if other cares should draw me
+        away, I beg those who are attracted by this subject to complete the
+        exposition of the other books as well, following the same method, and
+        addressing themselves throughout to the deeper and better defined
+        questions involved<rq/> (<foreign xml:lang="grc">τὸ πραγματειῶδες πανταχοῦ καὶ εὐδιαίρετον
+        μεταδιώκοντας</foreign>).
+    </p>
+    <p>
+        There is in fact no satisfactory evidence that Proclus did actually
+        write any more commentaries than that on Book I., those who have
+        attributed to Proclus some of the scholia on the later books having
+        failed to prove their case<fn>Heiberg (<pubtitle>Euklid-Studien</pubtitle>, p. 166) gives reason for doubting the evidence adduced
+        by Wachsmuth, by which Knoche was persuaded to give up his original view that Proclus did
+        <em>not</em> write any more commentaries. Wachsmuth relies solely upon a Vatican MS. which has
+        at the head of a collection of scholia on Books I. (extracts from the extant commentary
+        of Proclus), II., V., VI., X. the title: <foreign xml:lang="grc">Εἰς τὰ Εὐκλείδου στοιχεῖα προλαμβανόμενα ἐκ τῶν Πρόκλου
+        σποράδην καὶ κατ᾽ ἐπιτομήν</foreign>. Heiberg holds that this title itself makes it probable that the
+        authorship ascribed to Proclus was restricted to the scholia on Book I.: otherwise how
+        could one understand the expression <foreign xml:lang="grc">προλαμβανόμενα ἐκ τῶν Πρόκλου</foreign>, which words would
+        suit extracts from Proclus' <em>prologues</em> well enough, but not the scholia to later Books?</fn>. The contrary view receives support from
+        two facts pointed out by Heiberg, viz. (1) that the scholiast's copy
+        of Proclus was not much better than our MSS.: in particular, it had
+        <!-- page 33 (PDF 46) -->
+        the same lacunae in the notes on I. 36, 37 and I. 41<mdash/>43<!-- XREF: book-1-propositions, Propositions 36, 37, 41-43 -->: and even this
+        fact makes it improbable that the scholiast had further commentaries
+        of Proclus which have vanished for us; (2) that there is no trace
+        in the scholia of the notes which Proclus promised in the passages
+        quoted above<fn>Heiberg, <pubtitle>Euklid-Studien</pubtitle>, pp. 167, 168.</fn>.
+    </p>
+    <p>
+        Coming now to the question of the sources of Proclus, we may say
+        that everything goes to show that his commentary is a compilation,
+        though a compilation <q>in the better sense</q> of the term<fn>Knoche, <pubtitle>Untersuchungen über des Proklus Diadochus Commentar zu Euklid's Elementen</pubtitle> (1862) p. 11.</fn>. He does
+        not even give us to understand that we shall find in it much of his own;
+        <q>let us,</q> he says, <lq/>now turn to the exposition of the theorems proved
+        by Euclid, selecting the more subtle of the comments made on them
+        by the ancient writers, and cutting down their interminable diffuseness<ellipsis/><fn>Proclus, p. 200, 10<mdash/>13.</fn><rq/>:
+        not a word about anything of his own. At the same time,
+        he seems to imply that he will not necessarily on each occasion quote
+        the source of each extract from an earlier commentary; and, in fact,
+        while he quotes the name of his authority in many places, especially
+        where the subject is important, in many others, where it is equally
+        certain that he is not giving anything of his own, he mentions no
+        authority. Thus he quotes Heron by name six times; but we now
+        know, from the commentary of an-Nairīzī, that a number of other
+        passages, where he mentions no name, are taken from Heron, and
+        among them the not unimportant addition of an alternative proof to
+        I. 19<!-- XREF: book-1-propositions, Proposition 19 -->. Hence we can by no means conclude that, where no authority
+        is mentioned, Proclus is giving notes of his own. The presumption is
+        generally the other way; and it is often possible to arrive at a conclusion,
+        either that a particular note is not Proclus' own, or that it
+        is definitely attributable to someone else, by applying the ordinary
+        principles of criticism. Thus, where the note shows an unmistakable
+        affinity to another which Proclus definitely attributes to some commentator
+        by name, especially when both contain some peculiar and
+        distinctive idea, we cannot have much doubt in assigning both to the
+        same commentator<fn>Instances of the application of this criterion will be found in the discussion of Proclus'
+        indebtedness to the commentaries of Heron, Porphyry and Pappus.</fn>. Again, van Pesch finds a criterion in the <em>form</em>
+        of a note, where the explanation is so condensed as to be only just
+        intelligible; the note is that in which a converse of I. 32<!-- XREF: book-1-propositions, Proposition 32 --> is proved<fn>Van Pesch attributes this converse and proof to Pappus, arguing from the fact that the
+        proof is followed by a passage which, on comparison with Pappus' note on the postulate that
+        all right angles are equal, he feels justified in assigning to Pappus. I doubt if the evidence is
+        sufficient.</fn>,
+        the proposition namely that a rectilineal figure which has all its
+        interior angles together equal to two right angles is a triangle.
+    </p>
+    <p>
+        It is not safe to attribute a passage to Proclus himself because he
+        uses the first person in such expressions as <q>I say</q> or <q>I will prove</q>
+        <mdash/>for he was in the habit of putting into his own words the substance
+        of notes borrowed from others<mdash/>nor because, in speaking of an
+        <!-- page 34 (PDF 47) -->
+        objection raised to a particular proposition, he uses such expressions
+        as <q>perhaps someone may object</q> (<foreign xml:lang="grc">ἴσως δ' ἄν τινες ἐνσταῖεν</foreign><ellipsis/>): for
+        sometimes other words in the same passage indicate that the objection
+        had actually been taken by someone<fn>Van Pesch illustrates this by an objection refuted in the note on I. 9<!-- XREF: book-1-propositions, Proposition 9 -->, p. 273, 11 sqq.
+        After using the above expression to introduce the objection, Proclus uses further on (p. 273, 25)
+        the term <q>they say</q> (<foreign xml:lang="grc">φασίν</foreign>).</fn>. Speaking generally, we shall
+        not be justified in concluding that Proclus is stating something new of
+        his own unless he indicates this himself in express terms.
+    </p>
+    <p>
+        As regards the form of Proclus' references to others by name, van
+        Pesch notes that he very seldom mentions the particular <em>work</em> from
+        which he is borrowing. If we leave out of account the references to
+        Plato's dialogues, there are only the following references to books:
+        the <pubtitle>Bacchae</pubtitle> of Philolaus<fn>Proclus, p. 22, 15.</fn>, the <pubtitle>Symmikta</pubtitle> of Porphyry<fn><em>ibid.</em> p. 56, 25.</fn>, Archimedes <pubtitle>On
+        the Sphere and Cylinder</pubtitle><fn><em>ibid.</em> p. 71, 18.</fn>, Apollonius <pubtitle>On the cochlias</pubtitle><fn><em>ibid.</em> p. 105, 5.</fn>, a book by
+        Eudemus on <pubtitle>The Angle</pubtitle><fn><em>ibid.</em> p. 125, 8.</fn>, a whole book of Posidonius directed against
+        Zeno of the Epicurean sect<fn><em>ibid.</em> p. 200, 2.</fn>, Carpus' <pubtitle>Astronomy</pubtitle><fn><em>ibid.</em> p. 241, 19.</fn>, Eudemus' <pubtitle>History of
+        Geometry</pubtitle><fn><em>ibid.</em> p. 352, 15.</fn>, and a tract by Ptolemy on the parallel-postulate<fn><em>ibid.</em> p. 362, 15.</fn>.
+    </p>
+    <p>
+        Again, Proclus does not always indicate that he is quoting something
+        at second-hand. He often does so, e.g. he quotes Heron as the
+        authority for a statement about Philippus, Eudemus as attributing a
+        certain theorem to Oenopides etc.; but he says on I. 12<!-- XREF: book-1-propositions, Proposition 12 --> that <q>Oenopides
+        first investigated this problem, thinking it useful for astronomy</q>
+        when he cannot have had Oenopides' work before him.
+    </p>
+    <p>
+        It has been said above that Proclus was in the habit of stating in
+        his own words the substance of the things which he borrowed. We
+        are prepared for this when we find him stating that he will select the
+        best things from ancient commentaries and <q>cut short their interminable
+        diffuseness,</q> that he will <q>briefly describe</q> (<foreign xml:lang="grc">συντόμως ἱστορῆσαι</foreign>)
+        the other proofs of I. 20<!-- XREF: book-1-propositions, Proposition 20 --> given by Heron and Porphyry and also the
+        proofs of I. 25<!-- XREF: book-1-propositions, Proposition 25 --> by Menelaus and Heron. But the best evidence is of
+        course to be found in the passages where he quotes works still extant,
+        e.g. those of Plato, Aristotle and Plotinus. Examination of these
+        passages shows great divergences from the original; even where he
+        purports to quote textually, using the expressions <q>Plato says,</q> or
+        <q>Plotinus says,</q> he by no means quotes word for word<fn>See the passages referred to by van Pesch (p. 70). The most glaring case is a passage
+        (p. 21, 19) where he quotes Plotinus, using the expression <q>Plotinus says<ellipsis/><ellipsis/></q> Comparison
+        with Plotinus, <pubtitle>Ennead.</pubtitle> I. 3, 3, shows that <em>very few</em> words are those of Plotinus himself; the
+        rest represent Plotinus' views in Proclus' own language.</fn>. In fact, he
+        seems to have had a positive distaste for quoting textually from other
+        works. He cannot conquer this even when quoting from Euclid; he
+        says in his note on I. 22<!-- XREF: book-1-propositions, Proposition 22 -->, <q>we will follow the words of the geometer</q>
+        but fails, nevertheless, to reproduce the text of Euclid unchanged<fn>Proclus, p. 330, 19 sqq.</fn>.
+    </p>
+    <p>
+        We now come to the sources themselves from which Proclus drew
+        <!-- page 35 (PDF 48) -->
+        in writing his commentary. Three have already been disposed of,
+        viz. Heron, Porphyry and Pappus, who had all written commentaries
+        on the <pubtitle>Elements</pubtitle><fn>See <xref ref="ch3-heron" text="custom">pp. 20</xref> to <xref ref="ch3-pappus" text="custom">27</xref> above.</fn>. We go on to
+    </p>
+    <!-- "Eudemus" is set in bold at the head of this paragraph, as a run-in heading that is also the subject of the sentence begun by "We go on to"; kept in the sentence as alert. -->
+    <p>
+        <alert>Eudemus</alert>, the pupil of Aristotle, who, among other works, wrote a
+        history of arithmetic, a history of astronomy, and a history of geometry.
+        The importance of the last mentioned work is attested by the frequent
+        use made of it by ancient writers. That there was no other history
+        of geometry written after the time of Eudemus seems to be proved by
+        the remark of Proclus in the course of his famous summary: <lq/>Those
+        who compiled histories bring the development of this science up to
+        this point. <em>Not much younger than these is Euclid</em><fn>Proclus, p. 68, 4<mdash/>7.</fn><ellipsis/>.<rq/> The loss of
+        Eudemus' history is one of the gravest which fate has inflicted upon
+        us, for it cannot be doubted that Eudemus had before him a number
+        of the actual works of earlier geometers, which, as before observed,
+        seem to have vanished completely when they were superseded by the
+        treatises of Euclid, Archimedes and Apollonius. As it is, we have to
+        be thankful for the fragments from Eudemus which such writers as
+        Proclus have preserved to us.
+    </p>
+    <p>
+        I agree with van Pesch<fn><pubtitle>De Procli fontibus</pubtitle>, pp. 73<mdash/>75.</fn> that there is no sufficient reason for
+        doubting that the work of Eudemus was accessible to Proclus at first
+        hand. For the later writers Simplicius and Eutocius refer to it in
+        terms such as leave no room for doubt that <em>they</em> had it before them.
+        I have already quoted a passage from Simplicius' account of the lunes
+        of Hippocrates to the effect that Eudemus must be considered the
+        best authority since he lived nearer the times<fn>See above, <xref ref="ch4-p-simplicius" text="custom">p. 29</xref>.</fn>. In the same place
+        Simplicius says<fn>Simplicius, <foreign xml:lang="la">loc. cit.</foreign>, ed. Diels, p. 60, 27.</fn>, <lq/>I will set out what Eudemus says word for word
+        (<foreign xml:lang="grc">κατὰ λέξιν λεγόμενα</foreign>), adding only a little explanation in the shape of
+        reference to Euclid's Elements <em>owing to the memorandum-like style of
+        Eudemus</em> (<foreign xml:lang="grc">διὰ τὸν ὑπομνηματικὸν τρόπον τοῦ Εὐδήμου</foreign>) who sets out
+        his explanations in the abbreviated form usual with ancient writers.
+        Now in the second book of the history of geometry he writes as
+        follows<!-- The page prints the mark of footnote 5 here too, a second time (after "says" above); the note, which cites the start of the passage, is attached at "says". -->.<rq/> It is not possible to suppose that Simplicius would have
+        written in this way about the style of Eudemus if he had merely been
+        copying certain passages second-hand out of some other author and
+        had not the original work itself to refer to. In like manner, Eutocius
+        speaks of the paralogisms handed down in connexion with the
+        attempts of Hippocrates and Antiphon to square the circle<fn>Archimedes, ed. Heiberg, vol. III. p. 264.</fn>, <q>with
+        which I imagine that those are accurately acquainted who have
+        examined (<foreign xml:lang="grc">ἐπεσκεμμένους</foreign>) the geometrical history of Eudemus and
+        know the Ceria Aristotelica.</q> How could the contemporaries of Eutocius
+        have <em>examined</em> the work of Eudemus unless it was still extant in
+        his time?
+    </p>
+    <p>
+        The passages in which Proclus quotes Eudemus by name as his
+        authority are as follows:
+    </p>
+    <p>
+        (1) On I. 26<!-- XREF: book-1-propositions, Proposition 26 --> he says that Eudemus in his history of geometry
+        <!-- page 36 (PDF 49) -->
+        referred this theorem to Thales, inasmuch as it was necessary to
+        Thales' method of ascertaining the distance of ships from the shore<fn>Proclus, p. 352, 14<mdash/>18.</fn>.
+    </p>
+    <p>
+        (2) Eudemus attributed to Thales the discovery of Eucl. I. 15<!-- XREF: book-1-propositions, Proposition 15 --><fn><em>ibid.</em> p. 299, 3.</fn>,
+        and
+    </p>
+    <p>
+        (3) to Oenopides the problem of I. 23<!-- XREF: book-1-propositions, Proposition 23 --><fn><em>ibid.</em> p. 333, 5.</fn>.
+    </p>
+    <p>
+        (4) Eudemus referred the discovery of the theorem in I. 32<!-- XREF: book-1-propositions, Proposition 32 --> to the
+        Pythagoreans, and gave their proof of it, which Proclus reproduces<fn><em>ibid.</em> p. 379, 1<mdash/>16.</fn>.
+    </p>
+    <p>
+        (5) On I. 44<!-- XREF: book-1-propositions, Proposition 44 --> Proclus tells us<fn><em>ibid.</em> p. 419, 15<mdash/>18.</fn> that Eudemus says that <q>these
+        things are ancient, being discoveries of the Pythagorean muse, the
+        application (<foreign xml:lang="grc">παραβολή</foreign>) of areas, their exceeding (<foreign xml:lang="grc">ὑπερβολή</foreign>) and
+        their falling short (<foreign xml:lang="grc">ἔλλειψις</foreign>).</q> The next words about the appropriation
+        of these terms (parabola, hyperbola and ellipse) by later
+        writers (i.e. Apollonius) to denote the conic sections are of course not
+        due to Eudemus.
+    </p>
+    <p xml:id="ch4-p-eudemus-not-named">
+        Coming now to notes where Eudemus is not named by Proclus,
+        we may fairly conjecture, with van Pesch, that Eudemus was really
+        the authority for the statements (1) that Thales first proved that a
+        circle is bisected by its diameter<fn><em>ibid.</em> p. 157, 10, 11.</fn> (though the proof by <foreign xml:lang="la">reductio ad
+        absurdum</foreign> which follows in Proclus cannot be attributed to Thales<fn>Cantor (<pubtitle>Gesch. d. Math.</pubtitle> <m>\text{I}_3</m>, p. 221) points out the connexion between the <foreign xml:lang="la">reductio ad
+        absurdum</foreign> and the analytical method said to have been discovered by Plato. Proclus gives
+        the proof by <foreign xml:lang="la">reductio ad absurdum</foreign> to meet an imaginary critic who desires a <em>mathematical</em>
+        proof; possibly Thales may have been satisfied with the argument in the same sentence
+        which mentions Thales, <q>the cause of the bisection being the unswerving course of the
+        straight line through the centre.</q></fn>),
+        (2) that <lq/>Plato made over to Leodamas the analytical method, by
+        means of which <em>it is recorded</em> (<foreign xml:lang="grc">ἱστόρηται</foreign>) that the latter too made
+        many discoveries in geometry<fn>Proclus, p. 211, 19<mdash/>23.</fn>,<rq/> (3) that the theorem of I. 5<!-- XREF: book-1-propositions, Proposition 5 --> was due
+        to Thales, and that for equal angles he used the more archaic
+        expression <q>similar</q> angles<fn><em>ibid.</em> p. 250, 20.</fn>, (4) that Oenopides first investigated
+        the problem of I. 12<!-- XREF: book-1-propositions, Proposition 12 -->, and that he called the perpendicular the
+        <term>gnomonic</term> line (<foreign xml:lang="grc">κατὰ γνώμονα</foreign>)<fn><em>ibid.</em> p. 283, 7<mdash/>10.</fn>, (5) that the theorem that only three
+        sorts of polygons can fill up the space round a point, viz. the
+        equilateral triangle, the square and the regular hexagon, was
+        Pythagorean<fn><em>ibid.</em> pp. 304, 11<mdash/>305, 3.</fn>. Eudemus may also be the authority for Proclus'
+        description of the two methods, referred to Plato and Pythagoras
+        respectively, of forming right-angled triangles in whole numbers<fn><em>ibid.</em> pp. 428, 7<mdash/>429, 9.</fn>.
+    </p>
+    <p>
+        We cannot attribute to Eudemus the beginning of the note on
+        I. 47<!-- XREF: book-1-propositions, Proposition 47 --> where Proclus says that <lq/>if we listen to those who like to
+        recount ancient history, we may find some of them referring this
+        theorem to Pythagoras and saying that he sacrificed an ox in honour
+        of his discovery<fn><em>ibid.</em> p. 426, 6<mdash/>9.</fn>.<rq/> As such a sacrifice was contrary to the Pythagorean
+        tenets, and Eudemus could not have been unaware of this,
+        the story cannot rest on his authority. Moreover Proclus speaks as
+        though he were not certain of the correctness of the tradition; indeed,
+        <!-- page 37 (PDF 50) -->
+        so far as the story of the sacrifice is concerned, the same thing is told
+        of Thales in connexion with his discovery that the angle in a semicircle
+        is a right angle<fn>Diogenes Laertius, I. 24, p. 6, ed. Cobet.</fn>, and Plutarch is not certain whether the ox
+        was sacrificed on the discovery of I. 47<!-- XREF: book-1-propositions, Proposition 47 --> or of the problem about
+        application of areas<fn>Plutarch, <pubtitle>non posse suaviter vivi secundum Epicurum</pubtitle>, 11; <pubtitle>Symp.</pubtitle> VIII. 2.</fn>. Plutarch's doubt suggests that he knew of no
+        evidence for the story beyond the vague allusion in the distich of
+        Apollodorus <q>Logisticus</q> (the <q>calculator</q>) cited by Diogenes
+        Laertius also<fn>Diog. Laert. VIII. 12, p. 207, ed. Cobet:
+        <!-- The two verses are set on lines of their own, centred, in the footnote. -->
+        <foreign xml:lang="grc">Ἡνίκα Πυθαγόρης τὸ περικλεὲς εὕρετο γράμμα,
+        κεῖν' ἐφ' ὅτῳ κλεινὴν ἤγαγε βουθυσίην.</foreign>
+        See on this subject Tannery, <pubtitle>La Géométrie grecque</pubtitle>, p. 105.</fn>; and Proclus may have had in mind this couplet with
+        the passages of Plutarch.
+    </p>
+    <p>
+        We come now to the question of the famous historical summary
+        given by Proclus<fn>Proclus, pp. 64<mdash/>70.</fn>. No one appears to maintain that Eudemus is the
+        author of even the early part of this summary in the form in which
+        Proclus gives it. It is, as is well known, divided into two distinct
+        parts, between which comes the remark, <lq/>Those who compiled
+        histories<fn>The plural is well explained by Tannery, <pubtitle>La Géométrie grecque</pubtitle>, pp. 73, 74. No doubt
+        the author of the summary tried to supplement Eudemus by means of any other histories
+        which threw light on the subject. Thus e.g. the allusion (p. 64, 21) to the Nile recalls
+        Herodotus. Cf. the expression in Proclus, p. 64, 19, <foreign xml:lang="grc">παρὰ τῶν πολλῶν ἱστόρηται</foreign>.</fn> bring the development of this science up to this point.
+        Not much younger than these is Euclid, who put together the
+        Elements, collecting many of the theorems of Eudoxus, perfecting
+        many others by Theaetetus, and bringing to irrefragable demonstration
+        the things which had only been somewhat loosely proved by his predecessors.<rq/>
+        Since Euclid was later than Eudemus, it is impossible that
+        Eudemus can have written this. Yet the style of the summary after
+        this point does not show any such change from that of the former
+        portion as to suggest different authorship. The author of the earlier
+        portion recurs frequently to the question of the origin of the
+        <em>elements</em> of geometry in a way in which no one would be likely to
+        do who was not later than Euclid; and it must be the same hand
+        which in the second portion connects Euclid's <pubtitle>Elements</pubtitle> with the
+        work of Eudoxus and Theaetetus<fn>Tannery, <pubtitle>La Géométrie grecque</pubtitle>, p. 75.</fn>.
+    </p>
+    <p>
+        If then the summary is the work of one author, and that author
+        not Eudemus, who is it likely to have been? Tannery answers that
+        it is Geminus<fn><em>ibid.</em> pp. 66<mdash/>75.</fn>; but I think, with van Pesch, that he has failed to
+        show why it should be Geminus rather than another. And certainly
+        the extracts which we have from Geminus' work suggest that the sort
+        of topics which it dealt with was quite different; they seem rather to
+        have been general questions of the <em>content</em> of mathematics, and even
+        Tannery admits that historical details could only have come incidentally
+        into the work<fn><em>ibid.</em> p. 19.</fn>.
+    </p>
+    <p>
+        Could the author have been Proclus himself? Circumstances
+        <!-- page 38 (PDF 51) -->
+        which seem to suggest this possibility are (1) that, as already stated,
+        the question of the origin of the <pubtitle>Elements</pubtitle> is kept prominent,
+        (2) that there is no mention of Democritus, whom Eudemus would
+        not be likely to have ignored, while a follower of Plato would be
+        likely enough to do him the injustice, following the example of Plato
+        who was an opponent of Democritus, never once mentions him, and
+        is said to have wished to burn all his writings<fn>Diog. Laertius, IX. 40, p. 237, ed. Cobet.</fn>, and (3) the allusion at
+        the beginning to the <q>inspired Aristotle</q> (<foreign xml:lang="grc">ὁ δαιμόνιος Ἀριστοτέλης</foreign>)<fn>Proclus, p. 64, 8.</fn>,
+        though this may easily have been inserted by Proclus in a quotation
+        made by him from someone else. On the other hand there are
+        considerations which suggest that Proclus himself was <em>not</em> the writer.
+        (1) The style of the whole passage is not such as to point to him
+        as the author. (2) If he wrote it, it is hardly conceivable that he
+        would have passed over in silence the discovery of the analytical
+        method, the invention of Plato to which he attached so much
+        importance<fn>Proclus, p. 211, 19 sqq.; the passage is quoted above, <xref ref="ch4-p-eudemus-not-named" text="custom">p. 36</xref>.</fn>.
+    </p>
+    <p>
+        There is nothing improbable in the conjecture that Proclus quoted
+        the summary from a compendium of Eudemus' history made by some
+        later writer: but as yet the question has not been definitely settled.
+        All that is certain is that the early part of the summary must have
+        been made up from scattered notices found in the great work of
+        Eudemus.
+    </p>
+    <p>
+        Proclus refers to another work of Eudemus besides the history,
+        viz. a book on <pubtitle>The Angle</pubtitle> (<foreign xml:lang="grc">βιβλίον περὶ γωνίας</foreign>)<fn><em>ibid.</em> p. 125, 8.</fn>. Tannery assumes
+        that this must have been part of the history, and uses this assumption
+        to confirm his idea that the history was arranged according to <em>subjects</em>,
+        not according to chronological order<fn>Tannery, <pubtitle>La Géométrie grecque</pubtitle>, p. 26.</fn>. The phraseology of Proclus
+        however unmistakably suggests a separate work; and that the
+        history was <em>chronologically</em> arranged seems to be clearly indicated by
+        the remark of Simplicius that Eudemus <q>also counted Hippocrates
+        among the more ancient writers</q> (<foreign xml:lang="grc">ἐν τοῖς παλαιοτέροις</foreign>)<fn>Simplicius, ed. Diels, p. 69, 23.</fn>.
+    </p>
+    <p>
+        The passage of Simplicius about the lunes of Hippocrates throws
+        considerable light on the style of Eudemus' history. Eudemus wrote
+        in a memorandum-like or summary manner (<foreign xml:lang="grc">τὸν ὑπομνηματικὸν τρόπον
+        τοῦ Εὐδήμου</foreign>)<fn><em>ibid.</em> p. 60, 29.</fn> when reproducing what he found in the ancient writers;
+        sometimes it is clear that he left out altogether proofs or constructions
+        of things by no means easy<fn>Cf. Simplicius, p. 63, 19 sqq.; p. 64, 25 sqq.; also Usener's note <q>de supplendis
+        Hippocratis quas omisit Eudemus constructionibus</q> added to Diels' preface, pp. xxiii<mdash/>xxvi.</fn>.
+    </p>
+    <!-- Original: run-in heading "Geminus." (bold, on a line of its own) -->
+    <paragraphs xml:id="ch4-geminus">
+        <title>Geminus</title>
+        <p>
+            The discussions about the date and birthplace of Geminus form a
+            whole literature, for an account of which I must refer the reader to the
+            recent edition by Manitius of <pubtitle>Gemini elementa astronomiae</pubtitle> (Teubner,
+            1898)<fn>See the appendix to this edition, pp. 237<mdash/>252.</fn>. It must suffice here to state the general conclusion arrived at
+            by Manitius<fn>pp. 251, 252.</fn>. Though the name looks like a Latin name (Gemĭnus),<!-- The mark over the i of "Gemĭnus" is read as a breve (short i); it is small and nearly flat, and could be a macron. -->
+            <!-- page 39 (PDF 52) -->
+            the consistent appearance of it in Greek with the properispomenon
+            accent (<foreign xml:lang="grc">Γεμῖνος</foreign>) leaves no room for doubt as to its Greek origin,
+            especially as it is found in inscriptions with the spelling <foreign xml:lang="grc">Γεμεῖνος</foreign>.
+            The name may be formed from the stem <foreign xml:lang="grc">γεμ</foreign> like <foreign xml:lang="grc">Ἐργῖνος</foreign> from <foreign xml:lang="grc">ἐργ</foreign>,
+            <foreign xml:lang="grc">Ἀλεξῖνος</foreign> from <foreign xml:lang="grc">ἀλεξ</foreign>. Cf. also the unmistakably Greek names <foreign xml:lang="grc">Ἰκτῖνος</foreign>,
+            <foreign xml:lang="grc">Κρατῖνος</foreign>. Geminus, a Stoic philosopher, born probably in the island
+            of Rhodes, was the author of a comprehensive work on the classification
+            of mathematics, and also wrote, about 73<ndash/>67 B.C., a not less
+            comprehensive commentary on the meteorological textbook of his
+            teacher Posidonius of Rhodes.
+        </p>
+        <p>
+            It is the former work in which we are specially interested here.
+            Though Proclus made great use of it, he does not mention its title,
+            unless we may suppose that, in the passage (p. 177, 24) where, after
+            quoting from Geminus a classification of lines which never meet, he
+            says, <q>these remarks I have selected from the <foreign xml:lang="grc">φιλοκαλία</foreign> of Geminus,</q>
+            <foreign xml:lang="grc">φιλοκαλία</foreign> is a title or an alternative title. Pappus however quotes a
+            work of Geminus <q>on the classification of the mathematics</q> (<foreign xml:lang="grc">ἐν τῷ
+            περὶ τῆς τῶν μαθημάτων τάξεως</foreign>)<fn>Pappus, ed. Hultsch, p. 1026, 9.</fn>, while Eutocius quotes from <q>the
+            sixth book of the doctrine of the mathematics</q> (<foreign xml:lang="grc">ἐν τῷ ἕκτῳ τῆς τῶν
+            μαθημάτων θεωρίας</foreign>)<fn>Apollonius, ed. Heiberg, vol. II. p. 170.</fn>. Tannery<fn>Tannery, <pubtitle>La Géométrie grecque</pubtitle>, pp. 18, 19.</fn> pointed out that the former title
+            corresponds well enough to the long extract<fn>Proclus, pp. 38, 1<mdash/>42, 8.</fn> which Proclus gives in
+            his first prologue, and also to the fragments contained in the <pubtitle>Anonymi
+            variae collectiones</pubtitle> published by Hultsch at the end of his edition of
+            Heron<fn>Heron, ed. Hultsch, pp. 246, 16<mdash/>249, 12.</fn>; but it does not suit most of the other passages borrowed by
+            Proclus. The correct title was therefore probably that given by
+            Eutocius, <pubtitle>The Doctrine</pubtitle>, or <pubtitle>Theory, of the Mathematics</pubtitle>; and Pappus
+            probably refers to one particular portion of the work, say the first
+            Book. If the sixth Book treated of conics, as we may conclude from
+            Eutocius, there must have been more Books to follow, because Proclus
+            has preserved us details about higher curves, which must have come
+            later. If again Geminus finished his work and wrote with the same
+            fulness about the other branches of mathematics as he did about
+            geometry, there must have been a considerable number of Books
+            altogether. At all events it seems to have been designed to give
+            a complete view of the whole science of mathematics, and in fact to
+            be a sort of encyclopaedia of the subject.
+        </p>
+        <p>
+            I shall now indicate first the certain, and secondly the probable,
+            obligations of Proclus to Geminus, in which task I have only to follow
+            van Pesch, who has embodied the results of Tittel's similar inquiry also<fn>Van Pesch, <pubtitle>De Procli fontibus</pubtitle>, pp. 97<mdash/>113. The dissertation of Tittel is entitled <pubtitle>De
+            Gemini Stoici studiis mathematicis</pubtitle> (1895).</fn>.
+            I shall only omit the passages as regards which a case for attributing
+            them to Geminus does not seem to me to have been made out.
+        </p>
+        <p>
+            First come the following passages which must be attributed to
+            Geminus, because Proclus mentions his name:
+        </p>
+        <!-- The numbered passages (1), (2), ... are set as indented paragraphs, each beginning with its number; they are kept as paragraphs with the printed numbers. -->
+        <p>
+            (1) (In the first prologue of Proclus<fn>Proclus, pp. 38, 1<mdash/>42, 8, except the allusion in p. 41, 8<mdash/>10, to Ctesibius and Heron and
+            their pneumatic devices (<foreign xml:lang="grc">θαυματοποιϊκή</foreign>), as regards which Proclus' authority may be Pappus
+            (VIII. p. 1024, 24<mdash/>27) who uses very similar expressions. Heron, even if not later than
+            Geminus, could hardly have been included in a historical work by him. Perhaps Geminus
+            may have referred to Ctesibius only, and Proclus may have inserted <q>and Heron</q> himself.</fn>) on the division of mathematical
+            <!-- page 40 (PDF 53) -->
+            sciences into arithmetic, geometry, mechanics, astronomy,
+            optics, geodesy, canonic (science of musical harmony), and logistic
+            (apparently arithmetical problems);
+        </p>
+        <p>
+            (2) (in the note on the definition of a straight line) on the
+            classification of lines (including curves) as simple (straight or circular)
+            and mixed, composite and incomposite, uniform (<foreign xml:lang="grc">ὁμοιομερεῖς</foreign>) and
+            non-uniform (<foreign xml:lang="grc">ἀνομοιομερεῖς</foreign>), lines <q>about solids</q> and lines produced
+            by cutting solids, including conic and spiric sections<fn>Proclus, pp. 103, 21<mdash/>107, 10; pp. 111, 1<mdash/>113, 3.</fn>;
+        </p>
+        <p>
+            (3) (in the note on the definition of a plane surface) on similar
+            distinctions extended to surfaces and solids<fn><em>ibid.</em> pp. 117, 14<mdash/>120, 12, where perhaps in the passage pp. 117, 22<mdash/>118, 23 we may
+            have Geminus' own words.</fn>;
+        </p>
+        <p xml:id="ch4-geminus-certain-4">
+            (4) (in the note on the definition of parallels) on lines which
+            <em>do not meet</em> (<foreign xml:lang="grc">ἀσύμπτωτοι</foreign>) but which are not on that account
+            parallel, e.g. a curve and its asymptote, showing that the property of
+            <em>not meeting</em> does not make lines parallel<mdash/>a favourite observation of
+            Geminus<mdash/>and, incidentally, on <em>bounded</em> lines or those which <em>enclose a
+            figure</em> and those which do not<fn><em>ibid.</em> pp. 176, 18<mdash/>177, 25; perhaps also p. 175. The note ends with the words
+            <q>These things too we have selected from Geminus' <foreign xml:lang="grc">Φιλοκαλία</foreign> for the elucidation of the
+            matters in question.</q> Tannery (p. 27) takes these words coming at the end of the commentary
+            on the definitions as referring to the whole of the portion of the commentary dealing
+            with the definitions. Van Pesch properly regards them as only applying to the note on
+            <em>parallels</em>. This seems to me clear from the use of the word <em>too</em> (<foreign xml:lang="grc">τοσαῦτα καί</foreign>).</fn>;
+        </p>
+        <p>
+            (5) (in the same note) the definition of parallels given by
+            Posidonius<fn>Proclus, p. 176, 5<mdash/>17.</fn>;
+        </p>
+        <p>
+            (6) on the distinction between postulates and axioms, the futility
+            of trying to prove axioms, as Apollonius tried to prove Axiom 1<!-- XREF: book-1-definitions, Common Notion 1 (probably) -->, and
+            the equal incorrectness of assuming what really requires proof, <lq/>as
+            Euclid did in the fourth postulate [equality of right angles] and in
+            the fifth postulate [the parallel-postulate]<fn><em>ibid.</em> pp. 178<mdash/>182, 4; pp. 183, 14<mdash/>184, 10; cf. p. 188, 3<mdash/>11.</fn><rq/>;
+        </p>
+        <p>
+            (7) on Postulates 1, 2, 3<!-- XREF: book-1-definitions, Postulates 1, 2, 3 -->, which Geminus makes depend on the
+            idea of a straight line being described by the motion of a point<fn><em>ibid.</em> p. 185, 6<mdash/>25.</fn>;
+        </p>
+        <p xml:id="ch4-geminus-certain-8">
+            (8) (in the note on Postulate 5<!-- XREF: book-1-definitions, Postulate 5 -->) on the inadmissibility in geometry
+            of an argument which is merely plausible, and the danger in this
+            particular case owing to the existence of lines which do converge
+            <foreign xml:lang="la">ad infinitum</foreign> and yet never meet<fn><em>ibid.</em> p. 192, 5<mdash/>29.</fn>;
+        </p>
+        <p>
+            (9) (in the note on I. 1<!-- XREF: book-1-propositions, Proposition 1 -->) on the subject-matter of geometry,
+            theorems, problems and <foreign xml:lang="grc">διορισμοί</foreign> (conditions of possibility) for
+            problems<fn><em>ibid.</em> pp. 200, 21<mdash/>202, 25.</fn>;
+        </p>
+        <p>
+            (10) (in the note on I. 5<!-- XREF: book-1-propositions, Proposition 5 -->) on a generalisation of I. 5 by Geminus
+            through the substitution for the rectilineal base of <q>one uniform line
+            (curve),</q> by means of which he proved that the only <q>uniform lines</q>
+            <!-- page 41 (PDF 54) -->
+            (alike in all their parts) are a straight line, a circle, and a cylindrical
+            helix<fn>Proclus, p. 251, 2<mdash/>11.</fn>;
+        </p>
+        <p>
+            (11) (in the note on I. 10<!-- XREF: book-1-propositions, Proposition 10 -->) on the question whether a line is made
+            up of indivisible parts (<foreign xml:lang="grc">ἀμερῆ</foreign>), as affecting the problem of bisecting
+            a given straight line<fn><em>ibid.</em> pp. 277, 25<mdash/>279, 11.</fn>;
+        </p>
+        <p>
+            (12) (in the note on I. 35<!-- XREF: book-1-propositions, Proposition 35 -->) on <em>topical</em>, or <em>locus</em>-theorems<fn><em>ibid.</em> pp. 394, 11<mdash/>395, 2 and p. 395, 13<mdash/>21.</fn>, where
+            the illustration of the equal parallelograms described between a
+            hyperbola and its asymptotes may also be due to Geminus<fn><em>ibid.</em> p. 395, 8<mdash/>12.</fn>.
+        </p>
+        <p>
+            Other passages which may fairly be attributed to Geminus, though
+            his name is not mentioned, are the following:
+        </p>
+        <p>
+            (1) in the prologue, where there is the same allusion as in the
+            passage <xref ref="ch4-geminus-certain-8" text="custom">(8)</xref> above to a remark of Aristotle that it is equally absurd to
+            expect scientific proofs from a rhetorician and to accept mere plausibilities
+            from a geometer<fn><em>ibid.</em> pp. 33, 21<mdash/>34, 1.</fn>;
+        </p>
+        <p>
+            (2) a passage in the prologue about the subject-matter, methods,
+            and bases of geometry, the latter including axioms and postulates<fn><em>ibid.</em> pp. 57, 9<mdash/>58, 3.</fn>;
+        </p>
+        <p>
+            (3) another on the definition and nature of <em>elements</em><fn><em>ibid.</em> pp. 72, 3<mdash/>75, 4.</fn>;
+        </p>
+        <p>
+            (4) a remark on the Stoic use of the term axiom for every simple
+            statement (<foreign xml:lang="grc">ἀπόφανσις ἁπλῆ</foreign>)<fn><em>ibid.</em> p. 77, 3<mdash/>6.</fn>;
+        </p>
+        <p>
+            (5) another discussion on theorems and problems<fn><em>ibid.</em> pp. 77, 7<mdash/>78, 13, and 79, 3<mdash/>81, 4.</fn>, in the middle
+            of which however there are some sentences by Proclus himself<fn><em>ibid.</em> pp. 78, 13<mdash/>79, 2.</fn>.
+        </p>
+        <p>
+            (6) another passage, in connexion with Def. 3<!-- XREF: book-1-definitions, Definition 3 -->, on lines including
+            or not including a figure (with which cf. part of the passage <xref ref="ch4-geminus-certain-4" text="custom">(4)</xref>
+            above)<fn><em>ibid.</em> pp. 102, 22<mdash/>103, 18.</fn>;
+        </p>
+        <p>
+            (7) a classification of different sorts of angles according as they
+            are contained by simple or mixed lines (or curves)<fn><em>ibid.</em> pp. 126, 7<mdash/>127, 1<!-- UNREADABLE: PDF page 54, footnote 12: the figure after the 1 of the last number is broken (10 or 12?) -->.</fn>;
+        </p>
+        <p>
+            (8) a similar classification of figures<fn><em>ibid.</em> pp. 159, 12<mdash/>160, 9.</fn>, and of plane figures<fn><em>ibid.</em> pp. 162, 27<mdash/>164, 6.</fn>;
+        </p>
+        <p>
+            (9) Posidonius' definition of a <em>figure</em><fn><em>ibid.</em> p. 143, 5<mdash/>11.</fn>;
+        </p>
+        <p>
+            (10) a classification of triangles into seven kinds<fn><em>ibid.</em> p. 168, 4<mdash/>12.</fn>;
+        </p>
+        <p>
+            (11) a note distinguishing lines (or curves) producible indefinitely
+            or not so producible, whether forming a figure or not forming a
+            figure (like the <q>single-turn spiral</q>)<fn><em>ibid.</em> p. 187, 19<mdash/>27.</fn>;
+        </p>
+        <p>
+            (12) passages distinguishing different sorts of problems<fn><em>ibid.</em> pp. 220, 7<mdash/>222, 14; also p. 330, 6<mdash/>9.</fn>, different
+            sorts of theorems<fn><em>ibid.</em> pp. 244, 14<mdash/>246, 12.</fn>, and two sorts of converses (complete and partial)<fn><em>ibid.</em> pp. 252, 5<mdash/>254, 20.</fn>;
+        </p>
+        <p>
+            (13) the definition of the term <q>porism</q> as used in the title of
+            Euclid's <pubtitle>Porisms</pubtitle>, as distinct from the other meaning of <lq/>corollary<fn><em>ibid.</em> pp. 301, 21<mdash/>302, 13.</fn><rq/>;
+        </p>
+        <p>
+            (14) a note on the Epicurean objection to I. 20<!-- XREF: book-1-propositions, Proposition 20 --> as being obvious
+            even to an ass<fn><em>ibid.</em> pp. 322, 4<mdash/>323, 3.</fn>;
+        </p>
+        <p>
+            (15) a passage on the properties of parallels, with allusions to
+            <!-- page 42 (PDF 55) -->
+            Apollonius' <pubtitle>Conics</pubtitle>, and the curves invented by Nicomedes, Hippias
+            and Perseus<fn>Proclus, pp. 355, 20<mdash/>356, 16.</fn>;
+        </p>
+        <p>
+            (16) a passage on the parallel-postulate regarded as the converse
+            of I. 17<!-- XREF: book-1-propositions, Proposition 17 --><fn><em>ibid.</em> p. 364, 9<mdash/>12; pp. 364, 20<mdash/>365, 4.</fn>.
+        </p>
+    </paragraphs>
+    <!-- The names of the other authors discussed below (Apollonius of Perga, Ptolemy, Posidonius, Carpus) are set in bold inside their sentences; kept as alert. -->
+    <p>
+        Of the authors to whom Proclus was indebted in a less degree the
+        most important is <alert>Apollonius of Perga</alert>. Two passages allude to his
+        <pubtitle>Conics</pubtitle><fn><em>ibid.</em> p. 71, 10; p. 356, 8, 6.<!-- The "p." before 356 is damaged in the print. --></fn>, one to a work on irrationals<fn><em>ibid.</em> p. 74, 23, 24.</fn>, and two to a treatise <pubtitle>On the
+        cochlias</pubtitle> (apparently the cylindrical helix) by Apollonius<fn><em>ibid.</em> pp. 105, 5, 6, 14, 15.<!-- The middle figure of "105" is broken in the print; read as 0 (cf. "p. 105, 5" for On the cochlias on page 34). --></fn>. But more
+        important for our purpose are six references to Apollonius in connexion
+        with elementary geometry.
+    </p>
+    <p>
+        (1) He appears as the author of an attempt to explain the idea
+        of a line (possessing length but no breadth) by reference to daily
+        experience, e.g. when we tell someone to measure, merely, the length
+        of a road or of a wall<fn><em>ibid.</em> p. 100, 5<mdash/>19.</fn>; and doubtless the similar passage showing
+        how we may in like manner get a notion of a surface (without depth)
+        is his also<fn><em>ibid.</em> p. 114, 20<mdash/>25.</fn>.
+    </p>
+    <p>
+        (2) He gave a new general definition of an angle<fn><em>ibid.</em> p. 123, 15<mdash/>19 (cf. p. 124, 17, p. 125, 17).</fn>.
+    </p>
+    <p>
+        (3) He tried to prove certain axioms<fn><em>ibid.</em> p. 183, 13, 14.</fn>, and Proclus gives his
+        attempt to prove Axiom 1<!-- XREF: book-1-definitions, Common Notion 1 (probably) -->, word for word<fn><em>ibid.</em> pp. 194, 25<mdash/>195, 5.</fn>.
+    </p>
+    <p>
+        Proclus further quotes:
+    </p>
+    <p>
+        (4) Apollonius' solution of the problem in Eucl. I. 10<!-- XREF: book-1-propositions, Proposition 10 -->, avoiding
+        Euclid's use of I. 9<!-- XREF: book-1-propositions, Proposition 9 --><fn><em>ibid.</em> pp. 279, 16<mdash/>280, 4.</fn>,
+    </p>
+    <p>
+        (5) his solution of the problem in I. 11<!-- XREF: book-1-propositions, Proposition 11 -->, differing only slightly
+        from Euclid's<fn><em>ibid.</em> p. 282, 8<mdash/>19.</fn>, and
+    </p>
+    <p>
+        (6) his solution of the problem in I. 23<!-- XREF: book-1-propositions, Proposition 23 --><fn><em>ibid.</em> pp. 335, 16<mdash/>336, 5.</fn>.
+    </p>
+    <p>
+        Heiberg<fn><pubtitle>Philologus</pubtitle>, vol. XLIII. p. 489.</fn> conjectures that Apollonius departed from Euclid's
+        method in these propositions because he objected to solving problems
+        of a more general, by means of problems of a more particular,
+        character. Proclus however considers all three solutions inferior to
+        Euclid's; and his remarks on Apollonius' handling of these elementary
+        matters generally suggest that he was nettled by criticisms
+        of Euclid in the work containing the things which he quotes from
+        Apollonius, just as we conclude that Pappus was offended by the
+        remarks of Apollonius about Euclid's incomplete treatment of the
+        <lq/>three- and four-line locus<fn>See above, pp. 2, 3.<!-- XREF: ch1, page 2 (PDF 15) to page 3 (PDF 16), Pappus on Apollonius' remarks about Euclid's treatment of the three- and four-line locus --></fn>.<rq/> If this was the case, Proclus can hardly
+        have got his information about these things at second-hand; and
+        there seems to be no reason to doubt that he had the actual work of
+        Apollonius before him. This work may have been the treatise
+        mentioned by Marinus in the words <q>Apollonius in his general
+        treatise</q> (<foreign xml:lang="grc">Ἀπολλώνιος ἐν τῇ καθόλου πραγματείᾳ</foreign>)<fn><pubtitle>Marinus in Euclidis Data</pubtitle>, ed. Menge, p. 234, 16.</fn>. If the notice
+        in the <pubtitle>Fihrist</pubtitle><fn><pubtitle>Fihrist</pubtitle>, tr. Suter, p. 19.</fn> stating, on the authority of Thābit b. Qurra, that
+        <!-- page 43 (PDF 56) -->
+        Apollonius wrote a tract on the parallel-postulate be correct, it may
+        have been included in the same work. We may conclude generally
+        that, in it, Apollonius tried to remodel the beginnings of geometry,
+        reducing the number of axioms, appealing, in his definitions of lines,
+        surfaces etc., more to experience than to abstract reason, and
+        substituting for certain proofs others of a more general character.
+    </p>
+    <p>
+        The probabilities are that, in quoting from the tract of <alert>Ptolemy</alert> in
+        which he tried to prove the parallel-postulate, Proclus had the actual
+        work before him. For, after an allusion to it as <lq/>a certain book<fn>Proclus, p. 191, 23.</fn><rq/>
+        he gives two long extracts<fn><em>ibid.</em> pp. 362, 14<mdash/>363, 18; pp. 365, 7<mdash/>367, 27.</fn>, and at the beginning of the second
+        indicates the title of the tract, <q>in the (book) about the meeting of
+        straight lines produced from (angles) less than two right angles,</q> as
+        he has very rarely done in other cases.
+    </p>
+    <p>
+        Certain things from <alert>Posidonius</alert> are evidently quoted at second-hand,
+        the authority being Geminus (e.g. the definitions of <em>figure</em> and
+        <em>parallels</em>); but besides these we have quotations from a separate work
+        which he wrote to controvert Zeno of Sidon, an Epicurean who had
+        sought to destroy the whole of geometry<fn><em>ibid.</em> p. 200, 1<mdash/>3.</fn>. We are told that Zeno
+        had argued that, even if we admit the fundamental principles (<foreign xml:lang="grc">ἀρχαί</foreign>)
+        of geometry, the deductions from them cannot be proved without the
+        admission of something else as well, which has not been included in
+        the said principles<fn><em>ibid.</em> pp. 199, 11<mdash/>200, 1.</fn>. On I. 1<!-- XREF: book-1-propositions, Proposition 1 --> Proclus gives at some length the arguments
+        of Zeno and the reply of Posidonius as regards this proposition<fn><em>ibid.</em> pp. 214, 18<mdash/>215, 13; pp. 216, 10<mdash/>218, 11.</fn>.
+        In this case Zeno's <q>something else</q> which he considers to be
+        assumed is the fact that two straight lines cannot have a common
+        segment, and then, as regards the <q>proof</q> of it by means of the
+        bisection of a circle by its diameter, he objects that it has been
+        assumed that two <em>circumferences</em> (arcs) of circles cannot have a
+        common part. Lastly, he makes up, for the purpose of attacking it,
+        another supposed <q>proof</q> of the fact that two straight lines cannot
+        have a common part. Proclus appears, more than once, to be quoting
+        the actual words of Zeno and Posidonius; in particular, two expressions
+        used by Posidonius about <q>the acrid Epicurean</q> (<foreign xml:lang="grc">τὸν δριμὺν
+        Ἐπικούρειον</foreign>)<fn><em>ibid.</em> p. 216, 21.</fn> and his <q>misrepresentations</q> (<foreign xml:lang="grc">Ποσειδώνιός φησι τὸν
+        Ζήνωνα συκοφαντεῖν</foreign>)<fn><em>ibid.</em> p. 218, 1.</fn>. It is not necessary to suppose that Proclus
+        had the original work of Zeno before him, because Zeno's arguments
+        may easily have been got from Posidonius' reply; but he would
+        appear to have quoted direct from the latter at all events.
+    </p>
+    <p>
+        The work of <alert>Carpus</alert> <foreign xml:lang="la">mechanicus</foreign> (a treatise on astronomy) quoted
+        from by Proclus<fn><em>ibid.</em> pp. 241, 19<mdash/>243, 11.</fn> must have been accessible to him at first-hand,
+        because a portion of the extract from it about the relation of theorems
+        and problems<fn><em>ibid.</em> pp. 242, 22<mdash/>243, 11.</fn> is reproduced word for word. Moreover, if he were not
+        using the book itself, Proclus would hardly be in a position to question
+        whether the introduction of the subject of theorems and problems
+        <!-- page 44 (PDF 57) -->
+        was opportune in the place where it was found (<foreign xml:lang="grc">εἰ μὲν κατὰ καιρὸν ἢ
+        μή, παρείσθω πρὸς τὸ παρόν</foreign>)<fn>Proclus, p. 241, 21, 22.</fn>.
+    </p>
+    <p>
+        It is of course evident that Proclus had before him the original
+        works of Plato, Aristotle, Archimedes and Plotinus, as well as the
+        <pubtitle>Συμμικτά</pubtitle> of Porphyry and the works of his master Syrianus (<foreign xml:lang="grc">ὁ ἡμέτερος
+        καθηγεμών</foreign>)<fn><em>ibid.</em> p. 123, 19.</fn>, from whom he quotes in his note on the definition of an
+        angle. Tannery also points out that he must have had before him a
+        group of works representing the Pythagorean tradition on its mystic,
+        as distinct from its mathematical, side, from Philolaus downwards, and
+        comprising the more or less apocryphal <foreign xml:lang="grc">ἱερὸς λόγος</foreign> of Pythagoras, the
+        Oracles (<foreign xml:lang="grc">λόγια</foreign>), and Orphic verses<fn>Tannery, <pubtitle>La Géométrie grecque</pubtitle>, pp. 25, 26.</fn>.
+    </p>
+    <p>
+        Besides quotations from writers whom we can identify with more
+        or less certainty, there are many other passages which are doubtless
+        quoted from other commentators whose names we do not know. A
+        list of such passages is given by van Pesch<fn>Van Pesch, <pubtitle>De Procli fontibus</pubtitle>, p. 139.</fn>, and there is no need to
+        cite them here.
+    </p>
+    <p>
+        Van Pesch also gives at the end of his work<fn><em>ibid.</em> p. 155.</fn> a convenient list of
+        the books which, as the result of his investigation, he deems to have
+        been accessible to and directly used by Proclus. The list is worth
+        giving here, on the same ground of convenience. It is as follows:
+        <!-- The list is set as indented lines; the ditto marks under "commentary on the Elements of Euclid" are written as rq (closing double quotation marks), the nearest PreTeXt character. -->
+        <ul marker="">
+            <li>Eudemus: <pubtitle>history of geometry</pubtitle>.</li>
+            <li>Geminus: <pubtitle>the theory of the mathematical sciences</pubtitle>.</li>
+            <li>Heron: <pubtitle>commentary on the Elements of Euclid</pubtitle>.</li>
+            <li>Porphyry: <rq/> <rq/> <rq/></li>
+            <li>Pappus: <rq/> <rq/> <rq/></li>
+            <li>Apollonius of Perga: a work relating to elementary geometry.</li>
+            <li>Ptolemy: <pubtitle>on the parallel-postulate</pubtitle>.</li>
+            <li>Posidonius: a book controverting Zeno of Sidon.</li>
+            <li>Carpus: <pubtitle>astronomy</pubtitle>.</li>
+            <li>Syrianus: a discussion on the <em>angle</em>.</li>
+            <li>Pythagorean philosophical tradition.</li>
+            <li>Plato's works.</li>
+            <li>Aristotle's works.</li>
+            <li>Archimedes' works.</li>
+            <li>Plotinus: <pubtitle>Enneades</pubtitle>.</li>
+        </ul>
+    </p>
+    <p>
+        Lastly we come to the question what passages, if any, in the
+        commentary of Proclus represent his own contributions to the subject.
+        As we have seen, the <foreign xml:lang="la">onus probandi</foreign> must be held to rest upon him
+        who shall maintain that a particular note is original on the part of
+        Proclus. Hence it is not enough that it should be impossible to point
+        to another writer as the probable source of a note; we must have a
+        <em>positive</em> reason for attributing it to Proclus. The criterion must therefore
+        be found either (1) in the general terms in which Proclus points
+        out the deficiencies in previous commentaries and indicates the
+        respects in which his own will differ from them, or (2) in specific
+        expressions used by him in introducing particular notes which may
+        <!-- page 45 (PDF 58) -->
+        indicate that he is giving his own views. Besides indicating that he
+        paid more attention than his predecessors to questions requiring
+        deeper study (<foreign xml:lang="grc">τὸ πραγματειῶδες</foreign>) and <q>pursued clear distinctions</q>
+        (<foreign xml:lang="grc">τὸ εὐδιαίρετον μεταδιώκοντας</foreign>)<fn>Proclus, p. 84, 13, p. 432, 14, 15.</fn><mdash/>by which he appears to imply that
+        his predecessors had confused the different departments of their
+        commentaries, viz. lemmas, cases, and objections (<foreign xml:lang="grc">ἐνστάσεις</foreign>)<fn>Cf. <em>ibid.</em> p. 289, 11<mdash/>15; p. 432, 15<mdash/>17.</fn><mdash/>Proclus
+        complains that the earlier commentators had failed to indicate the
+        ultimate grounds or <em>causes</em> of propositions<fn><em>ibid.</em> p. 432, 17.</fn>. Although it is from
+        Geminus that he borrowed a passage maintaining that it is one of the
+        proper functions of geometry to inquire into causes (<foreign xml:lang="grc">τὴν αἰτίαν καὶ
+        τὸ διὰ τί</foreign>)<fn><em>ibid.</em> p. 202, 9<mdash/>25.</fn>, yet it is not likely that Geminus dealt with Euclid's
+        propositions one by one; and consequently, when we find Proclus, on
+        I. 8, 16, 17, 18, 32, and 47<!-- XREF: book-1-propositions, Propositions 8, 16, 17, 18, 32, 47 --><fn>See Proclus, p. 270, 5<mdash/>24 (I. 8); pp. 309, 3<mdash/>310, 8 (I. 16); pp. 310, 19<mdash/>311, 23
+        (I. 17); pp. 316, 14<mdash/>318, 2 (I. 18); p. 384, 13<mdash/>21 (I. 32); pp. 426, 22<mdash/>427, 8 (I. 47).</fn>, endeavouring to explain <em>causes</em>, we have
+        good reason to suppose that the explanations are his own.
+    </p>
+    <p>
+        Again, his remarks on certain things which he quotes from Pappus
+        can scarcely be due to anyone else, since Pappus is the latest of the
+        commentators whose works he appears to have used. Under this
+        head come
+    </p>
+    <p>
+        (1) his objections to certain new axioms introduced by Pappus<fn>Proclus, p. 198, 5<mdash/>15.</fn>,
+    </p>
+    <p>
+        (2) his conjecture as to how Pappus came to think of his alternative
+        proof of I. 5<!-- XREF: book-1-propositions, Proposition 5 --><fn><em>ibid.</em> p. 250, 12<mdash/>19.</fn>,
+    </p>
+    <p>
+        (3) an addition to Pappus' remarks about the curvilineal angle
+        which is equal to a right angle without being one<fn><em>ibid.</em> p. 190, 9<mdash/>23.</fn>.
+    </p>
+    <p>
+        The defence of Geminus against Carpus, who combated his view
+        of theorems and problems, is also probably due to Proclus<fn><em>ibid.</em> p. 243, 12<mdash/>29.</fn>, as well as
+        an observation on I. 38<!-- XREF: book-1-propositions, Proposition 38 --> to the effect that I. 35<mdash/>38<!-- XREF: book-1-propositions, Propositions 35-38 --> are really comprehended
+        in VI. 1<!-- XREF: Volume II, Elements VI. 1, not in this book --> as particular cases<fn><em>ibid.</em> pp. 405, 6<mdash/>406, 9.</fn>.
+    </p>
+    <p>
+        Lastly, we can have no hesitation in attributing to Proclus himself
+        (1) the criticism of Ptolemy's attempt to prove the parallel-postulate<fn><em>ibid.</em> p. 368, 1<mdash/>23.</fn>,
+        and (2) the other attempted proof given in the same note<fn><em>ibid.</em> pp. 371, 11<mdash/>373, 2.</fn> (on I. 29<!-- XREF: book-1-propositions, Proposition 29 -->)
+        and assuming as an axiom that <q>if from one point two straight lines
+        forming an angle be produced <foreign xml:lang="la">ad infinitum</foreign> the distance between them
+        when so produced <foreign xml:lang="la">ad infinitum</foreign> exceeds any finite magnitude (i.e.
+        length),</q> an assumption which purports to be the equivalent of a
+        statement in Aristotle<fn>Aristotle, <pubtitle>de caelo</pubtitle>, I. 5 (271 b 28<mdash/>30).</fn>. It is introduced by words in which the
+        writer appears to claim originality for his proof: <q>To him who
+        desires to see this proved (<foreign xml:lang="grc">κατασκευαζόμενον</foreign>) <em>let it be said by us</em>
+        (<foreign xml:lang="grc">λεγέσθω παρ' ἡμῶν</foreign>)</q> etc.<fn>Proclus, p. 371, 10.</fn> Moreover, Philoponus, in a note on
+        Aristotle's <pubtitle>Anal. post.</pubtitle> I. 10, says that <lq/>the geometer (Euclid) assumes
+        this as an axiom, but it wants a great deal of proof, insomuch that
+        both Ptolemy and Proclus wrote a whole book upon it<fn>Berlin Aristotle, vol. IV. p. 214 a 9<mdash/>12.</fn>.<rq/>
     </p>
 </chapter>
