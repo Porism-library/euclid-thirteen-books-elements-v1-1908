@@ -1,0 +1,10 @@
+entry: ch4
+decisions:
+  - pdf_page: 54
+    where: "Geminus, probable passages, item (13): 'the other meaning of \"corollary\"'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page prints the footnote mark 21 after the closing quotation mark (“corollary”²¹;), so the word is now <q>corollary</q> with the fn after it, in place of <lq/>…<fn/><rq/>"
+summary: "The one finding was right: on PDF 54 the footnote mark stands after the quotation, so the quotation is now a plain q with the note after it. No other errors and no slips of the original were found."
