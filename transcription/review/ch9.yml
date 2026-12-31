@@ -1,0 +1,31 @@
+entry: ch9
+decisions:
+  - pdf_page: 132
+    where: "§ 3, 'A postulate is also distinguished from a hypothesis'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints these words in italic, and em is right. In this summary the file keeps em for the italic words (axioms, definitions, genus, existence in the same lines). It uses term where a word is formally named or defined, as postulate and hypothesis are a few lines later (Aristotle's definitions, already term). The conventions give no rule that would require term here."
+  - pdf_page: 146
+    where: "§ 6.1 (4) 'Given in ratio'; § 6.2 footnote on Tannery, 'which were called lemmas'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The reviewer misread the file's pattern. The run-in heads (1) Given in position, (2) Given in magnitude and (3) Given in species are all em, and term is used only inside Euclid's quoted definitions in the Data. So em for (4) Given in ratio matches (1) to (3). In the footnote, lemma has already been introduced as a term twice in the text above (Proclus' 'The term lemma' and 'we call it a lemma'). The italic 'lemmas' there repeats an established word, so em is acceptable. Both print in italic, and the conventions do not rule on it."
+  - pdf_page: 159
+    where: "§ 7, Aristotle's requirements in a definition, 'First, ...': quotation closed after 'present'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The zoomed page confirms it: a closing quotation mark after 'numbers together' and another after 'present', with no opening mark between them. The transcription keeps this, with its 'As printed' comment. This is not a slip Porism can correct, because more than one mend works: delete the mark after 'together', or reopen before 'a unit' or before 'Of these attributes'. The sense is the same whichever is chosen. The text stays as printed, and the comment stays."
+  - pdf_page: 160
+    where: "§ 7, 'Secondly, ...': 'are, as usual susceptible'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints no comma after 'usual', and the transcription matches it, with a comment. A missing comma is punctuation, not a slip that gets corrected, so it stays with no note."
+summary: "I checked every finding on the page images and rejected all four. The two quotation and comma points are printed exactly as the transcription has them and are not correctable slips. The em/term points match the file's own pattern, and the conventions do not rule on them. ch9.ptx is unchanged."
