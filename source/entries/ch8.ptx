@@ -490,7 +490,7 @@
         </p>
         <blockquote>
             <!-- In the first line the letter in ΕΥΚΛΕΙΔΟΥ (twice) is printed with a T-shaped glyph, the same shape as the Τ of ΣΤΟΙΧΕΙΩΝ (PDF 113); written as Υ, the letter the word needs, since the smaller capitals of the next line print Υ in ΣΥΝΟΥΣΙΩΝ. The two marks after ΒΙΒΛ and ΙΕ are small right-pointing pointers, written ▸. -->
-            <p><foreign xml:lang="grc">ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛ▸ ΙΕ▸</foreign></p>
+            <p><foreign xml:lang="grc">ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛ▸ ΙΕ̄▸</foreign></p>
             <p><foreign xml:lang="grc">ΕΚ ΤΩΝ ΘΕΩΝΟΣ ΣΥΝΟΥΣΙΩΝ.</foreign></p>
             <p><foreign xml:lang="grc"><em>Εἰς τοῦ αὐτοῦ τὸ πρῶτον, ἐξηγημάτων</em> Π<em>ρόκλου βιβλ. δ̄.</em></foreign></p>
             <p><foreign xml:lang="la">Adiecta praefatiuncula in qua de disciplinis
