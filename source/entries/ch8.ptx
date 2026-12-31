@@ -2,7 +2,1392 @@
 <!-- Original: VIII. Principal translations and editions of the Elements -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Principal translations and editions of the Elements</title>
+    <introduction>
+    <!-- page 91 (PDF 104) -->
     <p>
-        Not yet transcribed (printed pages 91-113).
+        Cicero is the first Latin author to mention Euclid<fn><pubtitle>De oratore</pubtitle> III. 132.</fn>; but it is not
+        likely that in Cicero's time Euclid had been translated into Latin or
+        was studied to any considerable extent by the Romans; for, as Cicero
+        says in another place<fn><pubtitle>Tusc.</pubtitle> I. 5.</fn>, while geometry was held in high honour
+        among the Greeks, so that nothing was more brilliant than their
+        mathematicians, the Romans limited its scope by having regard only
+        to its utility for measurements and calculations. How very little
+        theoretical geometry satisfied the Roman <foreign xml:lang="la">agrimensores</foreign> is evidenced
+        by the work of Balbus <pubtitle>de mensuris</pubtitle><fn><pubtitle>Gromatici veteres</pubtitle>, I. 97 sq. (ed. F. Blume, K. Lachmann and A. Rudorff. Berlin,
+        1848, 1852).</fn>, where some of the definitions of
+        Eucl. Book I. are given. Again, the extracts from the <pubtitle>Elements</pubtitle> found
+        in the fragment attributed to Censorinus (fl. 238 A.D)<fn>Censorinus, ed. Hultsch, pp. 60<mdash/>3.</fn><!-- The page prints "A.D" without the final point. --> are confined to
+        the definitions, postulates, and common notions. But by degrees the
+        <pubtitle>Elements</pubtitle> passed even among the Romans into the curriculum of a
+        liberal education; for Martianus Capella speaks of the effect of the
+        enunciation of the proposition <q>how to construct an equilateral
+        triangle on a given straight line</q> among a company of philosophers,
+        who, recognising the first proposition of the <pubtitle>Elements</pubtitle>, straightway
+        break out into encomiums on Euclid<fn>Martianus Capella, VI. 724.</fn>. But the <pubtitle>Elements</pubtitle> were then
+        (<foreign xml:lang="la">c.</foreign> 470 A.D.) doubtless read in Greek; for what Martianus Capella
+        gives<fn><foreign xml:lang="la">ibid.</foreign> VI. 708 sq.</fn> was drawn from a Greek source, as is shown by the occurrence
+        of Greek words and by the wrong translation of <xref ref="book-1-definitions-definition-1" text="custom">I. def. 1</xref> (<q><foreign xml:lang="la">punctum
+        vero est cuius pars <em>nihil</em> est</foreign></q>). Martianus may, it is true, have
+        quoted, not from Euclid himself, but from Heron or some other ancient
+        source.
     </p>
+    <p>
+        But it is clear from a certain palimpsest at Verona that some
+        scholar had already attempted to translate the <pubtitle>Elements</pubtitle> into Latin.
+        This palimpsest<fn>Cf. Cantor, <m>\text{I}_3</m>, p. 565.</fn><!-- The subscript is small and worn (PDF 104); read as 3, as in the other Cantor references of this chapter. --> has part of the <q>Moral reflections on the Book of
+        Job</q> by Pope Gregory the Great written in a hand of the 9th c. above
+        certain fragments which in the opinion of the best judges date from
+        the 4th c. Among these are fragments of Vergil and of Livy, as well
+        as a geometrical fragment which purports to be taken from the 14th
+        and 15th Books of Euclid. As a matter of fact it is from Books XII.
+        and XIII. and is of the nature of a free rendering, or rather a new
+        <!-- page 92 (PDF 105) -->
+        arrangement, of Euclid with the propositions in different order<fn>The fragment was deciphered by W. Studemund, who communicated his results to
+        Cantor.</fn>. The
+        MS. was evidently the translator's own copy, because some words are
+        struck out and replaced by synonyms. We do not know whether the
+        translator completed the translation of the whole, or in what relation
+        his version stood to our other sources.
+    </p>
+    <p>
+        Magnus Aurelius Cassiodorius (b. about 475 A.D.) in the geometrical
+        part of his encyclopaedia <pubtitle>De artibus ac disciplinis liberalium literarum</pubtitle>
+        says that geometry was represented among the Greeks by Euclid,
+        Apollonius, Archimedes, and others, <q>of whom Euclid was given us
+        translated into the Latin language by the same great man Boethius</q>;
+        also in his collection of letters<fn>Cassiodorius, <pubtitle>Variae</pubtitle>, I. 45, p. 40, 12 ed. Mommsen.</fn> is a letter from Theodoric to Boethius
+        containing the words, <q>for in your translations ... Nicomachus the
+        arithmetician, and Euclid the geometer, are heard in the Ausonian
+        tongue.</q> The so-called Geometry of Boethius which has come down
+        to us by no means constitutes a translation of Euclid. The MSS.
+        variously give five, four, three or two Books, but they represent only
+        two distinct compilations, one normally in five Books and the other
+        in two. Even the latter, which was edited by Friedlein, is not
+        genuine<fn>See especially Weissenborn in <pubtitle>Abhandlungen zur Gesch. d. Math.</pubtitle> II. p. 185 sq.;
+        Heiberg in <pubtitle>Philologus</pubtitle>, XLIII. p. 507 sq.; Cantor, <m>\text{I}_3</m>, p. 580 sq.</fn>, but appears to have been put together in the 11th c., from
+        various sources. It begins with the definitions of Eucl. I., and in these
+        are traces of perfectly correct readings which are not found even in
+        the MSS. of the 10th c., but which can be traced in Proclus and other
+        ancient sources; then come the Postulates (five only), the Axioms
+        (three only), and after these some definitions of Eucl. II., III., IV.
+        Next come the enunciations of Eucl. I., of ten propositions of Book II.,
+        and of some from Books III., IV., but always without proofs; there
+        follows an extraordinary passage which indicates that the author will
+        now give something of his own in elucidation of Euclid, though what
+        follows is a literal translation of the proofs of Eucl. <xref ref="book-1-propositions-proposition-1" text="custom">I. 1<mdash/>3</xref>. This
+        latter passage, although it affords a strong argument against the
+        genuineness of this part of the work, shows that the Pseudoboethius
+        had a Latin translation of Euclid from which he extracted the three
+        propositions.
+    </p>
+    <p>
+        Curtze has reproduced, in the preface to his edition of the translation
+        by Gherard of Cremona of an-Nairīzī's Arabic commentary on
+        Euclid, some interesting fragments of a translation of Euclid taken
+        from a Munich MS. of the 10th c. They are on two leaves used
+        for the cover of the MS. (Bibliothecae Regiae Universitatis Monacensis
+        2<degree/> 757) and consist of portions of Eucl. <xref ref="book-1-propositions-proposition-37" text="custom">I. 37</xref>, <xref ref="book-1-propositions-proposition-38" text="custom">38</xref> and <xref ref="book-2-propositions-proposition-8" text="custom">II. 8</xref>, translated
+        literally word for word from the Greek text. The translator seems to
+        have been an Italian (cf. the words <q><foreign xml:lang="it">capitolo nono</foreign></q> used for the ninth
+        prop. of Book II.) who knew very little Greek and had moreover little
+        mathematical knowledge. For example, he translates the capital letters
+        denoting points in figures as if they were numerals: thus <foreign xml:lang="grc"><em>τὰ</em> ΑΒΓ</foreign>,
+        <!-- page 93 (PDF 106) -->
+        <foreign xml:lang="grc">ΔΕΖ</foreign> is translated <q><foreign xml:lang="la">que primo secundo et tertio quarto quinto et
+        septimo</foreign>,</q> <foreign xml:lang="grc">Τ</foreign> becomes <q><foreign xml:lang="la">tricentissimo</foreign></q> and so on. The Greek MS. which
+        he used was evidently written in uncials, for <foreign xml:lang="grc">ΔΕΖΘ</foreign> becomes in one
+        place <q><foreign xml:lang="la">quod autem septimo nono</foreign>,</q> showing that he mistook <foreign xml:lang="grc">ΔΕ</foreign> for
+        the particle <foreign xml:lang="grc"><em>δέ</em></foreign>, and <foreign xml:lang="grc"><em>καὶ ὁ</em> ΣΤ</foreign>U<!-- The page prints a Latin-shaped U here and in KAIOCTU, for the uncial upsilon; kept as a Latin U. The T, being among Greek capitals, is written as Greek tau. --> is rendered <q><foreign xml:lang="la">sicut tricentissimo et
+        quadringentissimo</foreign>,</q> showing that the letters must have been written
+        KAIOCTU.
+    </p>
+    <p>
+        The date of the Englishman Athelhard (Æthelhard) is approximately
+        fixed by some remarks in his work <pubtitle>Perdifficiles Quaestiones
+        Naturales</pubtitle> which, on the ground of the personal allusions they contain,
+        must be assigned to the first thirty years of the 12th c.<fn>Cantor, <pubtitle>Gesch. d. Math.</pubtitle> <m>\text{I}_3</m>, p. 906.</fn> He wrote a
+        number of philosophical works. Little is known about his life. He
+        is said to have studied at Tours and Laon, and to have lectured at the
+        latter school. He travelled to Spain, Greece, Asia Minor and Egypt,
+        and acquired a knowledge of Arabic, which enabled him to translate
+        from the Arabic into Latin, among other works, the <pubtitle>Elements</pubtitle> of
+        Euclid. The date of this translation must be put at about 1120.
+        MSS. purporting to contain Athelhard's version are extant in the
+        British Museum (Harleian No. 5404 and others), Oxford (Trin. Coll.
+        47 and Ball. Coll. 257 of 12th c.), Nürnberg (Johannes Regiomontanus'
+        copy) and Erfurt.
+    </p>
+    <p>
+        Among the very numerous works of Gherard of Cremona (1114<mdash/>1187)
+        are mentioned translations of <q>15 Books of Euclid</q> and of the
+        <pubtitle>Data</pubtitle><fn>Boncompagni, <pubtitle>Della vita e delle opere di Gherardo Cremonese</pubtitle>, Rome, 1851, p. 5.</fn>. Till recently this translation of the <pubtitle>Elements</pubtitle> was supposed to
+        be lost; but Axel Anthon Björnbo has succeeded (1904) in discovering
+        a translation from the Arabic which is different from the two others
+        known to us (those by Athelhard and Campanus respectively), and
+        which he, on grounds apparently convincing, holds to be Gherard's.
+        Already in 1901 Björnbo had found Books X.<mdash/>XV. of this translation
+        in a MS. at Rome (Codex Reginensis lat. 1268 of 14th c.)<fn>Described in an appendix to <pubtitle>Studien über Menelaos' Sphärik</pubtitle> (<pubtitle>Abhandlungen zur
+        Geschichte der mathematischen Wissenschaften</pubtitle>, XIV., 1902).</fn>; but three
+        years later he had traced three MSS. containing the whole of the same
+        translation at Paris (Cod. Paris. 7216, 15th c.), Boulogne-sur-Mer
+        (Cod. Bononiens. 196, 14th c.), and Bruges (Cod. Brugens. 521, 14th c.),
+        and another at Oxford (Cod. Digby 174, end of 12th c.) containing a
+        fragment, XI. 2 to XIV.<fn>See <pubtitle>Bibliotheca Mathematica</pubtitle>, <m>\text{VI}_3</m>, 1905<ndash/>6, pp. 242<mdash/>8.</fn> The occurrence of Greek words in this
+        translation such as <foreign xml:lang="la">rombus</foreign>, <foreign xml:lang="la">romboides</foreign> (where Athelhard keeps the
+        Arabic terms), <foreign xml:lang="la">ambligonius</foreign>, <foreign xml:lang="la">orthogonius</foreign>, <foreign xml:lang="la">gnomo</foreign>, <foreign xml:lang="la">pyramis</foreign> etc., show
+        that the translation is independent of Athelhard's. Gherard appears
+        to have had before him an old translation of Euclid from the Greek
+        which Athelhard also often followed, especially in his terminology,
+        using it however in a very different manner. Again, there are some
+        Arabic terms, e.g. <foreign>meguar</foreign> for <em>axis of rotation</em>, which Athelhard did not
+        use, but which is found in almost all the translations that are with
+        certainty attributed to Gherard of Cremona; there occurs also the
+        <!-- page 94 (PDF 107) -->
+        expression <q><foreign xml:lang="la">superficies equidistantium laterum et rectorum angulorum</foreign>,</q>
+        found also in Gherard's translation of an-Nairīzī, where Athelhard says
+        <q><foreign xml:lang="la">parallelogrammum rectangulum</foreign>.</q> The translation is much clearer
+        than Athelhard's: it is neither abbreviated nor <q>edited</q> as Athelhard's
+        appears to have been; it is a word-for-word translation of an Arabic
+        MS. containing a revised and critical edition of Thābit's version. It
+        contains several notes quoted from Thābit himself (<foreign xml:lang="la">Thebit dixit</foreign>), e.g.
+        about alternative proofs etc. which Thābit found <q>in another Greek
+        MS.,</q> and is therefore a further testimony to Thābit's critical treatment
+        of the text after Greek MSS. The new editor also added critical
+        remarks of his own, e.g. on other proofs which he found in other
+        Arabic versions, but not in the Greek: whence it is clear that he
+        compared the Thābit version before him with other versions as carefully
+        as Thābit collated the Greek MSS. Lastly, the new editor speaks
+        of <q><foreign xml:lang="la">Thebit qui transtulit hunc librum in arabicam linguam</foreign></q> and of
+        <q><foreign xml:lang="la">translatio Thebit</foreign>,</q> which may tend to confirm the statement of al-Qiftī<!-- No dot shows under the t on the page (PDF 107); ch7 spells al-Qifṭī. -->
+        who credited Thābit with an independent translation, and not (as the
+        <pubtitle>Fihrist</pubtitle> does) with a mere improvement of the version of Isḥāq b.
+        Ḥunain.
+    </p>
+    <p>
+        Gherard's translation of the Arabic commentary of an-Nairīzī on
+        the first ten Books of the <pubtitle>Elements</pubtitle> was discovered by Maximilian
+        Curtze in a MS. at Cracow and published as a supplementary volume
+        to Heiberg and Menge's Euclid<fn><pubtitle>Anaritii in decem libros priores Elementorum Euclidis Commentarii ex interpretatione
+        Gherardi Cremonensis in codice Cracoviensi 569 servata</pubtitle> edidit Maximilianus Curtze, Leipzig
+        (Teubner), 1899.</fn>: it will often be referred to in this
+        work.
+    </p>
+    <p>
+        Next in chronological order comes Johannes Campanus (Campano)
+        of Novara. He is mentioned by Roger Bacon (1214<ndash/>1294) as a
+        prominent mathematician of his time<fn>Cantor, <m>\text{II}_1</m>, p. 88.</fn>, and this indication of his date
+        is confirmed by the fact that he was chaplain to Pope Urban IV, who
+        was Pope from 1261 to 1281<fn>Tiraboschi, <pubtitle>Storia della letteratura italiana</pubtitle>, IV. 145<mdash/>160.</fn>. His most important achievement was
+        his edition of the <pubtitle>Elements</pubtitle> including the two Books XIV. and XV.
+        which are not Euclid's. The sources of Athelhard's and Campanus'
+        translations, and the relation between them, have been the subject of
+        much discussion, which does not seem to have led as yet to any
+        definite conclusion. Cantor (<m>\text{II}_1</m>, p. 91) gives references<fn>H. Weissenborn in <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXV., Supplement, pp. 143<mdash/>166,
+        and in his monograph, <pubtitle>Die Übersetzungen des Euklid durch Campano und Zamberti</pubtitle> (1882);
+        Max. Curtze in <pubtitle>Philologische Rundschau</pubtitle> (1881), I. pp. 943<mdash/>950, and in <pubtitle>Jahresbericht über
+        die Fortschritte der classischen Alterthumswissenschaft</pubtitle>, XL. (1884, III.) pp. 19<mdash/>22; Heiberg
+        in <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XXXV., hist.-litt. Abth., pp. 48<mdash/>58 and pp. 81<mdash/>6.</fn> and some
+        particulars. It appears that there is a MS. at Munich (Cod. lat. Mon.
+        13021) written by Sigboto in the 12th c. at Prüfning near Regensburg,
+        and denoted by Curtze by the letter R, which contains the enunciations
+        of part of Euclid. The Munich MSS. of Athelhard and Campanus'
+        translations have many enunciations textually identical with those in
+        R, so that the source of all three must, for these enunciations, have
+        <!-- page 95 (PDF 108) -->
+        been the same; in others Athelhard and Campanus diverge completely
+        from R, which in these places follows the Greek text and is
+        therefore genuine and authoritative. In the 32nd definition occurs the
+        word <q><foreign xml:lang="la">elinuam</foreign>,</q> the Arabic term for <q>rhombus,</q> and throughout the
+        translation are a number of Arabic figures. But R was not translated
+        from the Arabic, as is shown by (among other things) its close
+        resemblance to the translation from Euclid given on pp. 377 sqq. of
+        the <pubtitle>Gromatici Veteres</pubtitle> and to the so-called geometry of Boethius. The
+        explanation of the Arabic figures and the word <q><foreign xml:lang="la">elinuam</foreign></q> in Def. 32
+        appears to be that R was a late copy of an earlier original with
+        corruptions introduced in many places; thus in Def. 32 a part of the
+        text was completely lost and was supplied by some intelligent copyist
+        who inserted the word <q><foreign xml:lang="la">elinuam</foreign>,</q> which was known to him, and also
+        the Arabic figures. Thus Athelhard certainly was not the first to
+        translate Euclid into Latin; there must have been in existence before
+        the 11th c. a Latin translation which was the common source of R,
+        the passage in the <pubtitle>Gromatici</pubtitle>, and <q>Boethius.</q> As in the two latter
+        there occur the <em>proofs</em> as well as the enunciations of <xref ref="book-1-propositions-proposition-1" text="custom">I. 1<mdash/>3</xref>, it is
+        possible that this translation originally contained the proofs also.
+        Athelhard must have had before him this translation of the
+        <em>enunciations</em>, as well as the Arabic source from which he obtained his
+        proofs. That some sort of translation, or at least fragments of one,
+        were available before Athelhard's time even in England is indicated
+        by some old English verses<fn>Quoted by Halliwell in <pubtitle>Rara Mathematica</pubtitle> (p. 56 note) from MS. Bib. Reg. Mus. Brit.
+        17 A. I. f. <m>2^{\text{b}}</m><mdash/>3.</fn>:
+    </p>
+    <poem>
+        <line><lq/>The clerk Euclide on this wyse hit fonde</line>
+        <line>Thys craft of gemetry yn Egypte londe</line>
+        <line>Yn Egypte he tawghte hyt ful wyde,</line>
+        <line>In dyvers londe on every syde.</line>
+        <line>Mony erys afterwarde y understonde</line>
+        <line>Yer that the craft com ynto thys londe.</line>
+        <line>Thys craft com into England, as y yow say,</line>
+        <line>Yn tyme of good kyng Adelstone's day,<rq/></line>
+    </poem>
+    <p>
+        which would put the introduction of Euclid into England as far back
+        as 924<ndash/>940 A.D.
+    </p>
+    <p>
+        We now come to the relation between Athelhard and Campanus.
+        That their translations were not independent, as Weissenborn would
+        have us believe, is clear from the fact that in all MSS. and editions,
+        apart from orthographical differences and such small differences as
+        are bound to arise when MSS. are copied by persons with some
+        knowledge of the subject-matter, the definitions, postulates, axioms,
+        and the 364 enunciations are word for word identical in Athelhard
+        and Campanus; and this is the case not only where both have the
+        same text as R but where they diverge from it. Hence it would seem
+        that Campanus used Athelhard's translation and only developed the
+        proofs by means of another redaction of the Arabian Euclid. It is
+        true that the difference between the proofs of the propositions in the
+        two translations is considerable; Athelhard's are short and compressed,
+        <!-- page 96 (PDF 109) -->
+        Campanus' clearer and more complete, following the Greek
+        text more closely, though still at some distance. Further, the
+        arrangement in the two is different; in Athelhard the proofs regularly
+        precede the enunciations, Campanus follows the usual order. It is a
+        question how far the differences in the proofs, and certain additions in
+        each, are due to the two translators themselves or go back to Arabic
+        originals. The latter supposition seems to Curtze and Cantor the
+        more probable one. Curtze's general view of the relation of Campanus
+        to Athelhard is to the effect that Athelhard's translation was gradually
+        altered, from the form in which it appears in the two Erfurt MSS.
+        described by Weissenborn, by successive copyists and commentators
+        <em>who had Arabic originals before them</em>, until it took the form which
+        Campanus gave it and in which it was published. In support of this
+        view Curtze refers to Regiomontanus' copy of the Athelhard-Campanus
+        translation. In Regiomontanus' own preface the title is given, and
+        this attributes the translation to Athelhard; but, while this copy
+        agrees almost exactly with Athelhard in Book I., yet, in places where
+        Campanus is more lengthy, it has similar additions, and in the later
+        Books, especially from Book III. onwards, agrees absolutely with
+        Campanus; Regiomontanus, too, himself implies that, though the
+        translation was Athelhard's, Campanus had revised it; for he has
+        notes in the margin such as the following, <q><foreign xml:lang="la">Campani est hec</foreign>,</q> <q><foreign xml:lang="la">dubito
+        an demonstret hic Campanus</foreign></q> etc.
+    </p>
+    <p>
+        We come now to the printed editions of the whole or of portions
+        of the <pubtitle>Elements</pubtitle>. This is not the place for a complete bibliography,
+        such as Riccardi has attempted in his valuable memoir issued in five
+        parts between 1887 and 1893, which makes a large book in itself<fn><pubtitle>Saggio di una Bibliografia Euclidea</pubtitle>, memoria del Prof. Pietro Riccardi (Bologna,
+        1887, 1888, 1890, 1893).</fn>.
+        I shall confine myself to saying something of the most noteworthy
+        translations and editions. It will be convenient to give first the Latin
+        translations which preceded the publication of the <foreign xml:lang="la">editio princeps</foreign> of
+        the Greek text in 1533, next the most important editions of the Greek
+        text itself, and after them the most important translations arranged
+        according to date of first appearance and languages, first the Latin
+        translations after 1533, then the Italian, German, French and English
+        translations in order.
+    </p>
+    <p>
+        It may be added here that the first allusion, in the West, to the
+        Greek text as still extant is found in Boccaccio's commentary on the
+        <pubtitle>Divina Commedia</pubtitle> of Dante<fn>I. p. 404.</fn>. Next Johannes Regiomontanus, who
+        intended to publish the <pubtitle>Elements</pubtitle> after the version of Campanus, but
+        with the latter's mistakes corrected, saw in Italy (doubtless when
+        staying with his friend Bessarion) some Greek MSS. and noticed how
+        far they differed from the Latin version (see a letter of his written in
+        the year 1471 to Christian Roder of Hamburg)<fn>Published in C. T. de Murr's <pubtitle>Memorabilia Bibliothecarum Norimbergensium</pubtitle>, Part I.
+        p. 190 sqq.</fn>.
+    </p>
+    </introduction>
+    <!-- page 97 (PDF 110) -->
+    <!-- Original: I. Latin translations prior to 1533 -->
+    <section xml:id="ch8-latin-before-1533">
+        <title>Latin translations prior to 1533</title>
+        <p>
+            1482. In this year appeared the first printed edition of Euclid,
+            which was also the first printed mathematical book of any importance.
+            This was printed at Venice by Erhard Ratdolt and contained
+            Campanus' translation<fn>Curtze (An-Nairīzī, p. xiii) reproduces the heading of the first page of the text as
+            follows (there is no title-page): <foreign xml:lang="la">Preclariſſimū opus elementoꝝ Euclidis megarēſis v̄na cū
+            cōmentis Campani ꝑſpicaciſſimi in artē geometriā incipit felicit'</foreign>, after which the definitions
+            begin at once. Other copies have the shorter heading: <foreign xml:lang="la">Preclarissimus liber elementorum
+            Euclidis perspicacissimi: in artem Geometrie incipit quam foelicissime.</foreign> At the end stands
+            the following: <foreign xml:lang="la">❡ Opus elementorū euclidis megarenſis in geometriā artē Jn id quoqꝫ Campani
+            ꝑſpicaciſſimi Cōmentationes finiūt. Erhardus ratdolt Augustensis impreſſor ſolertiſſimus .
+            venetijs impreſſit . Anno ſalutis . M.cccc.lxxxij . Octauis . Caleñ . Juñ . Lector . Vale.</foreign><!-- The early-print abbreviations are written with the nearest Unicode characters: the bar over a vowel or v as a macron, the r rotunda with stroke after "elemento" as ꝝ, the 3-shaped sign after "quoq" as ꝫ, the p with a stroke through the descender as ꝑ (the stroke is faint at 150 dpi), the paragraph mark as ❡, the mark over the n of "Calen" and "Jun" as a tilde. --></fn>. Ratdolt belonged to a family of artists at
+            Augsburg, where he was born about 1443. Having learnt the trade
+            of printing at home, he went in 1475 to Venice, and founded there a
+            famous printing house which he managed for 11 years, after which he
+            returned to Augsburg and continued to print important books until
+            1516. He is said to have died in 1528. Kästner<fn>Kästner, <pubtitle>Geschichte der Mathematik</pubtitle>, I. p. 289 sqq. See also Weissenborn, <pubtitle>Die Übersetzungen
+            des Euklid durch Campano und Zamberti</pubtitle>, pp. 1<mdash/>7.</fn> gives a short
+            description of this first edition of Euclid and quotes the dedication to
+            Prince Mocenigo of Venice which occupies the page opposite to the
+            first page of text. The book has a margin of 2½ inches, and in this
+            margin are placed the figures of the propositions. Ratdolt says in
+            his dedication that at that time, although books by ancient and
+            modern authors were printed every day in Venice, little or nothing
+            mathematical had appeared: a fact which he puts down to the difficulty
+            involved by the figures, which no one had up to that time
+            succeeded in printing. He adds that after much labour he had
+            discovered a method by which figures could be produced as easily as
+            letters<fn><q><foreign xml:lang="la">Mea industria non sine maximo labore effeci vt qua facilitate litterarum elementa
+            imprimuntur ea etiam geometrice figure conficerentur.</foreign></q></fn>. Experts are in doubt as to the nature of Ratdolt's discovery.
+            Was it a method of making figures up out of separate parts of figures,
+            straight or curved lines, put together as letters are put together to
+            make words? In a life of Joh. Gottlob Immanuel Breitkopf, a contemporary
+            of Kästner's own, this member of the great house of
+            Breitkopf is credited with this particular discovery. Experts in that
+            same house expressed the opinion that Ratdolt's figures were woodcuts,
+            while the letters denoting points in the figures were like the
+            other letters in the text; yet it was with carved wooden blocks that
+            printing began. If Ratdolt was the first to print geometrical figures,
+            it was not long before an emulator arose; for in the very same year
+            Mattheus Cordonis of Windischgrätz employed woodcut mathematical
+            figures in printing Oresme's <pubtitle>De latitudinibus</pubtitle><fn>Curtze in <pubtitle>Zeitschrift für Math. u. Physik</pubtitle>, XX., hist.-litt. Abth. p. 58.</fn>. How eagerly the
+            opportunity of spreading geometrical knowledge was seized upon is
+            proved by the number of editions which followed in the next few
+            years. Even the year 1482 saw two forms of the book, though they
+            only differ in the first sheet. Another edition came out in 1486
+            (<foreign xml:lang="la">Ulmae, apud Io. Regerum</foreign>) and another in 1491 (<foreign xml:lang="la">Vincentiae per
+            <!-- page 98 (PDF 111) -->
+            Leonardum de Basilea et Gulielmum de Papia</foreign>), but without the dedication
+            to Mocenigo who had died in the meantime (1485). If Campanus
+            added anything of his own, his additions are at all events not
+            distinguished by any difference of type or otherwise; the enunciations
+            are in large type, and the rest is printed continuously in smaller type.
+            There are no superscriptions to particular passages such as <foreign xml:lang="la">Euclides
+            ex Campano</foreign>, <foreign xml:lang="la">Campanus</foreign>, <foreign xml:lang="la">Campani additio</foreign>, or <foreign xml:lang="la">Campani annotatio</foreign>, which
+            are found for the first time in the Paris edition of 1516 giving
+            both Campanus' version and that of Zamberti (presently to be mentioned).
+        </p>
+        <p>
+            1501. G. Valla included in his encyclopaedic work <pubtitle>De expetendis
+            et fugiendis rebus</pubtitle> published in this year at Venice (<foreign xml:lang="la">in aedibus Aldi
+            Romani</foreign>) a number of propositions with proofs and scholia translated
+            from a Greek MS. which was once in his possession (cod. Mutin. III
+            B, 4 of the 15th c.).
+        </p>
+        <p>
+            1505. In this year Bartolomeo Zamberti (Zambertus) brought out
+            at Venice the first translation, from the Greek text, of the whole of the
+            <pubtitle>Elements</pubtitle>. From the title<fn>The title begins thus: <q><foreign xml:lang="la">Euclidis megaresis philosophi platonicj mathematicarum
+            disciplinarum Janitoris: Habent in hoc volumine quicunque ad mathematicam substantiam
+            aspirant: elementorum libros xiij cum expositione Theonis insignis mathematici. quibus
+            multa quae deerant ex lectione graeca sumpta addita sunt nec non plurima peruersa et
+            praepostere: voluta in Campani interpretatione: ordinata digesta et castigata sunt etc.</foreign></q>
+            For a description of the book see Weissenborn, p. 12 sqq.</fn>, as well as from his prefaces to the <pubtitle>Catoptrica</pubtitle>
+            and <pubtitle>Data</pubtitle>, with their allusions to previous translators <q>who take some
+            things out of authors, omit some, and change some,</q> or <q>to that most
+            barbarous translator</q> who filled a volume purporting to be Euclid's
+            <q>with extraordinary scarecrows, nightmares and phantasies,</q> one object
+            of Zamberti's translation is clear. His animus against Campanus
+            appears also in a number of notes, e.g. when he condemns the terms
+            <q><foreign xml:lang="la">helmuain</foreign></q> and <q><foreign xml:lang="la">helmuariphe</foreign></q> used by Campanus as barbarous,
+            un-Latin etc., and when he is roused to wrath by Campanus' unfortunate
+            mistranslation of V. Def. 5<!-- XREF: Volume II, Elements V. Def. 5, not in this book -->. He does not seem to have had the
+            penetration to see that Campanus was translating from an Arabic,
+            and not from a Greek, text. Zamberti tells us that he spent
+            seven years over his translation of the thirteen Books of the
+            <pubtitle>Elements</pubtitle>. As he seems to have been born in 1473, and the <pubtitle>Elements</pubtitle>
+            were printed as early as 1500, though the complete work (including the
+            <pubtitle>Phaenomena</pubtitle>, <pubtitle>Optica</pubtitle>, <pubtitle>Catoptrica</pubtitle>, <pubtitle>Data</pubtitle> etc.) has the date 1505 at the
+            end, he must have translated Euclid before the age of 30. Heiberg
+            has not been able to identify the MS. of the <pubtitle>Elements</pubtitle> which Zamberti
+            used; but it is clear that it belonged to the worse class of MSS., since
+            it contains most of the interpolations of the Theonine variety. Zamberti,
+            as his title shows, attributed the <em>proofs</em> to Theon.
+        </p>
+        <p>
+            1509. As a counterblast to Zamberti, Luca Paciuolo brought out
+            an edition of Euclid, apparently at the expense of Ratdolt, at Venice
+            (<foreign xml:lang="la">per Paganinum de Paganinis</foreign>), in which he set himself to vindicate
+            Campanus. The title-page of this now very rare edition<fn>See Weissenborn, p. 30 sqq.</fn> begins thus:
+            <q>The works of Euclid of Megara, a most acute philosopher and without
+            <!-- page 99 (PDF 112) -->
+            question the chief of all mathematicians, translated by Campanus their
+            <em>most faithful interpreter</em>.</q> It proceeds to say that the translation had
+            been, through the fault of copyists, so spoiled and deformed that it
+            could scarcely be recognised as Euclid. Luca Paciuolo accordingly
+            has polished and emended it with the most critical judgment, has
+            corrected 129 figures wrongly drawn and added others, besides supplying
+            short explanations of difficult passages. It is added that Scipio
+            Vegius of Milan, distinguished for his knowledge <q><em>of both languages</em></q>
+            (i.e. of course Latin and Greek), as well as in medicine and the more
+            sublime studies, had helped to make the edition more perfect. Though
+            Zamberti is not once mentioned, this latter remark must have reference
+            to Zamberti's statement that his translation was from the Greek
+            text; and no doubt Zamberti is aimed at in the wish of Paciuolo's
+            <lq/>that others too would seek to acquire knowledge instead of merely
+            showing off, or that they would not try to make a market of the
+            things of which they are ignorant, as it were (selling) smoke<fn><q><foreign xml:lang="la">Atque utinam et alii cognoscere vellent non ostentare aut ea quae nesciunt veluti
+            fumum venditare non conarentur.</foreign></q></fn>.<rq/>
+            Weissenborn observes that, while there are many trivialities in Paciuolo's
+            notes, they contain some useful and practical hints and explanations
+            of terms, besides some new proofs which of course are not
+            difficult if one takes the liberty, as Paciuolo does, of diverging from
+            Euclid's order and assuming for the proof of a proposition results not
+            arrived at till later. Two not inapt terms are used in this edition to
+            describe the figures of III. 7, 8<!-- XREF: Volume II, Elements III. 7, 8, not in this book -->, the former of which is called the
+            <term>goose's foot</term> (<term><foreign xml:lang="la">pes anseris</foreign></term>), the second the <term>peacock's tail</term> (<term><foreign xml:lang="la">cauda pavonis</foreign></term>).
+            Paciuolo as the <foreign xml:lang="la">castigator</foreign> of Campanus' translation, as he calls himself,
+            failed to correct the mistranslation of V. Def. 5<!-- XREF: Volume II, Elements V. Def. 5, not in this book --><fn>Campanus' translation in Ratdolt's edition is as follows: <q><foreign xml:lang="la">Quantitates quae dicuntur
+            continuam habere proportionalitatem, sunt, quarum equè multiplicia aut equa sunt aut
+            equè sibi sine interruptione addunt aut minuunt</foreign></q> (!), to which Campanus adds the note:
+            <q><foreign xml:lang="la">Continuè proportionalia sunt quorum omnia multiplicia equalia sunt continuè proportionalia.
+            Sed noluit ipsam diffinitionem proponere sub hac forma, quia tunc diffiniret idem per idem,
+            aperte (? a parte) tamen rei est istud cum sua diffinitione convertibile.</foreign></q></fn>. Before the fifth
+            Book he inserted a discourse which he gave at Venice on the
+            15th August, 1508, in S. Bartholomew's Church, before a select
+            audience of 500, as an introduction to his elucidation of that Book.
+        </p>
+        <p>
+            1516. The first of the editions giving Campanus' and Zamberti's
+            translations in conjunction was brought out at Paris (<foreign xml:lang="la">in officina Henrici
+            Stephani e regione scholae Decretorum</foreign>). The idea that only the enunciations
+            were Euclid's, and that Campanus was the author of the proofs
+            in his translation, while Theon was the author of the proofs in the Greek
+            text, reappears in the title of this edition; and the enunciations of the
+            added Books XIV., XV. are also attributed to Euclid, Hypsicles being
+            credited with the proofs<fn><q><foreign xml:lang="la">Euclidis Megarensis Geometricorum Elementorum Libri XV. Campani Galli transalpini
+            in eosdem commentariorum libri XV. Theonis Alexandrini Bartholomaeo Zamberto
+            Veneto interprete, in tredecim priores, commentationum libri XIII. Hypsiclis Alexandrini in
+            duos posteriores, eodem Bartholomaeo Zamberto Veneto interprete, commentariorum libri II.</foreign></q>
+            On the last page (261) is a similar statement of content, but with the difference that the
+            expression <q><foreign xml:lang="la">ex Campani...deinde Theonis...et Hypsiclis...<em>traditionibus</em></foreign>.</q> For description
+            see Weissenborn, p. 56 sqq.</fn>. The date is not on the title-page nor at the
+            <!-- page 100 (PDF 113) -->
+            end, but the letter of dedication to François Briconnet by Jacques
+            Lefèvre is dated the day after the Epiphany, 1516. The figures are
+            in the margin. The arrangement of the propositions is as follows:
+            first the enunciation with the heading <foreign xml:lang="la">Euclides ex Campano</foreign>, then the
+            proof with the note <foreign xml:lang="la">Campanus</foreign>, and after that, as <foreign xml:lang="la">Campani additio</foreign>, any
+            passage found in the edition of Campanus' translation but not in the
+            Greek text; then follows the text of the enunciation translated from
+            the Greek with the heading <foreign xml:lang="la">Euclides ex Zamberto</foreign>, and lastly the proof
+            headed <foreign xml:lang="la">Theo ex Zamberto</foreign>. There are separate figures for the two proofs.
+            This edition was reissued with few changes in 1537 and 1546 at Basel
+            (<foreign xml:lang="la">apud Iohannem Hervagium</foreign>), but with the addition of the <pubtitle>Phaenomena</pubtitle>,
+            <pubtitle>Optica</pubtitle>, <pubtitle>Catoptrica</pubtitle> etc. For the edition of 1537 the Paris edition of
+            1516 was collated with <q>a Greek copy</q> (as the preface says) by
+            Christian Herlin, professor of mathematical studies at Strassburg,
+            who however seems to have done no more than correct one or two
+            passages by the help of the Basel <foreign xml:lang="la">editio princeps</foreign> (1533), and add the
+            Greek word in cases where Zamberti's translation of it seemed unsuitable
+            or inaccurate.
+        </p>
+        <p>
+            We now come to
+        </p>
+    </section>
+    <!-- Original: II. Editions of the Greek text -->
+    <section xml:id="ch8-greek-editions">
+        <title>Editions of the Greek text</title>
+        <p>
+            1533 is the date of the <foreign xml:lang="la">editio princeps</foreign>, the title-page of which reads
+            as follows:
+        </p>
+        <blockquote>
+            <!-- In the first line the letter in ΕΥΚΛΕΙΔΟΥ (twice) is printed with a T-shaped glyph, the same shape as the Τ of ΣΤΟΙΧΕΙΩΝ (PDF 113); written as Υ, the letter the word needs, since the smaller capitals of the next line print Υ in ΣΥΝΟΥΣΙΩΝ. The two marks after ΒΙΒΛ and ΙΕ are small right-pointing pointers, written ▸. -->
+            <p><foreign xml:lang="grc">ΕΥΚΛΕΙΔΟΥ ΣΤΟΙΧΕΙΩΝ ΒΙΒΛ▸ ΙΕ▸</foreign></p>
+            <p><foreign xml:lang="grc">ΕΚ ΤΩΝ ΘΕΩΝΟΣ ΣΥΝΟΥΣΙΩΝ.</foreign></p>
+            <p><foreign xml:lang="grc"><em>Εἰς τοῦ αὐτοῦ τὸ πρῶτον, ἐξηγημάτων</em> Π<em>ρόκλου βιβλ. δ̄.</em></foreign></p>
+            <p><foreign xml:lang="la">Adiecta praefatiuncula in qua de disciplinis
+            Mathematicis nonnihil.</foreign></p>
+            <p><foreign xml:lang="la">BASILEAE APVD IOAN. HERVAGIVM ANNO
+            M.D.XXXIII. MENSE SEPTEMBRI.</foreign></p>
+        </blockquote>
+        <p>
+            The editor was Simon Grynaeus the elder (d. 1541), who, after
+            working at Vienna and Ofen, Heidelberg and Tübingen, taught last
+            of all at Basel, where theology was his main subject. His <q><foreign xml:lang="la">praefatiuncula</foreign></q>
+            is addressed to an Englishman, Cuthbert Tonstall (1474<ndash/>1559),
+            who, having studied first at Oxford, then at Cambridge, where
+            he became Doctor of Laws, and afterwards at Padua, where in addition
+            he learnt mathematics<mdash/>mostly from the works of Regiomontanus
+            and Paciuolo<mdash/>wrote a book on arithmetic<fn><pubtitle>De arte supputandi libri quatuor</pubtitle>.</fn> as <q>a farewell to the
+            sciences,</q> and then, entering politics, became Bishop of London and
+            member of the Privy Council, and afterwards (1530) Bishop of Durham.
+            Grynaeus tells us that he used two MSS. of the text of the <pubtitle>Elements</pubtitle>,
+            entrusted to friends of his, one at Venice by <q>Lazarus Bayfius</q>
+            (Lazare de Baïf, then the ambassador of the King of France at Venice),
+            the other at Paris by <q>Ioann. Rvellius</q> (Jean Ruel, a French doctor
+            and a Greek scholar), while the commentaries of Proclus were put at
+            <!-- page 101 (PDF 114) -->
+            the disposal of Grynaeus himself by <q>Ioann. Claymundus</q> at Oxford.
+            Heiberg has been able to identify the two MSS. used for the text;
+            they are (1) cod. Venetus Marcianus 301 and (2) cod. Paris. gr. 2343
+            of the 16th c., containing Books I.<mdash/>XV., with some scholia which are
+            embodied in the text. When Grynaeus notes in the margin the
+            readings from <q>the other copy,</q> this <q>other copy</q> is as a rule the
+            Paris MS., though sometimes the reading of the Paris MS. is taken
+            into the text and the <q>other copy</q> of the margin is the Venice MS.
+            Besides these two MSS. Grynaeus consulted Zamberti, as is shown by
+            a number of marginal notes referring to <q>Zampertus</q> or to <q><foreign xml:lang="la">latinum
+            exemplar</foreign></q> in certain propositions of Books IX.<mdash/>XI. When it is considered
+            that the two MSS. used by Grynaeus are among the worst, it
+            is obvious how entirely unauthoritative is the text of the <foreign xml:lang="la">editio princeps</foreign>.
+            Yet it remained the source and foundation of later editions of the
+            Greek text for a long period, the editions which followed being
+            designed, not for the purpose of giving, from other MSS., a text more
+            nearly representing what Euclid himself wrote, but of supplying a
+            handy compendium to students at a moderate price.
+        </p>
+        <p>
+            1536. Orontius Finaeus (Oronce Fine) published at Paris (<foreign xml:lang="la">apud
+            Simonem Colinaeum</foreign>) <q>demonstrations on the first six books of Euclid's
+            elements of geometry,</q> <q>in which the Greek text of Euclid himself is
+            inserted in its proper places, with the Latin translation of Barth.
+            Zamberti of Venice,</q> which seems to imply that only the enunciations
+            were given in Greek. The preface, from which Kästner quotes<fn>Kästner, I. p. 260.</fn>, says
+            that the University of Paris at that time required, from all who
+            aspired to the laurels of philosophy, a most solemn oath that they
+            had attended lectures on the said first six Books. Other editions of
+            Fine's work followed in 1544 and 1551.
+        </p>
+        <p>
+            1545. The <em>enunciations</em> of the fifteen Books were published in
+            Greek, with an Italian translation by Angelo Caiani, at Rome (<foreign xml:lang="la">apud
+            Antonium Bladum Asulanum</foreign>). The translator claims to have corrected
+            the books and <lq/>purged them of six hundred things which did
+            not seem to savour of the almost divine genius and the perspicuity of
+            Euclid<fn>Heiberg, vol. V. p. cvii.</fn>.<rq/>
+        </p>
+        <p>
+            1549. Joachim Camerarius published the enunciations of the first
+            six Books in Greek and Latin (Leipzig). The book had a preface by
+            Rhaeticus, a pupil of Copernicus, born at Feldkirch in the Vorarlberg
+            1514, died 1576. Another edition with proofs of the propositions
+            of the first three Books was published by Moritz Steinmetz in 1577
+            (Leipzig).
+        </p>
+        <p xml:id="ch8-scheubel-1550">
+            1550. Ioan. Scheubel published at Basel (also <foreign xml:lang="la">per Ioan. Hervagium</foreign>)
+            the first six Books in Greek and Latin <q>together with true
+            and appropriate proofs of the propositions, without the use of letters</q>
+            (to denote points in the figures, the various straight lines and angles
+            being described in words<fn>Kästner, I. p. 359.</fn>).
+        </p>
+        <p>
+            1557 (also 1558). Stephanus Gracilis published another edition
+            (repeated 1573, 1578, 1598) of the enunciations (alone) of Books I.<mdash/>XV.
+            <!-- page 102 (PDF 115) -->
+            in Greek and Latin at Paris (<foreign xml:lang="la">apud Gulielmum Cavellat</foreign>). He remarks
+            in the preface that for want of time he had changed scarcely anything
+            in Books I.<mdash/>VI., but in the remaining Books he had emended what
+            seemed obscure or inelegant in the Latin translation, while he had
+            adopted in its entirety the translation of Book X. by Pierre Mondoré
+            (Petrus Montaureus), published separately at Paris in 1551. Gracilis
+            also added a few <q>scholia.</q>
+        </p>
+        <p>
+            1564. In this year Conrad Dasypodius (Rauchfuss), the inventor
+            and maker of the clock in Strassburg cathedral, similar to the present
+            one, which did duty from 1571 to 1789, edited (Strassburg, Chr.
+            Mylius) (1) Book I. of the <pubtitle>Elements</pubtitle> in Greek and Latin with scholia,
+            (2) Book II. in Greek and Latin with Barlaam's arithmetical version
+            of Book II., and (3) the <em>enunciations</em> of the remaining Books III.<mdash/>XIII.
+            Book I. was reissued with <q><foreign xml:lang="la">vocabula quaedam geometrica</foreign></q> of Heron,
+            the enunciations of all the Books of the <pubtitle>Elements</pubtitle>, and the other works
+            of Euclid, all in Greek and Latin. In the preface to (1) he says that it
+            had been for twenty-six years the rule of his school that all who were
+            promoted from the classes to public lectures should learn the first
+            Book, and that he brought it out, because there were then no longer
+            any copies to be had, and in order to prevent a good and fruitful
+            regulation of his school from falling through. In the preface to the
+            edition of 1571 he says that the first Book was generally taught in all
+            gymnasia and that it was prescribed in his school for the first class.
+            In the preface to (3) he tells us that he published the enunciations of
+            Books III.<mdash/>XIII. in order not to leave his work unfinished, but that, as
+            it would be irksome to carry about the whole work of Euclid in
+            extenso, he thought it would be more convenient to students of
+            geometry to learn the <pubtitle>Elements</pubtitle> if they were compressed into a smaller
+            book.
+        </p>
+        <p>
+            1620. Henry Briggs (of Briggs' logarithms) published the first
+            six Books in Greek with a Latin translation after Commandinus,
+            <q>corrected in many places</q> (London, G. Jones).
+        </p>
+        <p>
+            1703 is the date of the Oxford edition by David Gregory which,
+            until the issue of Heiberg and Menge's edition, was still the only
+            edition of the complete works of Euclid<fn><foreign xml:lang="grc">ΕΥΚΛΕΙΔΟΥ ΤΑ ΣΩΖΟΜΕΝΑ.</foreign><!-- The Υ is printed with the same T-shaped glyph as on PDF 113; written as Υ. --> <foreign xml:lang="la">Euclidis quae supersunt omnia. Ex recensione
+            Davidis Gregorii M.D. Astronomiae Professoris Saviliani et R.S.S. Oxoniae, e Theatro
+            Sheldoniano, An. Dom. MDCCIII.</foreign></fn>. In the Latin translation
+            attached to the Greek text Gregory says that he followed Commandinus
+            in the main, but corrected numberless passages in it by means
+            of the books in the Bodleian Library which belonged to Edward
+            Bernard (1638<ndash/>1696), formerly Savilian Professor of Astronomy, who
+            had conceived the plan of publishing the complete works of the ancient
+            mathematicians in fourteen volumes, of which the first was to contain
+            Euclid's <pubtitle>Elements</pubtitle> I.<mdash/>XV. As regards the Greek text, Gregory tells us
+            that he consulted, as far as was necessary, not a few MSS. of the better
+            sort, bequeathed by the great Savile to the University, as well as the
+            corrections made by Savile in his own hand in the margin of the Basel
+            edition. He had the help of John Hudson, Bodley's Librarian, who
+            <!-- page 103 (PDF 116) -->
+            punctuated the Basel text before it went to the printer, compared the
+            Latin version with the Greek throughout, especially in the <pubtitle>Elements</pubtitle>
+            and <pubtitle>Data</pubtitle>, and, <em>where they differed</em> or <em>where he suspected the Greek text</em>,
+            consulted the Greek MSS. and put their readings in the margin if
+            they agreed with the Latin and, if they did not agree, affixed an
+            asterisk in order that Gregory might judge which reading was geometrically
+            preferable. Hence it is clear that no Greek MS., but the
+            Basel edition, was the foundation of Gregory's text, and that Greek
+            MSS. were only referred to in the special passages to which Hudson
+            called attention.
+        </p>
+        <p>
+            1814<ndash/>1818. A most important step towards a good Greek text
+            was taken by F. Peyrard, who published at Paris, between these years,
+            in three volumes, the <pubtitle>Elements</pubtitle> and <pubtitle>Data</pubtitle> in Greek, Latin and French<fn><pubtitle>Euclidis quae supersunt. Les Œuvres d'Euclide, en Grec, en Latin et en Français
+            d'après un manuscrit très-ancien, qui était resté inconnu jusqu'à nos jours.</pubtitle> Par F. Peyrard.
+            Ouvrage approuvé par l'Institut de France (Paris, chez M. Patris).</fn>.
+            At the time (1808) when Napoleon was having valuable MSS. selected
+            from Italian libraries and sent to Paris, Peyrard managed to get two
+            ancient Vatican MSS. (190 and 1038) sent to Paris for his use (Vat.
+            204 was also at Paris at the time, but all three were restored to their
+            owners in 1814). Peyrard noticed the excellence of Cod. Vat. 190,
+            adopted many of its readings, and gave in an appendix a conspectus
+            of these readings and those of Gregory's edition; he also noted here
+            and there readings from Vat. 1038 and various Paris MSS. He therefore
+            pointed the way towards a better text, but committed the error
+            of correcting the Basel text instead of rejecting it altogether and
+            starting afresh.
+        </p>
+        <p>
+            1824<ndash/>1825. A most valuable edition of Books I.<mdash/>VI. is that of
+            J. G. Camerer (and C. F. Hauber) in two volumes published at
+            Berlin<fn><pubtitle>Euclidis elementorum libri sex priores graece et latine commentario e scriptis veterum ac
+            recentiorum mathematicorum et Pfleidereri maxime illustrati</pubtitle> (Berolini, sumptibus G. Reimeri).
+            Tom. I. 1824; tom. II. 1825.</fn>. The Greek text is based on Peyrard, although the Basel
+            and Oxford editions were also used. There is a Latin translation
+            and a collection of notes far more complete than any other I have
+            seen and well nigh inexhaustible. There is no editor or commentator
+            of any mark who is not quoted from; to show the variety of important
+            authorities drawn upon by Camerer, I need only mention the following
+            names: Proclus, Pappus, Tartaglia, Commandinus, Clavius, Peletier,
+            Barrow, Borelli, Wallis, Tacquet, Austin, Simson, Playfair. No words
+            of praise would be too warm for this veritable encyclopaedia of
+            information.
+        </p>
+        <p>
+            1825. J. G. C. Neide edited, from Peyrard, the text of Books
+            I.<mdash/>VI., XI. and XII. (<foreign xml:lang="la">Halis Saxoniae</foreign>).
+        </p>
+        <p>
+            1826<ndash/>9. The last edition of the Greek text before Heiberg's is
+            that of E. F. August, who followed the Vatican MS. more closely
+            than Peyrard did, and consulted at all events the Viennese MS.
+            Gr. 103 (Heiberg's V). August's edition (Berlin, 1826<ndash/>9) contains
+            Books I.<mdash/>XIII.
+        </p>
+    </section>
+    <!-- page 104 (PDF 117) -->
+    <!-- Original: III. Latin versions or commentaries after 1533 -->
+    <section xml:id="ch8-latin-after-1533">
+        <title>Latin versions or commentaries after 1533</title>
+        <p>
+            1545. Petrus Ramus (Pierre de la Ramée, 1515<ndash/>1572) is credited
+            with a translation of Euclid which appeared in 1545 and again in
+            1549 at Paris<fn>Described by Boncompagni, <pubtitle>Bullettino</pubtitle>, II. p. 389.</fn>. Ramus, who was more rhetorician and logician than
+            geometer, also published in his <pubtitle>Scholae mathematicae</pubtitle> (1559, Frankfurt;
+            1569, Basel) what amounts to a series of lectures on Euclid's <pubtitle>Elements</pubtitle>,
+            in which he criticises Euclid's arrangement of his propositions, the
+            definitions, postulates and axioms, all from the point of view of logic.
+        </p>
+        <p>
+            1557. Demonstrations to the geometrical Elements of Euclid, six
+            Books, by Peletarius (Jacques Peletier). The second edition (1610)
+            contained the same with the addition of the <q>Greek text of Euclid</q>;
+            but only the <em>enunciations</em> of the propositions, as well as the definitions
+            etc., are given in Greek (with a Latin translation), the rest is
+            in Latin only. He has some acute observations, for instance about
+            the <q>angle</q> of contact.
+        </p>
+        <p>
+            1559. Johannes Buteo, or Borrel (1492<ndash/>1572), published in an
+            appendix to his book <pubtitle>De quadratura circuli</pubtitle> some notes <q>on the errors
+            of Campanus, Zambertus, Orontius, Peletarius, Pena, interpreters of
+            Euclid.</q> Buteo in these notes proved, by reasoned argument based
+            on original authorities, that Euclid himself and not Theon was the
+            author of the proofs of the propositions.
+        </p>
+        <p>
+            1566. Franciscus Flussates Candalla (François de Foix, Comte de
+            Candale, 1502<ndash/>1594) <q>restored</q> the fifteen Books, following, as he
+            says, the terminology of Zamberti's translation from the Greek, but
+            drawing, for his proofs, on both Campanus and Theon (i.e. Zamberti)
+            except where mistakes in them made emendation necessary. Other
+            editions followed in 1578, 1602, 1695 (in Dutch).
+        </p>
+        <p>
+            1572. The most important Latin translation is that of Commandinus
+            (1509<ndash/>1575) of Urbino, since it was the foundation of most
+            translations which followed it up to the time of Peyrard, including
+            that of Simson and therefore of those editions, numerous in England,
+            which give Euclid <q>chiefly after the text of Simson.</q> Simson's first
+            (Latin) edition (1756) has <q><foreign xml:lang="la">ex versione Latina Federici Commandini</foreign></q>
+            on the title-page. Commandinus not only followed the original Greek
+            more closely than his predecessors but added to his translation some
+            ancient scholia as well as good notes of his own. The title of his
+            work is
+        </p>
+        <blockquote>
+            <p>
+                <pubtitle>Euclidis elementorum libri XV, una cum scholiis antiquis.
+                A Federico Commandino Urbinate nuper in latinum conversi,
+                commentariisque quibusdam illustrati</pubtitle> (Pisauri, apud Camillum
+                Francischinum).
+            </p>
+        </blockquote>
+        <p>
+            He remarks in his preface that Orontius Finaeus had only edited
+            six Books without reference to any Greek MS., that Peletarius had
+            followed Campanus' version from the Arabic rather than the Greek
+            text, and that Candalla had diverged too far from Euclid, having
+            rejected as inelegant the proofs given in the Greek text and
+            substituted faulty proofs of his own. Commandinus appears to have
+            <!-- page 105 (PDF 118) -->
+            used, in addition to the Basel <foreign xml:lang="la">editio princeps</foreign>, some Greek MS., so far
+            not identified; he also extracted his <q><foreign xml:lang="la">scholia antiqua</foreign></q> from a MS.
+            of the class of Vat. 192 containing the scholia distinguished by
+            Heiberg as <q>Schol. Vat.</q> New editions of Commandinus' translation
+            followed in 1575 (in Italian), 1619, 1749 (in English, by Keill and
+            Stone), 1756 (Books I.<mdash/>VI., XI., XII. in Latin and English, by Simson),
+            1763 (Keill). Besides these there were many editions of parts of the
+            whole work, e.g. the first six Books.
+        </p>
+        <p>
+            1574. The first edition of the Latin version by Clavius<fn><pubtitle>Euclidis elementorum libri XV. Accessit XVI. de solidorum regularium comparatione.
+            Omnes perspicuis demonstrationibus, accuratisque scholiis illustrati. Auctore Christophoro
+            Clavio</pubtitle> (Romae, apud Vincentium Accoltum), 2 vols.</fn>
+            (Christoph Schlüssel, born at Bamberg 1537, died 1612) appeared
+            in 1574, and new editions of it in 1589, 1591, 1603, 1607, 1612. It is
+            not a translation, as Clavius himself states in the preface, but it
+            contains a vast amount of notes collected from previous commentators
+            and editors, as well as some good criticisms and elucidations of his
+            own. Among other things, Clavius finally disposed of the error by
+            which Euclid had been identified with Euclid of Megara. He speaks
+            of the differences between Campanus who followed the Arabic
+            tradition and the <q>commentaries of Theon,</q> by which he appears to
+            mean the Euclidean proofs as handed down by Theon; he complains
+            of predecessors who have either only given the first six Books, or
+            have rejected the ancient proofs and substituted worse proofs of their
+            own, but makes an exception as regards Commandinus, <q>a geometer
+            not of the common sort, who has lately restored Euclid, in a Latin
+            translation, to his original brilliancy.</q> Clavius, as already stated, did
+            not give a translation of the <pubtitle>Elements</pubtitle> but rewrote the proofs, compressing
+            them or adding to them, where he thought that he could
+            make them clearer. Altogether his book is a most useful work.
+        </p>
+        <p>
+            1621. Henry Savile's lectures (<pubtitle>Praelectiones tresdecim in principium
+            Elementorum Euclidis Oxoniae habitae</pubtitle> MDC.XX., Oxonii 1621),
+            though they do not extend beyond <xref ref="book-1-propositions-proposition-8" text="custom">I. 8</xref>, are valuable because they
+            grapple with the difficulties connected with the preliminary matter,
+            the definitions etc., and the tacit assumptions contained in the first
+            propositions.
+        </p>
+        <p>
+            1654. André Tacquet's <pubtitle>Elementa geometriae planae et solidae</pubtitle>
+            containing apparently the eight geometrical Books arranged for
+            general use in schools. It came out in a large number of editions up
+            to the end of the eighteenth century.
+        </p>
+        <p>
+            1655. Barrow's <pubtitle>Euclidis Elementorum Libri XV breviter demonstrati</pubtitle>
+            is a book of the same kind. In the preface (to the edition of
+            1659) he says that he would not have written it but for the fact that
+            Tacquet gave only eight Books of Euclid. He compressed the work
+            into a very small compass (less than 400 small pages, in the edition
+            of 1659, for the whole of the fifteen Books and the <pubtitle>Data</pubtitle>) by abbreviating
+            the proofs and using a large quantity of symbols (which, he
+            says, are generally Oughtred's). There were several editions up to
+            1732 (those of 1660 and 1732 and one or two others are in English).
+        </p>
+        <!-- page 106 (PDF 119) -->
+        <p>
+            1658. Giacomo Alfonso Borelli (1608<ndash/>1679) published <pubtitle>Euclides
+            restitutus</pubtitle>, on apparently similar lines, which went through three more
+            editions (one in Italian, 1663).
+        </p>
+        <p>
+            1660. Claude François Milliet Dechales' eight geometrical Books
+            of Euclid's <pubtitle>Elements</pubtitle> made easy. Dechales' versions of the <pubtitle>Elements</pubtitle>
+            had great vogue, appearing in French, Italian and English as well
+            as Latin. Riccardi enumerates over twenty editions.
+        </p>
+        <p>
+            1733. Saccheri's <pubtitle>Euclides ab omni naevo vindicatus sive conatus
+            geometricus quo stabiliuntur prima ipsa geometriae principia</pubtitle> is
+            important for his elaborate attempt to prove the parallel-postulate,
+            forming an important stage in the history of the development of non-Euclidean
+            geometry.
+        </p>
+        <p>
+            1756. Simson's first edition, in Latin and in English. The Latin
+            title is
+        </p>
+        <blockquote xml:id="ch8-simson-latin-title">
+            <p>
+                <pubtitle>Euclidis elementorum libri priores sex, item undecimus et duodecimus,
+                ex versione latina Federici Commandini; sublatis iis
+                quibus olim libri hi a Theone, aliisve, vitiati sunt, et quibusdam
+                Euclidis demonstrationibus restitutis. A Roberto Simson M.D.</pubtitle>
+                Glasguae, in aedibus Academicis excudebant Robertus et Andreas
+                Foulis, Academiae typographi.
+            </p>
+        </blockquote>
+        <p>
+            1802. <pubtitle>Euclidis elementorum libri priores XII ex Commandini et
+            Gregorii versionibus latinis. In usum juventutis Academicae</pubtitle>...by
+            Samuel Horsley, Bishop of Rochester. (Oxford, Clarendon Press.)
+        </p>
+    </section>
+    <!-- Original: IV. Italian versions or commentaries -->
+    <section xml:id="ch8-italian">
+        <title>Italian versions or commentaries</title>
+        <p>
+            1543. Tartaglia's version, a second edition of which was published
+            in 1565<fn>The title-page of the edition of 1565 is as follows: <pubtitle>Euclide Megarense philosopho, solo
+            introduttore delle scientie mathematice, diligentemente rassettato, et alla integrità ridotto, per il
+            degno professore di tal scientie Nicolo Tartalea Brisciano. secondo le due tradottioni. con una
+            ampla espositione dello istesso tradottore di nuouo aggiunta. talmente chiara, che ogni mediocre
+            ingegno, senza la notitia, ouer suffragio di alcun' altra scientia con facilità serà capace a
+            poterlo intendere.</pubtitle> In Venetia, Appresso Curtio Troiano, 1565.</fn>, and a third in 1585. It does not appear that he used
+            any Greek text, for in the edition of 1565 he mentions as available
+            only <q>the first translation by Campano,</q> <q>the second made by
+            Bartolomeo Zamberto Veneto who is still alive,</q> <q>the editions of
+            Paris or Germany in which they have included both the aforesaid
+            translations,</q> and <q>our own translation into the vulgar (tongue).</q>
+        </p>
+        <p>
+            1575. Commandinus' translation turned into Italian and revised
+            by him.
+        </p>
+        <p>
+            1613. The first six Books <q>reduced to practice</q> by Pietro
+            Antonio Cataldi, re-issued in 1620, and followed by Books VII.<mdash/>IX.
+            (1621) and Book X. (1625).
+        </p>
+        <p>
+            1663. Borelli's Latin translation turned into Italian by Domenico
+            Magni.
+        </p>
+        <p>
+            1680. <pubtitle>Euclide restituto</pubtitle> by Vitale Giordano.
+        </p>
+        <p>
+            1690. Vincenzo Viviani's <pubtitle>Elementi piani e solidi di Euclide</pubtitle>
+            (Book V. in 1674).
+        </p>
+        <!-- page 107 (PDF 120) -->
+        <p>
+            1731. <pubtitle>Elementi geometrici piani e solidi di Euclide</pubtitle> by Guido
+            Grandi. No translation, but an abbreviated version, of which new
+            editions followed one another up to 1806.
+        </p>
+        <p>
+            1749. Italian translation of Dechales with Ozanam's corrections
+            and additions, re-issued 1785, 1797.
+        </p>
+        <p>
+            1752. Leonardo Ximenes (the first six Books). Fifth edition,
+            1819.
+        </p>
+        <p>
+            1818. Vincenzo Flauti's <pubtitle>Corso di geometria elementare e sublime</pubtitle>
+            (4 vols.) contains (Vol. I.) the first six Books, with additions and a
+            dissertation on <xref ref="book-1-definitions-postulate-5" text="custom">Postulate 5</xref>, and (Vol. II.) Books XI., XII. Flauti
+            also published the first six Books in 1827 and the <pubtitle>Elements of geometry
+            of Euclid</pubtitle> in 1843 and 1854.
+        </p>
+    </section>
+    <!-- Original: V. German -->
+    <section xml:id="ch8-german">
+        <title>German</title>
+        <p>
+            1558. The arithmetical Books VII.<mdash/>IX. by Scheubel<fn><pubtitle>Das sibend acht und neunt buch des hochberümbten Mathematici Euclidis Megarensis</pubtitle>...
+            <pubtitle>durch Magistrum Johann Scheybl, der löblichen universitet zu Tübingen, des Euclidis und
+            Arithmetic Ordinarien, auss dem latein ins teutsch gebracht</pubtitle>....</fn> (cf. the
+            edition of the first six Books, with enunciations in Greek and Latin,
+            mentioned <xref ref="ch8-scheubel-1550" text="custom">above, under date 1550</xref>).
+        </p>
+        <p>
+            1562. The version of the first six Books by Wilhelm Holtzmann
+            (Xylander)<fn><pubtitle>Die sechs erste Bücher Euclidis vom anfang oder grund der Geometrj</pubtitle>...<pubtitle>Auss Griechischer
+            sprach in die Teütsch gebracht aigentlich erklärt</pubtitle>...<pubtitle>Demassen vormals in Teütscher sprach nie
+            gesehen worden</pubtitle>...<pubtitle>Durch Wilhelm Holtzman genant Xylander von Augspurg.</pubtitle> Getruckht zu
+            Basel.</fn>. This work has its interest as the first edition in German,
+            but otherwise it is not of importance. Xylander tells us that it was
+            written for practical people such as artists, goldsmiths, builders etc.,
+            and that, as the simple amateur is of course content to know facts,
+            without knowing how to prove them, he has often left out the proofs
+            altogether. He has indeed taken the greatest possible liberties with
+            Euclid, and has not grappled with any of the theoretical difficulties,
+            such as that of the theory of parallels.
+        </p>
+        <p>
+            1651. Heinrich Hoffmann's <pubtitle>Teutscher Euclides</pubtitle> (2nd edition 1653),
+            not a translation.
+        </p>
+        <p>
+            1694. Ant. Ernst Burkh. v. Pirckenstein's <pubtitle>Teutsch Redender
+            Euclides</pubtitle> (eight geometrical Books), <q>for generals, engineers etc.</q>
+            <q>proved in a new and quite easy manner.</q> Other editions 1699,
+            1744.
+        </p>
+        <p>
+            1697. Samuel Reyher's <pubtitle>In teutscher Sprache vorgestellter Euclides</pubtitle>
+            (six Books), <q>made easy, with symbols algebraical or derived from the
+            newest art of solution.</q>
+        </p>
+        <p>
+            1714. <pubtitle>Euclidis XV Bücher teutsch</pubtitle>, <q>treated in a special and
+            brief manner, yet completely,</q> by Chr. Schessler (another edition in
+            1729).
+        </p>
+        <p>
+            1773. The first six Books translated from the Greek for the
+            use of schools by J. F. Lorenz. The first attempt to reproduce
+            Euclid in German word for word.
+        </p>
+        <p>
+            1781. Books XI., XII. by Lorenz (supplementary to the preceding).
+            Also <pubtitle>Euklid's Elemente fünfzehn Bücher</pubtitle> translated from
+            <!-- page 108 (PDF 121) -->
+            the Greek by Lorenz (second edition 1798; editions of 1809, 1818,
+            1824 by Mollweide, of 1840 by Dippe). The edition of 1824, and
+            I presume those before it, are shortened by the use of symbols and
+            the compression of the enunciation and <q>setting-out</q> into one.
+        </p>
+        <p>
+            1807. Books I.<mdash/>VI., XI., XII. <q>newly translated from the Greek,</q>
+            by J. K. F. Hauff.
+        </p>
+        <p>
+            1828. The same Books by Joh. Jos. Ign. Hoffmann <q>as guide
+            to instruction in elementary geometry,</q> followed in 1832 by observations
+            on the text by the same editor.
+        </p>
+        <p>
+            1833. <pubtitle>Die Geometrie des Euklid und das Wesen derselben</pubtitle> by
+            E. S. Unger; also 1838, 1851.
+        </p>
+        <p>
+            1901. Max Simon, <pubtitle>Euclid und die sechs planimetrischen Bücher</pubtitle>.
+        </p>
+    </section>
+    <!-- Original: VI. French -->
+    <section xml:id="ch8-french">
+        <title>French</title>
+        <p>
+            1564<ndash/>1566. Nine Books translated by Pierre Forcadel, a pupil
+            and friend of P. de la Ramée.
+        </p>
+        <p xml:id="ch8-errard-1604">
+            1604. The first nine Books translated and annotated by Jean
+            Errard de Bar-le-Duc; second edition, 1605.
+        </p>
+        <p>
+            1615. Denis Henrion's translation of the 15 Books (seven
+            editions up to 1676).
+        </p>
+        <p>
+            1639. The first six Books <q>demonstrated by symbols, by a
+            method very brief and intelligible,</q> by Pierre Hérigone, mentioned
+            by Barrow as the only editor who, before him, had used symbols for
+            the exposition of Euclid.
+        </p>
+        <p>
+            1672. Eight Books <q><foreign xml:lang="fr">rendus plus faciles</foreign></q> by Claude François
+            Milliet Dechales, who also brought out <pubtitle>Les élémens d'Euclide expliqués
+            d'une manière nouvelle et très facile</pubtitle>, which appeared in many
+            editions, 1672, 1677, 1683 etc. (from 1709 onwards revised by Ozanam),
+            and was translated into Italian (1749 etc.) and English (by William
+            Halifax, 1685).
+        </p>
+        <p>
+            1804. In this year, and therefore before his edition of the Greek
+            text, F. Peyrard published the <pubtitle>Elements</pubtitle> literally translated into
+            French. A second edition appeared in 1809 with the addition of the
+            fifth Book. As this second edition contains Books I.<mdash/>VI. XI., XII.
+            and X. 1<!-- XREF: Volume III, Elements X. 1, not in this book -->, it would appear that the first edition contained Books I.<mdash/>IV.,
+            VI., XI., XII. Peyrard used for this translation the Oxford Greek text
+            and Simson.
+        </p>
+    </section>
+    <!-- Original: VII. Dutch -->
+    <section xml:id="ch8-dutch">
+        <title>Dutch</title>
+        <p>
+            1606. Jan Pieterszoon Dou (six Books). There were many later
+            editions. Kästner, in mentioning one of 1702, says that Dou explains
+            in his preface that he used Xylander's translation, but, having afterwards
+            obtained the French translation of the six Books by Errard
+            de Bar-le-Duc (see <xref ref="ch8-errard-1604" text="custom">above</xref>), the proofs in which sometimes pleased
+            him more than those of the German edition, he made his Dutch
+            version by the help of both.
+        </p>
+        <p>
+            1617. Frans van Schooten, <q>The Propositions of the Books of
+            Euclid's Elements</q>; the fifteen Books in this version <q>enlarged</q> by
+            Jakob van Leest in 1662.
+        </p>
+        <p>
+            1695. C. J. Vooght, fifteen Books complete, with Candalla's <q>16th.</q>
+        </p>
+        <!-- page 109 (PDF 122) -->
+        <p>
+            1702. Hendrik Coets, six Books (also in Latin, 1692); several
+            editions up to 1752. Apparently not a translation, but an edition for
+            school use.
+        </p>
+        <p>
+            1763. Pybo Steenstra, Books I.<mdash/>VI., XI., XII., likewise an abbreviated
+            version, several times reissued until 1825.
+        </p>
+    </section>
+    <!-- Original: VIII. English -->
+    <section xml:id="ch8-english">
+        <title>English</title>
+        <p>
+            1570 saw the first and the most important translation, that of Sir
+            Henry Billingsley. The title-page is as follows:
+        </p>
+        <blockquote>
+            <p>THE ELEMENTS</p>
+            <p>OF GEOMETRIE</p>
+            <p>of the most auncient Philosopher</p>
+            <p><em>EVCLIDE</em></p>
+            <p>of Megara</p>
+            <p>
+                <em>Faithfully</em> (<em>now first</em>) <em>translated into the Englishe toung,
+                by</em> H. Billingsley, <em>Citizen of London. Whereunto are annexed
+                certaine Scholies, Annotations, and Inuentions, of the best
+                Mathematiciens, both of time past, and in this our age.</em>
+            </p>
+            <p>
+                <em>With a very fruitfull Preface by</em> M. I. Dee, <em>specifying the
+                chiefe Mathematicall Sciẽces, what they are, and whereunto
+                commodious: where, also, are disclosed certaine new Secrets
+                Mathematicall and Mechanicall, vntill these our daies, greatly
+                missed.</em>
+            </p>
+            <p>Imprinted at London by <em>John Daye.</em></p>
+        </blockquote>
+        <p>
+            The Preface by the translator, after a sentence observing that without
+            the diligent study of Euclides Elementes it is impossible to attain
+            unto the perfect knowledge of Geometry, proceeds thus. <q>Wherefore
+            considering the want and lacke of such good authors hitherto in our
+            Englishe tounge, lamenting also the negligence, and lacke of zeale to
+            their countrey in those of our nation, to whom God hath geuen both
+            knowledge and also abilitie to translate into our tounge, and to
+            publishe abroad such good authors and bookes (the chiefe instrumentes
+            of all learninges): seing moreouer that many good wittes both of
+            gentlemen and of others of all degrees, much desirous and studious of
+            these artes, and seeking for them as much as they can, sparing no
+            paines, and yet frustrate of their intent, by no meanes attaining to
+            that which they seeke: I haue for their sakes, with some charge and
+            great trauaile, faithfully translated into our vulgare toũge, and set
+            abroad in Print, this booke of Euclide. Whereunto I haue added
+            easie and plaine declarations and examples by figures, of the definitions.
+            In which booke also ye shall in due place finde manifolde
+            additions, Scholies, Annotations, and Inuentions: which I haue
+            gathered out of many of the most famous and chiefe Mathematiciẽs,
+            both of old time, and in our age: as by diligent reading it in course,
+            ye shall well perceaue....</q>
+        </p>
+        <p>
+            It is truly a monumental work, consisting of 464 leaves, and therefore
+            928 pages, of folio size, excluding the lengthy preface by Dee.
+            The notes certainly include all the most important that had ever been
+            <!-- page 110 (PDF 123) -->
+            written, from those of the Greek commentators, Proclus and the others
+            whom he quotes, down to those of Dee himself on the last books.
+            Besides the fifteen Books, Billingsley included the <q>sixteenth</q> added
+            by Candalla. The print and appearance of the book are worthy of its
+            contents; and, in order that it may be understood how no pains were
+            spared to represent everything in the clearest and most perfect form,
+            I need only mention that the figures of the propositions in Book XI.
+            are nearly all duplicated, one being the figure of Euclid, the other an
+            arrangement of pieces of paper (triangular, rectangular etc.) pasted at
+            the edges on to the page of the book so that the pieces can be turned
+            up and made to show the real form of the solid figures represented.
+        </p>
+        <p>
+            Billingsley was admitted Lady Margaret Scholar of St John's
+            College, Cambridge, in 1551, and he is also said to have studied at
+            Oxford, but he did not take a degree at either University. He was
+            afterwards apprenticed to a London haberdasher and rapidly became
+            a wealthy merchant. Sheriff of London in 1584, he was elected Lord
+            Mayor on 31st December, 1596, on the death, during his year of office,
+            of Sir Thomas Skinner. From 1589 he was one of the Queen's four
+            <q><term>customers</term>,</q> or farmers of customs, of the port of London. In 1591
+            he founded three scholarships at St John's College for poor students,
+            and gave to the College for their maintenance two messuages and
+            tenements in Tower Street and in Mark Lane, Allhallows, Barking.
+            He died in 1606.
+        </p>
+        <p>
+            1651. <pubtitle>Elements of Geometry. The first VI Boocks: In a compendious
+            form contracted and demonstrated</pubtitle> by Captain Thomas Rudd, with
+            the mathematicall preface of John Dee (London).
+        </p>
+        <p>
+            1660. The first English edition of Barrow's Euclid (published in
+            Latin in 1655), appeared in London. It contained <q>the whole fifteen
+            books compendiously demonstrated</q>; several editions followed, in
+            1705, 1722, 1732, 1751.
+        </p>
+        <p>
+            1661. <pubtitle>Euclid's Elements of Geometry, with a supplement of divers
+            Propositions and Corollaries. To which is added a Treatise of regular
+            Solids by Campane and Flussat; likewise Euclid's Data and Marinus
+            his Preface. Also a Treatise of the Divisions of Superficies, ascribed to
+            Machomet Bagdedine, but published by Commandine at the request of
+            J. Dee of London.</pubtitle> Published by care and industry of John Leeke and
+            Geo. Serle, students in the Math. (London). According to Potts this
+            was a second edition of Billingsley's translation.
+        </p>
+        <p>
+            1685. William Halifax's version of Dechales' <q>Elements of Euclid
+            explained in a new but most easy method</q> (London and Oxford).
+        </p>
+        <p>
+            1705. <pubtitle>The English Euclide; being the first six Elements of
+            Geometry, translated out of the Greek, with annotations and usefull
+            supplements by</pubtitle> Edmund Scarburgh (Oxford). A noteworthy and
+            useful edition.
+        </p>
+        <p>
+            1708. Books I.<mdash/>VI., XI., XII., translated from Commandinus' Latin
+            version by Dr John Keill, Savilian Professor of Astronomy at Oxford.
+        </p>
+        <p>
+            Keill complains in his preface of the omissions by such editors as
+            Tacquet and Dechales of many necessary propositions (e.g. VI. 27<mdash/>29<!-- XREF: Volume II, Elements VI. 27-29, not in this book -->),
+            and of their substitution of proofs of their own for Euclid's. He praises
+            Barrow's version on the whole, though objecting to the <q>algebraical</q>
+            <!-- page 111 (PDF 124) -->
+            form of proof adopted in Book II., and to the excessive use of notes
+            and symbols, which (he considers) make the proofs <em>too</em> short and
+            thereby obscure; his edition was therefore intended to hit a proper
+            mean between Barrow's excessive brevity and Clavius' prolixity.
+        </p>
+        <p>
+            Keill's translation was revised by Samuel Cunn and several times
+            reissued. 1749 saw the eighth edition, 1772 the eleventh, and 1782
+            the twelfth.
+        </p>
+        <p>
+            1714. W. Whiston's English version (abridged) of <pubtitle>The Elements
+            of Euclid with select theorems out of Archimedes by the learned Andr.
+            Tacquet.</pubtitle>
+        </p>
+        <p>
+            1756. Simson's first English edition appeared in the same year as
+            his Latin version under the title:
+        </p>
+        <blockquote>
+            <p>
+                <pubtitle>The Elements of Euclid, viz. the first six Books together with
+                the eleventh and twelfth. In this Edition the Errors by which
+                Theon or others have long ago vitiated these Books are corrected and
+                some of Euclid's Demonstrations are restored.</pubtitle> By Robert Simson
+                (Glasgow).
+            </p>
+        </blockquote>
+        <p>
+            As <xref ref="ch8-simson-latin-title" text="custom">above stated</xref>, the Latin edition, by its title, purports to be <q><foreign xml:lang="la">ex
+            versione latina Federici Commandini</foreign>,</q> but to the Latin edition, as well
+            as to the English editions, are appended
+        </p>
+        <blockquote>
+            <p>
+                <pubtitle>Notes Critical and Geometrical; containing an Account of those
+                things in which this Edition differs from the Greek text; and the
+                Reasons of the Alterations which have been made. As also Observations
+                on some of the Propositions.</pubtitle>
+            </p>
+        </blockquote>
+        <p>
+            Simson says in the Preface to some editions (e.g. the tenth, of
+            1799) that <q>the translation is much amended by the friendly assistance
+            of a learned gentleman.</q>
+        </p>
+        <p>
+            Simson's version and his notes are so well known as not to need
+            any further description. The book went through some thirty successive
+            editions. The first five appear to have been dated 1756, 1762,
+            1767, 1772 and 1775 respectively; the tenth 1799, the thirteenth 1806,
+            the twenty-third 1830, the twenty-fourth 1834, the twenty-sixth 1844.
+            The <pubtitle>Data</pubtitle> <q>in like manner corrected</q> was added for the first time in
+            the edition of 1762 (the first octavo edition).
+        </p>
+        <p>
+            1781, 1788. In these years respectively appeared the two volumes
+            containing the complete translation of the whole thirteen Books by
+            James Williamson, the last English translation which reproduced
+            Euclid word for word. The title is
+        </p>
+        <blockquote>
+            <p>
+                <pubtitle>The Elements of Euclid, with Dissertations intended to assist
+                and encourage a critical examination of these Elements, as the most
+                effectual means of establishing a juster taste upon mathematical
+                subjects than that which at present prevails.</pubtitle> By James Williamson.
+            </p>
+        </blockquote>
+        <p>
+            In the first volume (Oxford, 1781) he is described as <q>M.A.
+            Fellow of Hertford College,</q> and in the second (London, printed by
+            T. Spilsbury, 1788) as <q>B.D.</q> simply. Books V., VI. with the Conclusion
+            in the first volume are paged separately from the rest.
+        </p>
+        <p>
+            1781. <pubtitle>An examination of the first six Books of Euclid's Elements</pubtitle>,
+            by William Austin (London).
+        </p>
+        <p>
+            1795. John Playfair's first edition, containing <q>the first six Books
+            of Euclid with two Books on the Geometry of Solids.</q> The book
+            <!-- page 112 (PDF 125) -->
+            reached a fifth edition in 1819, an eighth in 1831, a ninth in 1836, and
+            a tenth in 1846.
+        </p>
+        <p>
+            1826. Riccardi notes under this date <pubtitle>Euclid's Elements of Geometry
+            containing the whole twelve Books translated into English, from the
+            edition of Peyrard</pubtitle>, by George Phillips. The editor, who was President
+            of Queens' College, Cambridge, 1857<ndash/>1892, was born in 1804 and
+            matriculated at Queens' in 1826, so that he must have published the
+            book as an undergraduate.
+        </p>
+        <p>
+            1828. A very valuable edition of the first six Books is that of
+            Dionysius Lardner, with commentary and geometrical exercises, to
+            which he added, in place of Books XI., XII., a Treatise on Solid
+            Geometry mostly based on Legendre. Lardner compresses the propositions
+            by combining the enunciation and the setting-out, and he
+            gives a vast number of riders and additional propositions in smaller
+            print. The book had reached a ninth edition by 1846, and an eleventh
+            by 1855. Among other things, Lardner gives an Appendix <q>on the
+            theory of parallel lines,</q> in which he gives a short history of the
+            attempts to get over the difficulty of the parallel-postulate, down to
+            that of Legendre.
+        </p>
+        <p>
+            1833. T. Perronet Thompson's <pubtitle>Geometry without axioms, or the
+            first Book of Euclid's Elements with alterations and notes; and an
+            intercalary book in which the straight line and plane are derived from
+            properties of the sphere, with an appendix containing notices of methods
+            proposed for getting over the difficulty in the twelfth axiom of Euclid.</pubtitle>
+        </p>
+        <p>
+            Thompson (1783<ndash/>1869) was 7th wrangler 1802, midshipman 1803,
+            Fellow of Queens' College, Cambridge, 1804, and afterwards general
+            and politician. The book went through several editions, but, having
+            been well translated into French by Van Tenac, is said to have
+            received more recognition in France than at home.
+        </p>
+        <p>
+            1845. Robert Potts' first edition (and one of the best) entitled:
+        </p>
+        <blockquote>
+            <p>
+                <pubtitle>Euclid's Elements of Geometry chiefly from the text of
+                Dr Simson with explanatory notes...to which is prefixed an
+                introduction containing a brief outline of the History of Geometry.
+                Designed for the use of the higher forms in Public Schools and
+                students in the Universities</pubtitle> (Cambridge University Press, and
+                London, John W. Parker), to which was added (1847) <pubtitle>An
+                Appendix to the larger edition of Euclid's Elements of Geometry,
+                containing additional notes on the Elements, a short tract on transversals,
+                and hints for the solution of the problems etc.</pubtitle>
+            </p>
+        </blockquote>
+        <p>
+            1862. Todhunter's edition.
+        </p>
+        <p>
+            The later English editions I will not attempt to enumerate; their
+            name is legion and their object mostly that of adapting Euclid for school
+            use, with all possible gradations of departure from his text and order.
+        </p>
+    </section>
+    <!-- Original: IX. Spanish -->
+    <section xml:id="ch8-spanish">
+        <title>Spanish</title>
+        <p>
+            1576. The first six Books translated into Spanish by Rodrigo
+            Çamorano.
+        </p>
+        <p>
+            1637. The first six Books translated, with notes, by L. Carduchi.
+        </p>
+        <p>
+            1689. Books I.<mdash/>VI., XI., XII., translated and explained by Jacob
+            Knesa.
+        </p>
+    </section>
+    <!-- page 113 (PDF 126) -->
+    <!-- Original: X. Russian -->
+    <section xml:id="ch8-russian">
+        <title>Russian</title>
+        <p>
+            1739. Ivan Astaroff (translation from Latin).
+        </p>
+        <p>
+            1789. Pr. Suvoroff and Yos. Nikitin (translation from Greek).
+        </p>
+        <p>
+            1880. Vachtchenko-Zakhartchenko.
+        </p>
+        <p>
+            (1817. A translation into Polish by Jo. Czecha.)
+        </p>
+    </section>
+    <!-- Original: XI. Swedish -->
+    <section xml:id="ch8-swedish">
+        <title>Swedish</title>
+        <p>
+            1744. Mårten Strömer, the first six Books; second edition 1748.
+            The third edition (1753) contained Books XI.<mdash/>XII. as well; new
+            editions continued to appear till 1884.
+        </p>
+        <p>
+            1836. H. Falk, the first six Books.
+        </p>
+        <p>
+            1844, 1845, 1859. P. R. Bråkenhjelm, Books I.<mdash/>VI., XI., XII.
+        </p>
+        <p>
+            1850. F. A. A. Lundgren.
+        </p>
+        <p>
+            1850. H. A. Witt and M. E. Areskong, Books I.<mdash/>VI., XI., XII.
+        </p>
+    </section>
+    <!-- Original: XII. Danish -->
+    <section xml:id="ch8-danish">
+        <title>Danish</title>
+        <p>
+            1745. Ernest Gottlieb Ziegenbalg.
+        </p>
+        <p>
+            1803. H. C. Linderup, Books I.<mdash/>VI.
+        </p>
+    </section>
+    <!-- Original: XIII. Modern Greek -->
+    <section xml:id="ch8-modern-greek">
+        <title>Modern Greek</title>
+        <p>
+            1820. Benjamin of Lesbos.
+        </p>
+    </section>
 </chapter>
