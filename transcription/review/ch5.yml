@@ -1,0 +1,28 @@
+entry: ch5
+decisions:
+  - pdf_page: 63
+    where: "papyrus 2, last line of the page: 'with room for –νῳ ὀρθογωνίῳ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "zoomed: the mark before νῳ is en-length (about as wide as the ν), not a hyphen; written <ndash/> under the dash rule"
+  - pdf_page: 65
+    where: "II. (2), first of the four indented cases, '(a) The common reading'"
+    reviewers: [claude]
+    severity: minor
+    verdict: as-printed
+    source: page
+    printed: '(<em>a</em>)<!-- CORRECTED 1 -->'
+    corrected: '(<m>\alpha</m>)<!-- CORRECTED 1 -->'
+    prints: '"(a)"'
+    means: '($\alpha$)'
+    reason: 'The cases that follow are labelled ($\beta$), ($\gamma$), ($\delta$).'
+    note: "zoomed: the label is a slanted italic Latin a with a stem and foot, not the book's upright α (conventions). The other three cases are (β), (γ), (δ), and the text later cites 'the last class (δ)', so (α) is the only fix that works. It is a wrong-fount letter. The 'As printed' comment is replaced by the CORRECTED marker. Left as printed: the correction changes markup, not only what is printed."
+  - pdf_page: 70
+    where: "paragraph 'As the result of the above investigation': 'the use of ἁπτέσθω for ἐφαπτέσθω'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "At 300 dpi, the largest zoom the scan gives, the breathing is a speck a few pixels wide. On PDF 68 the rough breathing of ἅπτεσθαι is just as small, and it is hard to tell from the smooth breathing on ἐφάπτεσθαι. So the page does not clearly print a smooth breathing, and nothing has been silently mended. The faint mark leaves the sense unchanged, so the sensible reading ἁπτέσθω stays, with its existing comment. A correction needs a clear page, and this one is not clear."
+summary: "Three findings. The hyphen before -νῳ on PDF 63 is now an en dash. The italic '(a)' heading the (β), (γ), (δ) series on PDF 65 goes forward as a misprint correction to (α). The doubtful breathing on ἁπτέσθω (PDF 70) is rejected: the mark cannot be read clearly at the scan's resolution, so the correct reading stays, with its comment."
