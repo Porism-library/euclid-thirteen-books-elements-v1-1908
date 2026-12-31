@@ -1,0 +1,10 @@
+entry: ch8
+decisions:
+  - pdf_page: 113
+    where: "§ II (Editions of the Greek text), title-page of the 1533 editio princeps, first line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "the zoom shows a numeral bar over the E of ΙΕ (= 15), like the bar on δ̄ two lines below; added as a combining macron (U+0304), the same character the δ̄ uses: ΙΕ̄▸"
+summary: "The one finding was right: the numeral bar over ΙΕ on the 1533 Greek title-page (PDF 113) had been left out and is now added. There are no errata. The items in notes.md that look wrong in the original (\"A.D\" with no final point, \"megaresis\", no comma after \"VI.\", \"Boocks\") are missing punctuation or period spellings, not slips to correct, so they stay as printed and get no decision."
