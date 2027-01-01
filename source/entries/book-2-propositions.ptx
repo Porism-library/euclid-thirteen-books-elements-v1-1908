@@ -1101,8 +1101,8 @@
             the geometrical construction given below, but he may have contemplated, on
             this occasion, the merely <em>mechanical</em> process of <em>placing</em> the straight line of the
             length required between <m>CD</m> and the circumference <m>AD</m> and <em>moving</em> it until
-            <m>E</m>, <m>F</m>, <m>B</m> were in a straight line. Zeuthen (<pubtitle>Die Lehre von den Kegelschnitten
-            im Altertum</pubtitle>, pp. 270, 271) thinks this probable because, curiously enough,
+            <m>E</m>, <m>F</m>, <m>B</m> were in a straight line. Zeuthen (<url href="https://porism-library.org/zeuthen-lehre-von-den-1886/ch12.html#ch12-page-270" visual=""><pubtitle>Die Lehre von den Kegelschnitten
+            im Altertum</pubtitle>, pp. 270</url>, 271) thinks this probable because, curiously enough,
             the fragment speaks immediately afterwards of <q>joining <m>B</m> to <m>F</m>.</q>
         </p>
         <p xml:id="book-2-propositions-simson-ax-plus-x2">
@@ -2138,8 +2138,8 @@
         <paragraphs xml:id="book-2-propositions-side-diagonal-numbers">
             <title><q>Side</q> and <q>diagonal</q> numbers giving successive approximations to <m>\sqrt{2}</m></title>
             <p>
-                Zeuthen pointed out (<pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>, 1886,
-                pp. 27, 28) that <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref> have great interest
+                Zeuthen pointed out (<url href="https://porism-library.org/zeuthen-lehre-von-den-1886/ch1.html#ch1-page-27" visual=""><pubtitle>Die Lehre von den Kegelschnitten im Altertum</pubtitle>, 1886,
+                pp. 27</url>, 28) that <xref ref="book-2-propositions-proposition-9" text="custom">II. 9</xref>, <xref ref="book-2-propositions-proposition-10" text="custom">10</xref> have great interest
                 in connexion with a problem of indeterminate
                 analysis which received much attention from
                 the ancient Greeks. If we take the straight line <m>AB</m> divided at <m>C</m> and <m>D</m> as
